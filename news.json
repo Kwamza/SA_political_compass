@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T12:47:54.422Z",
+  "updated": "2026-11-29T13:03:42.211Z",
   "window_days": 30,
   "feeds": [
     {
@@ -54,6 +54,151 @@
   ],
   "items": [
     {
+      "title": "THE LOWLY NEWSPAPERMAN: ANC’s retreat into racial boorishness tramples SA’s democratic promise",
+      "link": "https://www.dailymaverick.co.za/article/2026-11-29-ancs-retreat-into-racial-boorishness-tramples-sas-democratic-promise/",
+      "source": "Daily Maverick",
+      "published": "2026-11-29T11:08:21.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Provincial chairperson Londt sees off Zille-backed Limberg at DA Western Cape conference",
+      "link": "https://www.news24.com/politics/provincial-chairperson-londt-sees-off-zille-backed-limberg-at-da-western-cape-conference-20261129-0639",
+      "source": "News24",
+      "published": "2026-11-29T10:40:24.000Z",
+      "parties": [
+        "da"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mashaba moves to appoint Beaumont as Johannesburg chief of staff",
+      "link": "https://iol.co.za/the-star/city-watch/2026-11-29-mashaba-moves-to-appoint-beaumont-as-johannesburg-chief-of-staff/",
+      "source": "IOL",
+      "published": "2026-11-29T10:00:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "SPLINTERING PACT: GNU’s future in the balance as ANC-DA relations hit the rocks",
+      "link": "https://www.dailymaverick.co.za/article/2026-11-29-gnus-future-in-the-balance-as-anc-da-relations-hit-the-rocks/",
+      "source": "Daily Maverick",
+      "published": "2026-11-29T07:56:59.000Z",
+      "parties": [
+        "anc",
+        "da"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "UNREAD | Mashaba pips Zille in Joburg, Transnet graft ruling, and Butch James on France final",
+      "link": "https://www.news24.com/multimedia/unread-mashaba-pips-zille-in-joburg-transnet-graft-ruling-and-butch-james-on-france-final-20261128-0948",
+      "source": "News24",
+      "published": "2026-11-29T05:03:48.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Inside the ANC–MKP deal that sidelined the DA in KwaZulu-Natal",
+      "link": "https://www.news24.com/politics/inside-the-ancmkp-deal-that-sidelined-the-da-in-kwazulu-natal-20261128-1041",
+      "source": "News24",
+      "published": "2026-11-29T04:59:30.000Z",
+      "parties": [
+        "anc",
+        "da",
+        "mkp"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Zille backs Limberg in bid to unseat Londt as DA Western Cape power struggle heats up",
+      "link": "https://www.news24.com/southafrica/news/zille-backs-limberg-in-bid-to-unseat-londt-as-da-western-cape-power-struggle-heats-up-20261127-1121",
+      "source": "News24",
+      "published": "2026-11-29T04:57:07.000Z",
+      "parties": [
+        "da"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Malema defamation case: Mashaba had reason not to appoint Sibiya, Zille argues",
+      "link": "https://www.news24.com/southafrica/news/malema-defamation-case-mashaba-appointed-sibiya-despite-poor-assessment-says-zille-20261128-1022",
+      "source": "News24",
+      "published": "2026-11-28T19:51:28.000Z",
+      "parties": [
+        "eff",
+        "actionsa"
+      ],
+      "accountability": true
+    },
+    {
+      "title": "ANC’s mayoral selection mess: Councils voted before process was complete",
+      "link": "https://www.news24.com/politics/ancs-mayoral-selection-mess-councils-voted-before-process-was-complete-20261128-1112",
+      "source": "News24",
+      "published": "2026-11-28T18:33:16.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "In case you missed it: Malema mocks Zille | SIU on 558 650 TRNs | Ramaphosa hits back at Mbeki",
+      "link": "https://www.citizen.co.za/news/in-case-you-missed-it-malema-mocks-zille-siu-on-558-650-trns-albertinia-wildfire/",
+      "source": "The Citizen",
+      "published": "2026-11-28T18:00:00.000Z",
+      "parties": [
+        "eff"
+      ],
+      "accountability": true
+    },
+    {
+      "title": "‘Not the platform’ – Ramaphosa responds to Mbeki at Mlambo-Ngcuka’s funeral",
+      "link": "https://www.citizen.co.za/news/not-the-platform-ramaphosa-responds-to-mbeki-at-mlambo-ngcukas-funeral/",
+      "source": "The Citizen",
+      "published": "2026-11-28T17:01:00.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Businesspeople tried to persuade DA to hand over Gauteng mayoralties to ANC",
+      "link": "https://www.news24.com/southafrica/news/businesspeople-tried-to-persuade-da-to-hand-over-gauteng-mayoralties-to-anc-20261128-1000",
+      "source": "News24",
+      "published": "2026-11-28T16:57:06.000Z",
+      "parties": [
+        "anc",
+        "da"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mbeki turns Mlambo-Ngcuka’s eulogy into an indictment of ANC under Ramaphosa",
+      "link": "https://www.news24.com/politics/mbeki-turns-mlambo-ngcukas-eulogy-into-an-indictment-of-anc-under-ramaphosa-20261128-0989",
+      "source": "News24",
+      "published": "2026-11-28T16:29:33.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mashaba summons Joburg Water and City Power bosses in first act as Joburg mayor",
+      "link": "https://www.news24.com/politics/mashaba-summons-joburg-water-and-city-power-bosses-in-first-act-as-joburg-mayor-20261128-0817",
+      "source": "News24",
+      "published": "2026-11-28T13:38:37.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
       "title": "Thuthukile Zuma joins MK Party leadership 17 days after ANC committee exit",
       "link": "https://www.news24.com/politics/thuthukile-zuma-joins-mk-party-leadership-17-days-after-anc-committee-exit-20261128-0630",
       "source": "News24",
@@ -91,16 +236,6 @@
       "published": "2026-11-28T05:44:32.000Z",
       "parties": [
         "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Zille backs Limberg in bid to unseat Londt as DA Western Cape power struggle heats up",
-      "link": "https://www.news24.com/southafrica/news/zille-backs-limberg-in-bid-to-unseat-londt-as-da-western-cape-power-struggle-heats-up-20261127-1121",
-      "source": "News24",
-      "published": "2026-11-28T05:16:24.000Z",
-      "parties": [
-        "da"
       ],
       "accountability": false
     },
@@ -760,26 +895,6 @@
       "accountability": false
     },
     {
-      "title": "A referendum on us — what the ANC’s decline means for South Africa",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-11-24-a-referendum-on-us-what-the-ancs-decline-means-for-south-africa/",
-      "source": "Daily Maverick",
-      "published": "2026-11-24T21:24:13.000Z",
-      "parties": [
-        "anc"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "ANC’s quest for hegemony is incompatible with SA’s constitutional order",
-      "link": "https://www.dailymaverick.co.za/opinionista/2026-11-24-ancs-quest-for-hegemony-is-incompatible-with-sas-constitutional-order/",
-      "source": "Daily Maverick",
-      "published": "2026-11-24T19:30:43.000Z",
-      "parties": [
-        "anc"
-      ],
-      "accountability": false
-    },
-    {
       "title": "DA plans to elect new Nelson Mandela Bay mayor, speaker blocked by ANC-led filibuster",
       "link": "https://www.news24.com/politics/da-plans-to-elect-new-nelson-mandela-bay-mayor-speaker-blocked-by-anc-led-filibuster-20261124-1124",
       "source": "News24",
@@ -966,26 +1081,6 @@
       "accountability": true
     },
     {
-      "title": "Zille calls for electoral reform to stop small parties ‘making government unstable’",
-      "link": "https://www.news24.com/politics/zille-calls-for-electoral-reform-to-stop-small-parties-making-government-unstable-20261123-0828",
-      "source": "News24",
-      "published": "2026-11-23T16:12:46.000Z",
-      "parties": [
-        "da"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Emfuleni council meeting collapses amid chaos as DA-led coalition faces first test [VIDEOS]",
-      "link": "https://www.citizen.co.za/news/south-africa/politics/emfuleni-council-meeting-da-coalition/",
-      "source": "The Citizen",
-      "published": "2026-11-23T13:13:57.000Z",
-      "parties": [
-        "da"
-      ],
-      "accountability": false
-    },
-    {
       "title": "FIRST COUNCIL SITTING: LIVE: ANC Joburg rejects ActionSA PR seat",
       "link": "https://www.dailymaverick.co.za/article/2026-11-23-live-joburgs-new-council-sits-for-the-first-time/",
       "source": "Daily Maverick",
@@ -1149,29 +1244,6 @@
       "accountability": false
     },
     {
-      "title": "ActionSA accused of ‘extortion’ as coalition talks turn personal",
-      "link": "https://www.citizen.co.za/news/south-africa/elections/actionsa-accused-of-extortion-as-coalition-talks-turn-personal/",
-      "source": "The Citizen",
-      "published": "2026-11-22T09:16:34.000Z",
-      "parties": [
-        "da",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "ActionSA declines DA offer but deal with ANC not yet sealed – reports",
-      "link": "https://www.citizen.co.za/news/south-africa/elections/actionsa-declines-da-offer-but-deal-with-anc-not-yet-sealed-reports/",
-      "source": "The Citizen",
-      "published": "2026-11-22T08:27:29.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "ANC draws MKP into grand coalition with ActionSA, as national executive meets to seal deal",
       "link": "https://www.news24.com/politics/anc-draws-mkp-into-grand-coalition-with-actionsa-as-national-executive-meets-to-seal-deal-20261121-1135",
       "source": "News24",
@@ -1179,17 +1251,6 @@
       "parties": [
         "anc",
         "mkp",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "UPDATE | ‘Not worth responding to’: ActionSA rejects DA’s ‘full and final’ offer",
-      "link": "https://www.news24.com/southafrica/news/da-makes-full-and-final-offer-to-actionsa-to-share-gauteng-metros-20261121-1048",
-      "source": "News24",
-      "published": "2026-11-21T19:00:11.000Z",
-      "parties": [
-        "da",
         "actionsa"
       ],
       "accountability": false
@@ -1819,28 +1880,6 @@
       "accountability": false
     },
     {
-      "title": "Malema blames ANC for legitimising ‘white supremacy’ through GNU deal",
-      "link": "https://www.news24.com/politics/elections/malema-blames-anc-for-legitimising-white-supremacy-through-gnu-deal-20261107-0859",
-      "source": "News24",
-      "published": "2026-11-07T15:32:58.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "eff"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Flipping winners! When gaining a council seat comes down to a coin toss",
-      "link": "https://www.news24.com/politics/elections/flipping-winners-when-gaining-a-council-seat-comes-down-to-a-coin-toss-20261107-0893",
-      "source": "News24",
-      "published": "2026-11-07T14:53:54.000Z",
-      "parties": [
-        "eff"
-      ],
-      "accountability": false
-    },
-    {
       "title": "LOCAL ELECTIONS 2026: DA needs FF+, Knysna Civic Association to govern troubled coastal town",
       "link": "https://www.dailymaverick.co.za/article/2026-11-06-da-needs-ff-knysna-civic-association-to-govern-troubled-coastal-town/",
       "source": "Daily Maverick",
@@ -1982,17 +2021,6 @@
       "published": "2026-10-31T08:00:00.000Z",
       "parties": [
         "ifp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "FF Plus places candidate on suspension after allegedly removing ANC posters",
-      "link": "https://www.news24.com/politics/ff-plus-places-candidate-on-suspension-after-allegedly-removing-anc-posters-20261030-0775",
-      "source": "News24",
-      "published": "2026-10-30T12:56:57.000Z",
-      "parties": [
-        "anc",
-        "ffplus"
       ],
       "accountability": false
     }
