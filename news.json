@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T13:03:42.211Z",
+  "updated": "2026-11-30T15:01:30.015Z",
   "window_days": 30,
   "feeds": [
     {
@@ -7,7 +7,7 @@
       "homepage": "https://www.dailymaverick.co.za",
       "url": "https://www.dailymaverick.co.za/dmrss/",
       "ok": true,
-      "items": 51
+      "items": 52
     },
     {
       "source": "News24",
@@ -54,6 +54,207 @@
   ],
   "items": [
     {
+      "title": "Mashaba announces his MMCs despite ANC’s failure to submit nominees",
+      "link": "https://iol.co.za/news/politics/2026-11-30-mashaba-names-joburg-committee-leaving-three-anc-portfolios-vacant/",
+      "source": "IOL",
+      "published": "2026-11-30T14:38:56.000Z",
+      "parties": [
+        "anc",
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "DA-IFP pack block MK in six KZN municipalities, while MK-ANC deal shuts DA out in eThekwini",
+      "link": "https://iol.co.za/news/politics/2026-11-30-da-ifp-pack-block-mk-in-six-kzn-municipalities-while-mk-anc-deal-shuts-da-out-in-ethekwini/",
+      "source": "IOL",
+      "published": "2026-11-30T13:49:34.000Z",
+      "parties": [
+        "anc",
+        "da",
+        "mkp",
+        "actionsa",
+        "ifp"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "What Mashaba needs to get right to make his second crack at mayor a success",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/what-mashaba-needs-to-get-right-to-make-his-second-crack-at-mayor-a-success/",
+      "source": "The Citizen",
+      "published": "2026-11-30T13:25:53.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Inside Herman Mashaba’s first weekend back as Joburg mayor",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/mashaba-hits-the-ground-running-as-joburg-mayor/",
+      "source": "The Citizen",
+      "published": "2026-11-30T08:51:55.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mbeki’s criticism is about ANC renewal, ‘not removing Ramaphosa’",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/mbekis-criticism-is-about-anc-renewal-not-removing-ramaphosa/",
+      "source": "The Citizen",
+      "published": "2026-11-30T07:01:00.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "ActionSA has a narrow window to prove it can deliver, say analysts",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/actionsa-has-a-narrow-window-to-prove-it-can-deliver-say-analysts/",
+      "source": "The Citizen",
+      "published": "2026-11-30T06:01:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "‘Too important to abandon’: DA unlikely to quit GNU despite coalition tensions",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/da-unlikely-to-quit-gnu-despite-coalition-tensions/",
+      "source": "The Citizen",
+      "published": "2026-11-30T05:30:00.000Z",
+      "parties": [
+        "da"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mashaba warned not to stray from pledges to tackle Jozi’s woes",
+      "link": "https://www.citizen.co.za/news/mashaba-warned-not-to-stray-from-pledges-to-tackle-jozis-woes/",
+      "source": "The Citizen",
+      "published": "2026-11-30T05:00:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Do-or-die scenario for Mashaba",
+      "link": "https://www.citizen.co.za/news/opinion/do-or-die-scenario-for-mashaba/",
+      "source": "The Citizen",
+      "published": "2026-11-30T04:16:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Ignore voters at your peril",
+      "link": "https://www.citizen.co.za/news/opinion/ignore-voters-at-your-peril/",
+      "source": "The Citizen",
+      "published": "2026-11-30T03:16:00.000Z",
+      "parties": [
+        "da"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "WESTERN CAPE CONGRESS: When coalitions crumble, the DA will be ready to step in, says Hill-Lewis",
+      "link": "https://www.dailymaverick.co.za/article/2026-11-29-when-coalitions-crumble-the-da-will-be-ready-to-step-in-says-hill-lewis/",
+      "source": "Daily Maverick",
+      "published": "2026-11-29T22:43:39.000Z",
+      "parties": [
+        "da"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "OVERSIGHT BLITZ: Mashaba targets water, power crises in first weekend back as mayor",
+      "link": "https://www.dailymaverick.co.za/article/2026-11-29-mashaba-targets-water-power-crises-in-first-weekend-back-as-mayor/",
+      "source": "Daily Maverick",
+      "published": "2026-11-29T21:50:38.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "UNREAD | Mashaba pips Zille in Joburg, Transnet graft ruling, and Butch James on France final",
+      "link": "https://www.news24.com/multimedia/unread-mashaba-pips-zille-in-joburg-transnet-graft-ruling-and-butch-james-on-france-final-20261128-0948",
+      "source": "News24",
+      "published": "2026-11-29T19:12:31.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Inside the ANC–MKP deal that sidelined the DA in KwaZulu-Natal",
+      "link": "https://www.news24.com/politics/inside-the-ancmkp-deal-that-sidelined-the-da-in-kwazulu-natal-20261128-1041",
+      "source": "News24",
+      "published": "2026-11-29T19:12:06.000Z",
+      "parties": [
+        "anc",
+        "da",
+        "mkp"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mashaba spends first Sunday as Joburg mayor touring water and electricity infrastructure",
+      "link": "https://www.news24.com/politics/mashaba-spends-first-sunday-as-joburg-mayor-touring-water-and-electricity-infrastructure-20261129-1075",
+      "source": "News24",
+      "published": "2026-11-29T17:56:18.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": true
+    },
+    {
+      "title": "One donor gives millions to ActionSA, ACDP, BOSA, DA, IFP and PA in Q2",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/one-donor-gives-millions-to-actionsa-acdp-bosa-da-ifp-and-pa-in-q2/",
+      "source": "The Citizen",
+      "published": "2026-11-29T15:49:14.000Z",
+      "parties": [
+        "anc",
+        "da",
+        "actionsa",
+        "bosa",
+        "ifp"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Hill-Lewis says DA was ‘maliciously locked out’ of Gauteng metros",
+      "link": "https://www.news24.com/politics/hill-lewis-says-da-was-maliciously-locked-out-of-gauteng-metros-20261129-0894",
+      "source": "News24",
+      "published": "2026-11-29T14:55:06.000Z",
+      "parties": [
+        "da"
+      ],
+      "accountability": true
+    },
+    {
+      "title": "Mashaba blames poor infrastructure investment for dry taps during Brixton Reservoir visit",
+      "link": "https://www.citizen.co.za/news/mashaba-blames-poor-infrastructure-investment-for-dry-taps-during-brixton-reservoir-visit/",
+      "source": "The Citizen",
+      "published": "2026-11-29T14:24:07.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Hlabisa weighs options after eight municipalities fail to constitute councils",
+      "link": "https://www.citizen.co.za/news/hlabisa-council-dissolution-municipalities-deadline/",
+      "source": "The Citizen",
+      "published": "2026-11-29T13:37:46.000Z",
+      "parties": [
+        "ifp"
+      ],
+      "accountability": false
+    },
+    {
       "title": "THE LOWLY NEWSPAPERMAN: ANC’s retreat into racial boorishness tramples SA’s democratic promise",
       "link": "https://www.dailymaverick.co.za/article/2026-11-29-ancs-retreat-into-racial-boorishness-tramples-sas-democratic-promise/",
       "source": "Daily Maverick",
@@ -91,28 +292,6 @@
       "parties": [
         "anc",
         "da"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "UNREAD | Mashaba pips Zille in Joburg, Transnet graft ruling, and Butch James on France final",
-      "link": "https://www.news24.com/multimedia/unread-mashaba-pips-zille-in-joburg-transnet-graft-ruling-and-butch-james-on-france-final-20261128-0948",
-      "source": "News24",
-      "published": "2026-11-29T05:03:48.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Inside the ANC–MKP deal that sidelined the DA in KwaZulu-Natal",
-      "link": "https://www.news24.com/politics/inside-the-ancmkp-deal-that-sidelined-the-da-in-kwazulu-natal-20261128-1041",
-      "source": "News24",
-      "published": "2026-11-29T04:59:30.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "mkp"
       ],
       "accountability": false
     },
@@ -940,34 +1119,12 @@
       "accountability": false
     },
     {
-      "title": "Eastern Cape political shake-up: DA clinches Nelson Mandela Bay as ANC retain Buffalo City mayoralty",
-      "link": "https://www.citizen.co.za/news/south-africa/politics/da-nelson-mandela-bay-anc-buffalo-city-mayor/",
-      "source": "The Citizen",
-      "published": "2026-11-24T14:14:59.000Z",
-      "parties": [
-        "anc",
-        "da"
-      ],
-      "accountability": false
-    },
-    {
       "title": "MK Party says eThekwini mayoral candidate has ‘unblemished record’",
       "link": "https://iol.co.za/mercury/news/2026-11-24-mk-party-says-ethekwini-mayoral-candidate-has-unblemished-record/",
       "source": "IOL",
       "published": "2026-11-24T14:00:00.000Z",
       "parties": [
         "mkp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "DA warns new Theewaterskloof coalition could threaten financial recovery",
-      "link": "https://iol.co.za/capeargus/news/2026-11-24-da-warns-new-theewaterskloof-coalition-could-threaten-financial-recovery/",
-      "source": "IOL",
-      "published": "2026-11-24T14:00:00.000Z",
-      "parties": [
-        "anc",
-        "da"
       ],
       "accountability": false
     },
@@ -1022,16 +1179,6 @@
         "da",
         "actionsa",
         "ffplus"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Is Helen Zille becoming the DA’s biggest coalition obstacle?",
-      "link": "https://www.citizen.co.za/news/opinion/is-helen-zille-becoming-the-das-biggest-coalition-obstacle/",
-      "source": "The Citizen",
-      "published": "2026-11-24T06:00:00.000Z",
-      "parties": [
-        "da"
       ],
       "accountability": false
     },
@@ -1109,63 +1256,6 @@
       "accountability": false
     },
     {
-      "title": "ANC rejects Mashaba’s PR seat horse-trading offer",
-      "link": "https://www.citizen.co.za/news/anc-rejects-mashabas-pr-seat-horse-trading-agreement/",
-      "source": "The Citizen",
-      "published": "2026-11-23T10:39:28.000Z",
-      "parties": [
-        "anc",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Proof is in the pudding, Mashaba",
-      "link": "https://www.citizen.co.za/news/opinion/proof-is-in-the-pudding-mashaba/",
-      "source": "The Citizen",
-      "published": "2026-11-23T05:30:00.000Z",
-      "parties": [
-        "anc",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "DA offers ANC five-year stability framework for 137 municipalities",
-      "link": "https://www.citizen.co.za/news/da-offers-anc-five-year-stability-framework-for-137-municipalities/",
-      "source": "The Citizen",
-      "published": "2026-11-23T04:00:00.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "ANC and ActionSA eye coalition to block DA from Gauteng metros",
-      "link": "https://www.citizen.co.za/news/anc-and-actionsa-eye-coalition-to-block-da-from-gauteng-metros/",
-      "source": "The Citizen",
-      "published": "2026-11-23T03:45:00.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "DA and ActionSA clash over power-sharing in Gauteng metros",
-      "link": "https://www.citizen.co.za/news/da-and-actionsa-clash-over-power-sharing-in-gauteng-metros/",
-      "source": "The Citizen",
-      "published": "2026-11-23T03:15:00.000Z",
-      "parties": [
-        "da",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "LOCAL ELECTIONS 2026: DA offers ANC 93 mayoralties in 137 councils, ActionSA rejects Gauteng proposal",
       "link": "https://www.dailymaverick.co.za/article/2026-11-23-da-offers-anc-93-mayoralties-in-137-councils-actionsa-rejects-gauteng-proposal/",
       "source": "Daily Maverick",
@@ -1219,17 +1309,6 @@
       "parties": [
         "da",
         "ffplus"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "ActionSA’s power-sharing offer to the DA rejected as Gauteng coalition talks turn bitter",
-      "link": "https://iol.co.za/news/politics/2026-11-22-actionsas-power-sharing-offer-to-the-da-rejected-as-gauteng-coalition-talks-turn-bitter/",
-      "source": "IOL",
-      "published": "2026-11-22T10:58:39.000Z",
-      "parties": [
-        "da",
-        "actionsa"
       ],
       "accountability": false
     },
@@ -1615,17 +1694,6 @@
       "accountability": false
     },
     {
-      "title": "MK party urges ANC to ‘do the right thing’ to avoid death as PA talks collapse",
-      "link": "https://www.citizen.co.za/news/south-africa/elections/mk-party-urges-anc-to-do-the-right-thing-to-avoid-death-as-pa-talks-collapse/",
-      "source": "The Citizen",
-      "published": "2026-11-13T08:36:10.000Z",
-      "parties": [
-        "anc",
-        "mkp"
-      ],
-      "accountability": false
-    },
-    {
       "title": "COALITION TALKS: MK, EFF, SACP form bloc to drive municipal agendas, with conditional support for ANC",
       "link": "https://www.dailymaverick.co.za/article/2026-11-12-mk-eff-sacp-form-bloc-to-drive-municipal-agendas-with-conditional-support-for-anc/",
       "source": "Daily Maverick",
@@ -1999,26 +2067,6 @@
       "link": "https://www.sabcnews.com/sabcnews/live-ifps-holds-final-siyanqoba-rally/",
       "source": "SABC News",
       "published": "2026-11-01T08:04:43.000Z",
-      "parties": [
-        "ifp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Local Government Elections: Hlabisa issues warning as government prepares for possible threats",
-      "link": "https://iol.co.za/news/south-africa/2026-10-31-local-government-elections-hlabisa-issues-warning-as-government-prepares-for-possible-threats/",
-      "source": "IOL",
-      "published": "2026-10-31T08:16:00.000Z",
-      "parties": [
-        "ifp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "IFP alleges political intimidation after campaign posters disappear",
-      "link": "https://iol.co.za/sunday-tribune/news/2026-10-31-ifp-alleges-political-intimidation-after-campaign-posters-disappear/",
-      "source": "IOL",
-      "published": "2026-10-31T08:00:00.000Z",
       "parties": [
         "ifp"
       ],
