@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T15:01:30.015Z",
+  "updated": "2026-12-01T22:21:36.740Z",
   "window_days": 30,
   "feeds": [
     {
@@ -7,7 +7,7 @@
       "homepage": "https://www.dailymaverick.co.za",
       "url": "https://www.dailymaverick.co.za/dmrss/",
       "ok": true,
-      "items": 52
+      "items": 51
     },
     {
       "source": "News24",
@@ -53,6 +53,153 @@
     }
   ],
   "items": [
+    {
+      "title": "2029 ELECTIONS: Hill-Lewis sets his sights on the Union Buildings",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-01-hill-lewis-sets-his-sights-on-the-union-buildings/",
+      "source": "Daily Maverick",
+      "published": "2026-12-01T22:22:04.000Z",
+      "parties": [
+        "anc",
+        "da"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "LOCAL ELECTIONS 2026: ANC-ActionSA tensions surface with no signed coalition agreement in Joburg, Tshwane",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-01-anc-actionsa-tensions-surface-with-no-signed-coalition-agreement-in-joburg-tshwane/",
+      "source": "Daily Maverick",
+      "published": "2026-12-01T22:09:09.000Z",
+      "parties": [
+        "anc",
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mashaba fills Johannesburg’s final three MMC posts, swears in ANC councillors",
+      "link": "https://iol.co.za/news/politics/2026-12-01-mashaba-fills-johannesburgs-final-three-mmc-posts-swears-in-anc-councillors/",
+      "source": "IOL",
+      "published": "2026-12-01T18:34:00.000Z",
+      "parties": [
+        "anc",
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "ANC cites last-minute demands as Moya postpones Tshwane MMC announcement",
+      "link": "https://www.news24.com/politics/anc-cites-last-minute-demands-as-moya-postpones-tshwane-mmc-announcement-20261201-1041",
+      "source": "News24",
+      "published": "2026-12-01T17:23:46.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Last Joburg MMCs named. Now comes the hard part",
+      "link": "https://www.news24.com/southafrica/news/last-joburg-mmcs-named-now-comes-the-hard-part-20261201-0934",
+      "source": "News24",
+      "published": "2026-12-01T15:43:10.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Traditional affairs minister calls for safe practices ahead of customary initiation season",
+      "link": "https://www.citizen.co.za/news/traditional-affairs-minister-calls-for-safe-practices-ahead-of-customary-initiation-season/",
+      "source": "The Citizen",
+      "published": "2026-12-01T09:25:06.000Z",
+      "parties": [
+        "ifp"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mashaba’s changes spark tension between Joburg coalition partners",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/mashabas-changes-spark-tension-between-joburg-coalition-partners/",
+      "source": "The Citizen",
+      "published": "2026-12-01T06:16:51.000Z",
+      "parties": [
+        "anc",
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Ramaphosa vs Mbeki: Battle for ANC’s history",
+      "link": "https://www.citizen.co.za/news/opinion/ramaphosa-vs-mbeki-battle-for-ancs-history/",
+      "source": "The Citizen",
+      "published": "2026-12-01T06:00:00.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mashaba faces a bitter pill in the battle to fix Joburg",
+      "link": "https://www.citizen.co.za/news/opinion/mashaba-faces-a-bitter-pill-in-the-battle-to-fix-joburg/",
+      "source": "The Citizen",
+      "published": "2026-12-01T05:00:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mashaba names 7 of 10 MMCs – but ANC still can’t decide who fills its 3 posts",
+      "link": "https://www.news24.com/southafrica/news/mashaba-names-7-of-10-mmcs-but-the-anc-still-cant-decide-who-fills-its-three-positions-20261130-1300",
+      "source": "News24",
+      "published": "2026-12-01T04:51:53.000Z",
+      "parties": [
+        "anc",
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "In case you missed it: Mbeki vs Ramaphosa | Mashaba announces MMCs | ‘No foul play’ in viral JMPD cash exchange video",
+      "link": "https://www.citizen.co.za/news/in-case-you-missed-it-30-november-2026/",
+      "source": "The Citizen",
+      "published": "2026-11-30T18:00:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "MK Party–ANC deal elevates July riots suspect Jabulani Radebe to deputy mayor",
+      "link": "https://www.news24.com/politics/mk-partyanc-deal-elevates-july-riots-suspect-jabulani-radebe-to-deputy-mayor-20261130-1072",
+      "source": "News24",
+      "published": "2026-11-30T17:53:36.000Z",
+      "parties": [
+        "anc",
+        "mkp"
+      ],
+      "accountability": true
+    },
+    {
+      "title": "MK Party councillor takes KZN Cogta to Labour Court over ultimatum to resign",
+      "link": "https://www.news24.com/southafrica/news/mk-party-councillor-takes-kzn-cogta-to-labour-court-over-ultimatum-to-resign-20261130-0983",
+      "source": "News24",
+      "published": "2026-11-30T16:23:25.000Z",
+      "parties": [
+        "mkp"
+      ],
+      "accountability": true
+    },
+    {
+      "title": "Here’s who Mashaba has appointed as MMCs to turn Joburg around",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/joburg-mayor-mashaba-announces-new-mmcs-to-restore-law-and-order/",
+      "source": "The Citizen",
+      "published": "2026-11-30T16:05:05.000Z",
+      "parties": [
+        "anc",
+        "actionsa"
+      ],
+      "accountability": false
+    },
     {
       "title": "Mashaba announces his MMCs despite ANC’s failure to submit nominees",
       "link": "https://iol.co.za/news/politics/2026-11-30-mashaba-names-joburg-committee-leaving-three-anc-portfolios-vacant/",
@@ -802,16 +949,6 @@
       "accountability": false
     },
     {
-      "title": "Naledi Pandor calls on ANC to rebuild, warns coalitions won't deliver transformation",
-      "link": "https://iol.co.za/news/politics/2026-11-26-naledi-pandor-calls-on-anc-to-rebuild-warns-coalitions-wont-deliver-transformation/",
-      "source": "IOL",
-      "published": "2026-11-26T12:41:00.000Z",
-      "parties": [
-        "anc"
-      ],
-      "accountability": false
-    },
-    {
       "title": "Three-party coalition agreement puts DA in line to govern Knysna",
       "link": "https://iol.co.za/news/politics/2026-11-26-three-party-coalition-agreement-puts-da-in-line-to-govern-knysna/",
       "source": "IOL",
@@ -854,16 +991,6 @@
       "accountability": true
     },
     {
-      "title": "Hlaudi Motsoeneng’s ACM breaks ANC coalition hopes in Free State as talks collapse",
-      "link": "https://www.news24.com/politics/hlaudi-motsoenengs-acm-breaks-anc-coalition-hopes-in-free-state-as-talks-collapse-20261126-0403",
-      "source": "News24",
-      "published": "2026-11-26T06:43:52.000Z",
-      "parties": [
-        "anc"
-      ],
-      "accountability": false
-    },
-    {
       "title": "ANC and ActionSA face exclusion from Madibeng leadership plan",
       "link": "https://www.citizen.co.za/news/south-africa/politics/anc-and-actionsa-face-exclusion-from-madibeng-leadership-plan/",
       "source": "The Citizen",
@@ -871,16 +998,6 @@
       "parties": [
         "anc",
         "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Coalition arrangements: ANC delaying things prima donna-style",
-      "link": "https://www.citizen.co.za/news/opinion/coalition-arrangements-anc-delaying-things-prima-donna-style/",
-      "source": "The Citizen",
-      "published": "2026-11-26T05:00:00.000Z",
-      "parties": [
-        "anc"
       ],
       "accountability": false
     },
@@ -1052,17 +1169,6 @@
       "accountability": false
     },
     {
-      "title": "LOCAL ELECTIONS 2026: ANC and ActionSA carve up key Joburg positions in potential 18-party coalition",
-      "link": "https://www.dailymaverick.co.za/article/2026-11-24-anc-and-actionsa-carve-up-key-joburg-positions-in-potential-18-party-coalition/",
-      "source": "Daily Maverick",
-      "published": "2026-11-24T22:35:54.000Z",
-      "parties": [
-        "anc",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "LOCAL ELECTIONS 2026: DA’s ‘done deal’ derailed as ANC scrambles for last-minute coalition in NMB",
       "link": "https://www.dailymaverick.co.za/article/2026-11-24-das-done-deal-derailed-as-anc-scrambles-for-last-minute-coalition-in-nmb/",
       "source": "Daily Maverick",
@@ -1080,16 +1186,6 @@
       "published": "2026-11-24T18:45:51.000Z",
       "parties": [
         "anc",
-        "da"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "MMCs, speaker, chief whip: What the DA gave up to secure Emfuleni majority",
-      "link": "https://www.news24.com/southafrica/news/mmcs-speaker-chief-whip-what-the-da-gave-up-to-secure-emfuleni-majority-20261124-1075",
-      "source": "News24",
-      "published": "2026-11-24T17:56:51.000Z",
-      "parties": [
         "da"
       ],
       "accountability": false
@@ -1149,28 +1245,6 @@
       "accountability": false
     },
     {
-      "title": "Mashaba denies there are delays in ActionSA’s coalition deals with ANC",
-      "link": "https://www.citizen.co.za/news/south-africa/elections/actionsa-and-anc-coalition-agreements-in-gauteng-just-waiting-for-final-approval/",
-      "source": "The Citizen",
-      "published": "2026-11-24T11:06:36.000Z",
-      "parties": [
-        "anc",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Zille adds fuel to coalition feud with Bok jab at Mashaba",
-      "link": "https://www.citizen.co.za/news/south-africa/politics/zilles-springbok-jab-mashaba-adds-fuel-coalition-feud/",
-      "source": "The Citizen",
-      "published": "2026-11-24T08:40:58.000Z",
-      "parties": [
-        "da",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "DA to form Nelson Mandela Bay govt with FF Plus, UDM, ActionSA and PAC",
       "link": "https://www.news24.com/politics/da-to-form-nelson-mandela-bay-govt-with-ff-plus-udm-actionsa-and-pac-20261124-0508",
       "source": "News24",
@@ -1179,17 +1253,6 @@
         "da",
         "actionsa",
         "ffplus"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "D-day for Joburg mayor looms as council postpones election to Friday",
-      "link": "https://www.citizen.co.za/news/south-africa/politics/d-day-for-joburg-mayor-looms-as-council-postpones-election-to-friday/",
-      "source": "The Citizen",
-      "published": "2026-11-24T05:40:00.000Z",
-      "parties": [
-        "anc",
-        "actionsa"
       ],
       "accountability": false
     },
@@ -1628,28 +1691,6 @@
       "accountability": false
     },
     {
-      "title": "MK’s Manyi warns parties against being outmanoeuvred by DA",
-      "link": "https://www.citizen.co.za/news/south-africa/elections/mk-manyi-warns-parties-against-outmanoeuvred-da/",
-      "source": "The Citizen",
-      "published": "2026-11-15T07:45:55.000Z",
-      "parties": [
-        "da",
-        "mkp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "MKP-DA locked in possible coalition discussions in Johannesburg",
-      "link": "https://www.sabcnews.com/sabcnews/mkp-da-coalition-discussions-underway-in-johannesburg/",
-      "source": "SABC News",
-      "published": "2026-11-14T11:00:57.000Z",
-      "parties": [
-        "da",
-        "mkp"
-      ],
-      "accountability": false
-    },
-    {
       "title": "SACP rules out DA, FF+ coalitions as Western Cape parties outline priorities",
       "link": "https://iol.co.za/weekend-argus/news/2026-11-14-sacp-rules-out-da-ff-coalitions-as-western-cape-parties-outline-priorities/",
       "source": "IOL",
@@ -2047,26 +2088,6 @@
       "link": "https://www.dailymaverick.co.za/article/2026-11-02-ifps-mlungisi-mabaso-claims-to-know-joburg-inside-out-but-can-he-fix-it/",
       "source": "Daily Maverick",
       "published": "2026-11-02T09:38:39.000Z",
-      "parties": [
-        "ifp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "IFP remains confident ahead of election day",
-      "link": "https://www.sabcnews.com/sabcnews/ifp-remains-confident-ahead-of-election-day/",
-      "source": "SABC News",
-      "published": "2026-11-01T10:17:45.000Z",
-      "parties": [
-        "ifp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "LIVE | IFP’s holds final “Siyanqoba” Rally",
-      "link": "https://www.sabcnews.com/sabcnews/live-ifps-holds-final-siyanqoba-rally/",
-      "source": "SABC News",
-      "published": "2026-11-01T08:04:43.000Z",
       "parties": [
         "ifp"
       ],
