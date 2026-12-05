@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T05:02:00.616Z",
+  "updated": "2026-12-05T13:03:45.615Z",
   "window_days": 30,
   "feeds": [
     {
@@ -7,7 +7,7 @@
       "homepage": "https://www.dailymaverick.co.za",
       "url": "https://www.dailymaverick.co.za/dmrss/",
       "ok": true,
-      "items": 53
+      "items": 51
     },
     {
       "source": "News24",
@@ -21,7 +21,7 @@
       "homepage": "https://www.news24.com",
       "url": "https://feeds.capi24.com/v1/Search/articles/news24/TopStories/rss",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "source": "GroundUp",
@@ -54,6 +54,131 @@
   ],
   "items": [
     {
+      "title": "Three hitmen jailed for murders of two ANC leaders in KZN",
+      "link": "https://iol.co.za/news/crime-and-courts/2026-12-05-three-hitmen-jailed-for-murders-of-two-anc-leaders-in-kzn/",
+      "source": "IOL",
+      "published": "2026-12-05T11:37:00.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "ANC ‘hopeful EFF will come back to their senses’, warns deputy mayor may be at risk",
+      "link": "https://www.citizen.co.za/news/south-africa/elections/anc-hopeful-eff-will-come-back-to-their-senses-warns-deputy-mayor-may-be-at-risk/",
+      "source": "The Citizen",
+      "published": "2026-12-05T07:10:25.000Z",
+      "parties": [
+        "anc",
+        "eff"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "‘No governing alone through the back door’: What EFF’s withdrawal from Tshwane coalition means for its future",
+      "link": "https://www.citizen.co.za/news/south-africa/elections/no-one-must-attempt-to-govern-alone-through-the-back-door-eff-defiant-as-they-leave-tshwane-coalition/",
+      "source": "The Citizen",
+      "published": "2026-12-05T05:37:57.000Z",
+      "parties": [
+        "eff"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "ANC’s 2027 succession fight simmers beneath Tshwane coalition stand-off",
+      "link": "https://www.news24.com/politics/ancs-2027-succession-fight-simmers-beneath-tshwane-coalition-stand-off-20261203-1260",
+      "source": "News24",
+      "published": "2026-12-05T04:06:19.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "City of Cape Town defends Aloe Ridge relocation project as critics compare it to Blikkiesdorp [WATCH]",
+      "link": "https://www.citizen.co.za/news/city-of-cape-town-aloe-ridge-relocation-project-blikkiesdorp/",
+      "source": "The Citizen",
+      "published": "2026-12-04T18:41:29.000Z",
+      "parties": [
+        "good"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "LOCAL ELECTIONS 2026: EFF withdraws from Tshwane coalition, blaming ANC’s attempt to ‘control the city’",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-04-eff-withdraws-from-tshwane-coalition-blaming-ancs-attempt-to-control-the-city/",
+      "source": "Daily Maverick",
+      "published": "2026-12-04T18:22:03.000Z",
+      "parties": [
+        "anc",
+        "eff"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "In case you missed it: Mashaba’s offer to Home Affairs | KZN winds | Pieter Coetzé breaks another world record",
+      "link": "https://www.citizen.co.za/news/in-case-you-missed-it-4-december-2026/",
+      "source": "The Citizen",
+      "published": "2026-12-04T18:00:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "UPDATE | EFF withdraws from Tshwane coalition, Mayor Nasiphi Moya concedes: ‘Not a good start’",
+      "link": "https://www.news24.com/politics/not-a-good-start-tshwane-mayor-nasiphi-moya-names-mayco-without-anc-in-the-room-20261204-0750",
+      "source": "News24",
+      "published": "2026-12-04T14:50:27.000Z",
+      "parties": [
+        "anc",
+        "eff",
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "MK Party, UAT ask ConCourt to overturn ruling that halted Ramaphosa’s Phala Phala impeachment",
+      "link": "https://www.news24.com/politics/mk-party-uat-ask-concourt-to-overturn-ruling-that-halted-ramaphosas-phala-phala-impeachment-20261204-0861",
+      "source": "News24",
+      "published": "2026-12-04T14:22:24.000Z",
+      "parties": [
+        "mkp"
+      ],
+      "accountability": true
+    },
+    {
+      "title": "Herron warns City of Cape Town’s ‘new slum’ in Blue Downs risks becoming another Blikkiesdorp",
+      "link": "https://www.news24.com/southafrica/news/herron-warns-city-of-cape-towns-new-slum-in-blue-downs-risks-becoming-another-blikkiesdorp-20261204-0848",
+      "source": "News24",
+      "published": "2026-12-04T14:08:35.000Z",
+      "parties": [
+        "good"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mashaba’s offer to Home Affairs over undocumented foreigners",
+      "link": "https://www.citizen.co.za/news/mashaba-confirms-he-wants-facilities-for-home-affairs-to-deal-with-undocumented-foreigners/",
+      "source": "The Citizen",
+      "published": "2026-12-04T12:22:23.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Inside DA’s plans for Emfuleni",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/emfuleni-will-become-a-shining-example-of-da-governance-says-hill-lewis/",
+      "source": "The Citizen",
+      "published": "2026-12-04T07:42:44.000Z",
+      "parties": [
+        "anc",
+        "da"
+      ],
+      "accountability": false
+    },
+    {
       "title": "Emfuleni shows mistrust in ANC after voters reject it for DA",
       "link": "https://www.citizen.co.za/news/opinion/emfuleni-shows-mistrust-in-anc-after-voters-reject-it-for-da/",
       "source": "The Citizen",
@@ -71,6 +196,31 @@
       "published": "2026-12-04T04:26:14.000Z",
       "parties": [
         "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "UNREAD | ActionSA, ANC clash in Jozi, bail for Julius Mkhwanazi, and petrol gets cheaper",
+      "link": "https://www.news24.com/multimedia/unread-actionsa-anc-clash-in-jozi-bail-for-julius-mkhwanazi-and-petrol-gets-cheaper-20261202-1146",
+      "source": "News24",
+      "published": "2026-12-04T03:56:40.000Z",
+      "parties": [
+        "anc",
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "MK Party threatens to quit Gauteng coalitions and work with DA as talks fail",
+      "link": "https://www.news24.com/politics/mk-party-threatens-to-quit-gauteng-coalitions-and-work-with-da-as-talks-fail-20261202-1195",
+      "source": "News24",
+      "published": "2026-12-04T03:53:28.000Z",
+      "parties": [
+        "anc",
+        "da",
+        "eff",
+        "mkp",
+        "actionsa"
       ],
       "accountability": false
     },
@@ -208,31 +358,6 @@
       "parties": [
         "anc",
         "mkp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "UNREAD | ActionSA, ANC clash in Jozi, bail for Julius Mkhwanazi, and petrol gets cheaper",
-      "link": "https://www.news24.com/multimedia/unread-actionsa-anc-clash-in-jozi-bail-for-julius-mkhwanazi-and-petrol-gets-cheaper-20261202-1146",
-      "source": "News24",
-      "published": "2026-12-03T03:32:51.000Z",
-      "parties": [
-        "anc",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "MK Party threatens to quit Gauteng coalitions and work with DA as talks fail",
-      "link": "https://www.news24.com/politics/mk-party-threatens-to-quit-gauteng-coalitions-and-work-with-da-as-talks-fail-20261202-1195",
-      "source": "News24",
-      "published": "2026-12-03T03:28:42.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "eff",
-        "mkp",
-        "actionsa"
       ],
       "accountability": false
     },
@@ -754,16 +879,6 @@
       "accountability": false
     },
     {
-      "title": "THE LOWLY NEWSPAPERMAN: ANC’s retreat into racial boorishness tramples SA’s democratic promise",
-      "link": "https://www.dailymaverick.co.za/article/2026-11-29-ancs-retreat-into-racial-boorishness-tramples-sas-democratic-promise/",
-      "source": "Daily Maverick",
-      "published": "2026-11-29T11:08:21.000Z",
-      "parties": [
-        "anc"
-      ],
-      "accountability": false
-    },
-    {
       "title": "Provincial chairperson Londt sees off Zille-backed Limberg at DA Western Cape conference",
       "link": "https://www.news24.com/politics/provincial-chairperson-londt-sees-off-zille-backed-limberg-at-da-western-cape-conference-20261129-0639",
       "source": "News24",
@@ -816,16 +931,6 @@
       "accountability": true
     },
     {
-      "title": "ANC’s mayoral selection mess: Councils voted before process was complete",
-      "link": "https://www.news24.com/politics/ancs-mayoral-selection-mess-councils-voted-before-process-was-complete-20261128-1112",
-      "source": "News24",
-      "published": "2026-11-28T18:33:16.000Z",
-      "parties": [
-        "anc"
-      ],
-      "accountability": false
-    },
-    {
       "title": "In case you missed it: Malema mocks Zille | SIU on 558 650 TRNs | Ramaphosa hits back at Mbeki",
       "link": "https://www.citizen.co.za/news/in-case-you-missed-it-malema-mocks-zille-siu-on-558-650-trns-albertinia-wildfire/",
       "source": "The Citizen",
@@ -834,16 +939,6 @@
         "eff"
       ],
       "accountability": true
-    },
-    {
-      "title": "‘Not the platform’ – Ramaphosa responds to Mbeki at Mlambo-Ngcuka’s funeral",
-      "link": "https://www.citizen.co.za/news/not-the-platform-ramaphosa-responds-to-mbeki-at-mlambo-ngcukas-funeral/",
-      "source": "The Citizen",
-      "published": "2026-11-28T17:01:00.000Z",
-      "parties": [
-        "anc"
-      ],
-      "accountability": false
     },
     {
       "title": "Businesspeople tried to persuade DA to hand over Gauteng mayoralties to ANC",
@@ -1167,17 +1262,6 @@
       "accountability": false
     },
     {
-      "title": "LOCAL ELECTIONS 2026: ActionSA takes Tshwane mayor as coalitions with ANC set to sweep GP metros",
-      "link": "https://www.dailymaverick.co.za/article/2026-11-26-actionsa-takes-tshwane-mayor-as-coalitions-with-anc-set-to-sweep-gp-metros/",
-      "source": "Daily Maverick",
-      "published": "2026-11-26T23:56:26.000Z",
-      "parties": [
-        "anc",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "DA cries foul after Emfuleni council sitting postponed again over sick municipal manager",
       "link": "https://www.news24.com/politics/da-cries-foul-after-emfuleni-council-sitting-postponed-again-over-sick-municipal-manager-20261126-0963",
       "source": "News24",
@@ -1261,17 +1345,6 @@
         "mkp"
       ],
       "accountability": true
-    },
-    {
-      "title": "ANC and ActionSA face exclusion from Madibeng leadership plan",
-      "link": "https://www.citizen.co.za/news/south-africa/politics/anc-and-actionsa-face-exclusion-from-madibeng-leadership-plan/",
-      "source": "The Citizen",
-      "published": "2026-11-26T05:40:00.000Z",
-      "parties": [
-        "anc",
-        "actionsa"
-      ],
-      "accountability": false
     },
     {
       "title": "ANC aligns with MK, EFF and ActionSA in Mpumalanga councils",
@@ -1606,16 +1679,6 @@
       "accountability": false
     },
     {
-      "title": "MK party dismisses Richmond mayor removal rumours, backs Reggie Ngcobo",
-      "link": "https://www.citizen.co.za/news/south-africa/elections/mk-party-dismisses-richmond-mayor-removal-rumours-backs-reggie-ngcobo/",
-      "source": "The Citizen",
-      "published": "2026-11-20T09:46:49.000Z",
-      "parties": [
-        "mkp"
-      ],
-      "accountability": false
-    },
-    {
       "title": "LOCAL ELECTIONS 2026: FF Plus fails to broker DA-ActionSA coalition after deadlocked Gauteng talks",
       "link": "https://www.dailymaverick.co.za/article/2026-11-20-ff-plus-fails-to-broker-da-actionsa-coalition-as-gauteng-talks-stall/",
       "source": "Daily Maverick",
@@ -1802,16 +1865,6 @@
       "accountability": false
     },
     {
-      "title": "EFF, ALPA lose court bid over withdrawal of Phala Phala evidence leader",
-      "link": "https://www.citizen.co.za/news/south-africa/courts/eff-alpa-phala-phala-impeachment-evidence-leader/",
-      "source": "The Citizen",
-      "published": "2026-11-13T13:02:27.000Z",
-      "parties": [
-        "eff"
-      ],
-      "accountability": true
-    },
-    {
       "title": "COGTA defends R300 million once-off payouts for ex-councillors",
       "link": "https://www.sabcnews.com/sabcnews/cogta-defends-r300-million-once-off-payouts-for-ex-councillors/",
       "source": "SABC News",
@@ -1936,17 +1989,6 @@
       "accountability": false
     },
     {
-      "title": "UPDATE | ‘See you in court’ – Zille to Malema’s demand for retraction of corruption claims",
-      "link": "https://www.news24.com/politics/malema-to-zille-retract-claims-against-me-or-face-legal-action-20261110-0668",
-      "source": "News24",
-      "published": "2026-11-10T20:27:24.000Z",
-      "parties": [
-        "eff",
-        "actionsa"
-      ],
-      "accountability": true
-    },
-    {
       "title": "RISE Mzansi and GOOD secure six Cape Town council seats",
       "link": "https://iol.co.za/capeargus/news/2026-11-10-rise-mzansi-and-good-secure-six-cape-town-council-seats/",
       "source": "IOL",
@@ -2027,47 +2069,6 @@
       "parties": [
         "da",
         "ffplus"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "DA regains Cape Town’s Ward 56 as Ashwin Jansen vows to do the work",
-      "link": "https://iol.co.za/lge2026/2026-11-05-da-regains-cape-towns-ward-56-as-ashwin-jansen-vows-to-do-the-work/",
-      "source": "IOL",
-      "published": "2026-11-05T11:50:00.000Z",
-      "parties": [
-        "da",
-        "pa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "IFP plays hardball ahead of coalition talks",
-      "link": "https://iol.co.za/lge2026/2026-11-05-ifp-plays-hardball-ahead-of-coalition-talks/",
-      "source": "IOL",
-      "published": "2026-11-05T11:22:00.000Z",
-      "parties": [
-        "ifp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Patriotic Alliance faced media bias during campaign: Mckenzie",
-      "link": "https://www.sabcnews.com/sabcnews/patriotic-alliance-faced-media-bias-during-campaign-mckenzie/",
-      "source": "SABC News",
-      "published": "2026-11-04T10:31:53.000Z",
-      "parties": [
-        "pa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Maimane emphasises the importance of the 2026 LGEs",
-      "link": "https://www.sabcnews.com/sabcnews/maimane-emphasises-the-importance-of-the-2026-lges/",
-      "source": "SABC News",
-      "published": "2026-11-04T09:57:21.000Z",
-      "parties": [
-        "bosa"
       ],
       "accountability": false
     }
