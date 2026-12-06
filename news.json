@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T13:03:45.615Z",
+  "updated": "2026-12-06T12:59:46.479Z",
   "window_days": 30,
   "feeds": [
     {
@@ -54,6 +54,123 @@
   ],
   "items": [
     {
+      "title": "Could we have a new ANC president as early as April 2027?",
+      "link": "https://www.citizen.co.za/news/could-we-have-a-new-anc-president-as-early-as-april/",
+      "source": "The Citizen",
+      "published": "2026-12-06T07:40:19.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "SACP accuses ANC of giving up after it formed coalition with DA in Polokwane",
+      "link": "https://www.citizen.co.za/news/south-africa/elections/sacp-accuses-anc-of-giving-up-after-it-formed-coalition-with-da-in-polokwane/",
+      "source": "The Citizen",
+      "published": "2026-12-06T06:00:00.000Z",
+      "parties": [
+        "anc",
+        "da"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Freedom Front Plus says it’s not willing to save ANC-ActionSA Tshwane coalition",
+      "link": "https://www.citizen.co.za/news/south-africa/elections/freedom-front-plus-says-its-not-willing-to-save-anc-anc-actionsa-tshwane-coalition/",
+      "source": "The Citizen",
+      "published": "2026-12-06T05:58:15.000Z",
+      "parties": [
+        "anc",
+        "eff",
+        "actionsa",
+        "ffplus"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Is the City of Cape Town walling up Langa? Prasa clears the air",
+      "link": "https://www.citizen.co.za/news/prasa-clears-the-air-over-city-of-cape-town-walling-up-langa/",
+      "source": "The Citizen",
+      "published": "2026-12-06T05:06:29.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "ANC to introspect on election rout as leaders fail to win their own wards",
+      "link": "https://www.news24.com/politics/anc-to-introspect-on-election-rout-as-leaders-fail-to-win-their-own-wards-20261205-1054",
+      "source": "News24",
+      "published": "2026-12-06T04:22:12.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Fraying Tshwane coalition eyes FF Plus after EFF exit, Mulder says no way",
+      "link": "https://www.news24.com/politics/fraying-tshwane-coalition-eyes-ff-plus-after-eff-exit-mulder-says-no-way-20261205-1108",
+      "source": "News24",
+      "published": "2026-12-05T18:29:26.000Z",
+      "parties": [
+        "eff",
+        "ffplus"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "In case you missed it: Mashaba fumes over JMPD’s death | R650m disability delays in Tvets| Ramaphosa wants Union buildings name change",
+      "link": "https://www.citizen.co.za/news/in-case-you-missed-it-mashaba-fumes-over-jmpds-death-r650m-disability-delays-in-tvets-ramaphosa-wants-union-buildings-name-change/",
+      "source": "The Citizen",
+      "published": "2026-12-05T18:00:15.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "‘They are killing us’: Mashaba furious after JMPD officer’s murder",
+      "link": "https://www.citizen.co.za/news/they-are-killing-us-mashaba-furious-after-jmpd-officers-murder/",
+      "source": "The Citizen",
+      "published": "2026-12-05T15:45:06.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "‘He’s back’: Zuma commanding MKP from secret base camp",
+      "link": "https://www.news24.com/politics/hes-back-zuma-commanding-mkp-from-secret-base-camp-20261205-0898",
+      "source": "News24",
+      "published": "2026-12-05T14:59:04.000Z",
+      "parties": [
+        "mkp"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "MK Party denies intentions to leave ActionSA-ANC coalition in Gauteng",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/mk-party-denies-intentions-to-leave-actionsa-anc-coalition-in-gauteng/",
+      "source": "The Citizen",
+      "published": "2026-12-05T14:12:15.000Z",
+      "parties": [
+        "anc",
+        "mkp",
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "GOOD party says controversial Cape Town housing project is diabolical",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/good-party-says-controversial-cape-town-housing-project-is-diabolical/",
+      "source": "The Citizen",
+      "published": "2026-12-05T13:09:37.000Z",
+      "parties": [
+        "good"
+      ],
+      "accountability": false
+    },
+    {
       "title": "Three hitmen jailed for murders of two ANC leaders in KZN",
       "link": "https://iol.co.za/news/crime-and-courts/2026-12-05-three-hitmen-jailed-for-murders-of-two-anc-leaders-in-kzn/",
       "source": "IOL",
@@ -62,6 +179,16 @@
         "anc"
       ],
       "accountability": false
+    },
+    {
+      "title": "UNREAD | DA mulls GNU exit, 122 bodies in CT funeral parlour probe, EasyEquities explained",
+      "link": "https://www.news24.com/multimedia/unread-da-mulls-gnu-exit-122-bodies-in-ct-funeral-parlour-probe-easyequities-explained-20261205-0542",
+      "source": "News24",
+      "published": "2026-12-05T09:04:41.000Z",
+      "parties": [
+        "da"
+      ],
+      "accountability": true
     },
     {
       "title": "ANC ‘hopeful EFF will come back to their senses’, warns deputy mayor may be at risk",
@@ -723,16 +850,6 @@
       "accountability": false
     },
     {
-      "title": "Mbeki’s criticism is about ANC renewal, ‘not removing Ramaphosa’",
-      "link": "https://www.citizen.co.za/news/south-africa/politics/mbekis-criticism-is-about-anc-renewal-not-removing-ramaphosa/",
-      "source": "The Citizen",
-      "published": "2026-11-30T07:01:00.000Z",
-      "parties": [
-        "anc"
-      ],
-      "accountability": false
-    },
-    {
       "title": "ActionSA has a narrow window to prove it can deliver, say analysts",
       "link": "https://www.citizen.co.za/news/south-africa/politics/actionsa-has-a-narrow-window-to-prove-it-can-deliver-say-analysts/",
       "source": "The Citizen",
@@ -1230,16 +1347,6 @@
       "accountability": false
     },
     {
-      "title": "What’s going on behind the scenes of the new ‘black coalition’?",
-      "link": "https://www.citizen.co.za/news/opinion/whats-going-on-behind-the-scenes-of-the-new-black-coalition/",
-      "source": "The Citizen",
-      "published": "2026-11-27T04:00:00.000Z",
-      "parties": [
-        "da"
-      ],
-      "accountability": false
-    },
-    {
       "title": "REAL POLITIKI | Who really won South Africa’s 2026 local elections?",
       "link": "https://www.news24.com/multimedia/real-politiki-who-really-won-south-africas-2026-local-elections-20261125-0941",
       "source": "News24",
@@ -1258,16 +1365,6 @@
       "published": "2026-11-27T03:00:00.000Z",
       "parties": [
         "eff"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "DA cries foul after Emfuleni council sitting postponed again over sick municipal manager",
-      "link": "https://www.news24.com/politics/da-cries-foul-after-emfuleni-council-sitting-postponed-again-over-sick-municipal-manager-20261126-0963",
-      "source": "News24",
-      "published": "2026-11-26T16:03:49.000Z",
-      "parties": [
-        "da"
       ],
       "accountability": false
     },
@@ -1669,16 +1766,6 @@
       "accountability": false
     },
     {
-      "title": "MK Party dismisses speculation over possible removal of Richmond mayor",
-      "link": "https://iol.co.za/dailynews/news/2026-11-20-mk-party-dismisses-speculation-over-possible-removal-of-richmond-mayor/",
-      "source": "IOL",
-      "published": "2026-11-20T12:00:00.000Z",
-      "parties": [
-        "mkp"
-      ],
-      "accountability": false
-    },
-    {
       "title": "LOCAL ELECTIONS 2026: FF Plus fails to broker DA-ActionSA coalition after deadlocked Gauteng talks",
       "link": "https://www.dailymaverick.co.za/article/2026-11-20-ff-plus-fails-to-broker-da-actionsa-coalition-as-gauteng-talks-stall/",
       "source": "Daily Maverick",
@@ -1823,16 +1910,6 @@
       "accountability": false
     },
     {
-      "title": "Migration stance hurts EFF",
-      "link": "https://www.citizen.co.za/news/south-africa/elections/migration-stance-hurts-eff/",
-      "source": "The Citizen",
-      "published": "2026-11-16T04:30:00.000Z",
-      "parties": [
-        "eff"
-      ],
-      "accountability": false
-    },
-    {
       "title": "SACP rules out DA and FF+ coalitions as Western Cape parties set council priorities",
       "link": "https://iol.co.za/capetimes/2026-11-15-sacp-rules-out-da-and-ff-coalitions-as-western-cape-parties-set-council-priorities/",
       "source": "IOL",
@@ -1840,16 +1917,6 @@
       "parties": [
         "da",
         "ffplus"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "A look at Malema's history of insults as Zille refuses to retract controversial claims",
-      "link": "https://iol.co.za/saturday-star/news/2026-11-15-a-look-at-malemas-history-of-insults-as-zille-refuses-to-retract-controversial-claims/",
-      "source": "IOL",
-      "published": "2026-11-15T10:03:51.000Z",
-      "parties": [
-        "eff"
       ],
       "accountability": false
     },
