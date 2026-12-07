@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T12:59:46.479Z",
+  "updated": "2026-12-07T14:51:37.269Z",
   "window_days": 30,
   "feeds": [
     {
@@ -53,6 +53,185 @@
     }
   ],
   "items": [
+    {
+      "title": "‘We are going to make life very difficult for criminals’: Mashaba vows to tackle hijacked buildings and corruption",
+      "link": "https://iol.co.za/news/politics/2026-12-07-we-are-going-to-make-life-very-difficult-for-criminals-mashaba-vows-to-tackle-hijacked-buildings-and-corruption/",
+      "source": "IOL",
+      "published": "2026-12-07T13:30:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": true
+    },
+    {
+      "title": "Another legal setback for Mbalula as court rejects ANC bid to appeal Lungisa ruling",
+      "link": "https://www.news24.com/politics/another-legal-setback-for-mbalula-as-court-rejects-anc-bid-to-appeal-lungisa-ruling-20261207-0808",
+      "source": "News24",
+      "published": "2026-12-07T13:29:16.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": true
+    },
+    {
+      "title": "'No need to panic' — Coalition partners tell Gauteng to calm down as EFF walks out",
+      "link": "https://iol.co.za/news/politics/2026-12-07-no-need-to-panic-coalition-partners-tell-gauteng-to-calm-down-as-eff-walks-out/",
+      "source": "IOL",
+      "published": "2026-12-07T13:09:58.000Z",
+      "parties": [
+        "eff",
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "‘A lot of things could change’: DA warns KZN GPU may not survive",
+      "link": "https://www.news24.com/politics/a-lot-of-things-could-change-da-warns-kzn-gpu-may-not-survive-20261207-0775",
+      "source": "News24",
+      "published": "2026-12-07T12:58:44.000Z",
+      "parties": [
+        "anc",
+        "da",
+        "ifp"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Joburg is R14bn in debt with eight days’ funds in the bank – Here’s Mashaba’s rescue plan",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/johannesburg-r14-billion-eight-days-funds-bank-mashaba-rescue-plan/",
+      "source": "The Citizen",
+      "published": "2026-12-07T12:24:09.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Ramokgopa backtracks on early ANC conference call: ‘I was taken out of context’",
+      "link": "https://www.news24.com/politics/ramokgopa-backtracks-on-early-anc-conference-call-i-was-taken-out-of-context-20261207-0662",
+      "source": "News24",
+      "published": "2026-12-07T11:02:23.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "ANC faces mounting financial crisis as liquidation threat looms",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/anc-faces-mounting-financial-crisis-as-liquidation-threat-looms/",
+      "source": "The Citizen",
+      "published": "2026-12-07T06:00:00.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Tshwane coalition on brink as EFF walks out over power struggle",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/tshwane-coalition-on-brink-as-eff-walks-out-over-power-struggle/",
+      "source": "The Citizen",
+      "published": "2026-12-07T05:22:00.000Z",
+      "parties": [
+        "anc",
+        "eff"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Why Zille and Kwankwa failed to turn mayoral bids into power",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/why-zille-and-kwankwa-failed-to-turn-mayoral-bids-into-power/",
+      "source": "The Citizen",
+      "published": "2026-12-07T04:45:00.000Z",
+      "parties": [
+        "da"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "ANC candidate takes party to court over removal from election list",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/anc-candidate-takes-party-to-court-over-removal-from-election-list/",
+      "source": "The Citizen",
+      "published": "2026-12-07T04:23:00.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": true
+    },
+    {
+      "title": "MK party fires back at ANC as Ekurhuleni coalition descends into turmoil",
+      "link": "https://www.citizen.co.za/news/south-africa/elections/mk-party-fires-back-anc-ekurhuleni-coalition-descends-turmoil/",
+      "source": "The Citizen",
+      "published": "2026-12-07T01:20:47.000Z",
+      "parties": [
+        "anc",
+        "eff",
+        "mkp"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Forget a communist rebirth — SA’s real crisis is unexamined neoliberal orthodoxy",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-06-forget-a-communist-rebirth-sas-real-crisis-is-unexamined-neoliberal-orthodoxy/",
+      "source": "Daily Maverick",
+      "published": "2026-12-06T20:53:54.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "ANALYSIS: The ANC is losing its grip — and South African politics is changing",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-06-the-anc-is-losing-its-grip-and-south-african-politics-is-changing/",
+      "source": "Daily Maverick",
+      "published": "2026-12-06T19:48:44.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "FRONTS AND FAKES: Convicted ex-cop Paul Scheepers, who debugged DA cellphones, faces jail as court rejects challenge",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-06-convicted-ex-cop-paul-scheepers-who-debugged-da-cellphones-faces-jail-as-court-rejects-challenge/",
+      "source": "Daily Maverick",
+      "published": "2026-12-06T19:30:08.000Z",
+      "parties": [
+        "da"
+      ],
+      "accountability": true
+    },
+    {
+      "title": "In case you missed it: ANC leadership shake-up | 122 bodies found | Prasa clears the air over Langa wall",
+      "link": "https://www.citizen.co.za/news/in-case-you-missed-it-anc-leadership-shake-up-122-bodies-found-prasa-clears-the-air-over-langa-wall/",
+      "source": "The Citizen",
+      "published": "2026-12-06T18:00:00.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "After Tshwane, Ekurhuleni coalition also splits: EFF, MKP left out of executive, for now",
+      "link": "https://www.news24.com/politics/after-tshwane-ekurhuleni-coalition-also-splits-eff-mkp-left-out-of-executive-for-now-20261206-1063",
+      "source": "News24",
+      "published": "2026-12-06T17:50:53.000Z",
+      "parties": [
+        "anc",
+        "eff",
+        "mkp",
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Ramokgopa’s call for early ANC conference is a red herring, her colleagues say",
+      "link": "https://www.news24.com/politics/ramokgopas-call-for-early-anc-conference-is-a-red-herring-her-colleagues-say-20261206-0944",
+      "source": "News24",
+      "published": "2026-12-06T15:45:27.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
     {
       "title": "Could we have a new ANC president as early as April 2027?",
       "link": "https://www.citizen.co.za/news/could-we-have-a-new-anc-president-as-early-as-april/",
@@ -691,26 +870,6 @@
       "accountability": false
     },
     {
-      "title": "ANC cites last-minute demands as Moya postpones Tshwane MMC announcement",
-      "link": "https://www.news24.com/politics/anc-cites-last-minute-demands-as-moya-postpones-tshwane-mmc-announcement-20261201-1041",
-      "source": "News24",
-      "published": "2026-12-01T17:23:46.000Z",
-      "parties": [
-        "anc"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Last Joburg MMCs named. Now comes the hard part",
-      "link": "https://www.news24.com/southafrica/news/last-joburg-mmcs-named-now-comes-the-hard-part-20261201-0934",
-      "source": "News24",
-      "published": "2026-12-01T15:43:10.000Z",
-      "parties": [
-        "anc"
-      ],
-      "accountability": false
-    },
-    {
       "title": "Traditional affairs minister calls for safe practices ahead of customary initiation season",
       "link": "https://www.citizen.co.za/news/traditional-affairs-minister-calls-for-safe-practices-ahead-of-customary-initiation-season/",
       "source": "The Citizen",
@@ -728,16 +887,6 @@
       "parties": [
         "anc",
         "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Ramaphosa vs Mbeki: Battle for ANC’s history",
-      "link": "https://www.citizen.co.za/news/opinion/ramaphosa-vs-mbeki-battle-for-ancs-history/",
-      "source": "The Citizen",
-      "published": "2026-12-01T06:00:00.000Z",
-      "parties": [
-        "anc"
       ],
       "accountability": false
     },
@@ -1100,16 +1249,6 @@
       "accountability": true
     },
     {
-      "title": "‘Judge me by what we do from this day,’ says Mashaba as he takes Joburg mayor's chain",
-      "link": "https://www.news24.com/southafrica/news/judge-me-by-what-we-do-from-this-day-says-mashaba-as-he-takes-joburg-mayors-chain-20261128-0344",
-      "source": "News24",
-      "published": "2026-11-28T05:44:32.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "LOCAL ELECTIONS 2026: Mashaba’s manoeuvres win the day as ANC-ActionSA claim Gauteng, leaving DA in the cold",
       "link": "https://www.dailymaverick.co.za/article/2026-11-27-mashabas-manoeuvres-win-the-day-as-anc-actionsa-claim-gauteng-leaving-da-in-the-cold/",
       "source": "Daily Maverick",
@@ -1151,16 +1290,6 @@
         "anc",
         "da",
         "mkp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "In case you missed it: Mashaba beats Zille for Joburg | ConCourt keeps NHI Act alive | OR Tambo blackout sparks fury",
-      "link": "https://www.citizen.co.za/news/in-case-you-missed-it-27-november-2026/",
-      "source": "The Citizen",
-      "published": "2026-11-27T18:00:00.000Z",
-      "parties": [
-        "actionsa"
       ],
       "accountability": false
     },
@@ -1298,16 +1427,6 @@
       "parties": [
         "da",
         "mkp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "DA secures mayorship in Nelson Mandela Bay",
-      "link": "https://www.citizen.co.za/news/south-africa/elections/just-in-da-secures-mayorship-in-nelson-mandela-bay/",
-      "source": "The Citizen",
-      "published": "2026-11-27T11:12:01.000Z",
-      "parties": [
-        "da"
       ],
       "accountability": false
     },
@@ -1689,16 +1808,6 @@
       "accountability": false
     },
     {
-      "title": "She’s 19 years old: Meet Naledi Khumalo, the country’s youngest councillor",
-      "link": "https://www.news24.com/politics/shes-19-years-old-meet-naledi-khumalo-the-countrys-youngest-councillor-20261121-0993",
-      "source": "News24",
-      "published": "2026-11-22T19:04:41.000Z",
-      "parties": [
-        "eff"
-      ],
-      "accountability": false
-    },
-    {
       "title": "DA and FF Plus enter coalitions in some hung councils in Western Cape",
       "link": "https://www.news24.com/politics/da-and-ff-plus-enter-coalitions-in-some-hung-councils-in-western-cape-20261122-1085",
       "source": "News24",
@@ -1720,35 +1829,12 @@
       "accountability": false
     },
     {
-      "title": "ANC draws MKP into grand coalition with ActionSA, as national executive meets to seal deal",
-      "link": "https://www.news24.com/politics/anc-draws-mkp-into-grand-coalition-with-actionsa-as-national-executive-meets-to-seal-deal-20261121-1135",
-      "source": "News24",
-      "published": "2026-11-21T19:20:08.000Z",
-      "parties": [
-        "anc",
-        "mkp",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "Rassie Erasmus ban: Gayton McKenzie accuses World Rugby of ‘punishing’ first",
       "link": "https://www.citizen.co.za/sport/rugby/rassie-erasmus-ban-gayton-mckenzie-accuses-world-rugby-punishing-first/",
       "source": "The Citizen",
       "published": "2026-11-21T14:48:47.000Z",
       "parties": [
         "pa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Inanda MKP organiser killed in historic ward that ended 30 years of ANC rule",
-      "link": "https://www.news24.com/politics/inanda-mkp-organiser-killed-in-historic-ward-that-ended-30-years-of-anc-rule-20261121-0847",
-      "source": "News24",
-      "published": "2026-11-21T14:09:48.000Z",
-      "parties": [
-        "anc",
-        "mkp"
       ],
       "accountability": false
     },
@@ -1779,17 +1865,6 @@
       "accountability": false
     },
     {
-      "title": "UDM courts wider coalition bloc in Buffalo City, as ANC nears deal with EFF, SACP",
-      "link": "https://www.news24.com/politics/udm-courts-wider-coalition-bloc-in-buffalo-city-as-anc-nears-deal-with-eff-sacp-20261119-0998",
-      "source": "News24",
-      "published": "2026-11-19T16:39:28.000Z",
-      "parties": [
-        "anc",
-        "eff"
-      ],
-      "accountability": false
-    },
-    {
       "title": "Kingmaker PA takes second Western Cape mayorship – this time in troubled Kannaland",
       "link": "https://www.news24.com/politics/kingmaker-pa-takes-second-western-cape-mayorship-this-time-in-troubled-kannaland-20261119-0778",
       "source": "News24",
@@ -1798,17 +1873,6 @@
         "pa"
       ],
       "accountability": false
-    },
-    {
-      "title": "Mashaba joins Malema’s court fight with Zille, denying EFF influence over Joburg tenders",
-      "link": "https://www.news24.com/politics/for-am-mashaba-joins-malemas-court-fight-with-zille-denying-eff-influence-over-joburg-tenders-20261119-0334",
-      "source": "News24",
-      "published": "2026-11-19T09:04:28.000Z",
-      "parties": [
-        "eff",
-        "actionsa"
-      ],
-      "accountability": true
     },
     {
       "title": "Knysna in limbo as PA and ANC emerge as kingmakers in Western Cape hung councils",
@@ -1886,16 +1950,6 @@
       "parties": [
         "anc",
         "pa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Malema signals EFF leadership review after local-election losses",
-      "link": "https://iol.co.za/sunday-tribune/news/2026-11-16-malema-signals-eff-leadership-review-after-local-election-losses/",
-      "source": "IOL",
-      "published": "2026-11-16T12:00:00.000Z",
-      "parties": [
-        "eff"
       ],
       "accountability": false
     },
@@ -2125,17 +2179,6 @@
       "published": "2026-11-07T16:34:45.000Z",
       "parties": [
         "ifp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "LOCAL ELECTIONS 2026: DA needs FF+, Knysna Civic Association to govern troubled coastal town",
-      "link": "https://www.dailymaverick.co.za/article/2026-11-06-da-needs-ff-knysna-civic-association-to-govern-troubled-coastal-town/",
-      "source": "Daily Maverick",
-      "published": "2026-11-06T17:37:41.000Z",
-      "parties": [
-        "da",
-        "ffplus"
       ],
       "accountability": false
     }
