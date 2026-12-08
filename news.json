@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T14:51:37.269Z",
+  "updated": "2026-12-08T15:16:13.707Z",
   "window_days": 30,
   "feeds": [
     {
@@ -7,7 +7,7 @@
       "homepage": "https://www.dailymaverick.co.za",
       "url": "https://www.dailymaverick.co.za/dmrss/",
       "ok": true,
-      "items": 51
+      "items": 50
     },
     {
       "source": "News24",
@@ -53,6 +53,138 @@
     }
   ],
   "items": [
+    {
+      "title": "No social media, no job: Malema's warning to EFF councillors",
+      "link": "https://iol.co.za/news/politics/2026-12-08-no-social-media-no-job-malemas-warning-to-eff-councillors/",
+      "source": "IOL",
+      "published": "2026-12-08T14:21:00.000Z",
+      "parties": [
+        "eff"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "IFP takes KZN municipality to court over ‘unlawful’ ID demand that cost it speaker’s seat",
+      "link": "https://www.news24.com/southafrica/news/ifp-takes-kzn-municipality-to-court-over-unlawful-id-demand-that-cost-it-speakers-seat-20261208-0849",
+      "source": "News24",
+      "published": "2026-12-08T14:10:53.000Z",
+      "parties": [
+        "ifp"
+      ],
+      "accountability": true
+    },
+    {
+      "title": "PA takes stock of ‘worst’ Joburg performance by firing Kenny Kunene",
+      "link": "https://www.news24.com/politics/pa-takes-stock-of-worst-joburg-performance-by-firing-kenny-kunene-20261208-0775",
+      "source": "News24",
+      "published": "2026-12-08T12:58:04.000Z",
+      "parties": [
+        "pa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "‘Poor performance must have consequences’: McKenzie fires Kenny Kunene after PA losses",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/poor-performance-consequences-mckenzie-fires-kenny-kunene-pa-losses/",
+      "source": "The Citizen",
+      "published": "2026-12-08T09:00:40.000Z",
+      "parties": [
+        "pa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "MKP to rein in party members due to infighting over municipal jobs",
+      "link": "https://www.news24.com/politics/mkp-to-rein-in-party-members-due-to-infighting-over-municipal-jobs-20261208-0516",
+      "source": "News24",
+      "published": "2026-12-08T08:36:22.000Z",
+      "parties": [
+        "mkp"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mashaba to cut more than 50 positions in mayor’s and MMCs’ offices",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/mashaba-to-cut-more-than-50-positions-in-mayors-and-mmcs-offices/",
+      "source": "The Citizen",
+      "published": "2026-12-08T08:32:35.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Predecessors’ fate for Ramaphosa? ANC history suggests early exit",
+      "link": "https://www.citizen.co.za/news/opinion/predecessors-fate-for-ramaphosa-anc-history-suggests-early-exit/",
+      "source": "The Citizen",
+      "published": "2026-12-08T06:00:00.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mashaba must bite the R78bn bullet to save collapsing Joburg",
+      "link": "https://www.citizen.co.za/news/opinion/mashaba-must-bite-the-r78bn-bullet-to-save-collapsing-joburg/",
+      "source": "The Citizen",
+      "published": "2026-12-08T05:00:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Gauteng metro coalition talks drag on as Lesufi fights ANC region over exec appointments",
+      "link": "https://www.news24.com/politics/gauteng-metro-coalition-talks-drag-on-as-lesufi-fights-anc-region-over-exec-appointments-20261207-1259",
+      "source": "News24",
+      "published": "2026-12-08T04:56:27.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Ramokgopa rejects early ANC conference calls amid leadership discussions",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/ramokgopa-rejects-early-anc-conference-calls-amid-leadership-battle/",
+      "source": "The Citizen",
+      "published": "2026-12-08T02:57:02.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "BURNING METROS OP-ED: After its 2026 local election rout, the ANC courts Zuma instead of fixing itself",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-07-hat-in-hand-how-the-anc-inverted-the-prodigal-son-parable/",
+      "source": "Daily Maverick",
+      "published": "2026-12-07T22:00:00.000Z",
+      "parties": [
+        "anc",
+        "da",
+        "mkp"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "LOCAL ELECTIONS 2026: Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/",
+      "source": "Daily Maverick",
+      "published": "2026-12-07T21:47:25.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Pemmy Majodina went to ANC study groups despite PSC’s warnings for civil servants",
+      "link": "https://www.news24.com/politics/pemmy-majodina-went-to-anc-study-groups-despite-pscs-warnings-for-civil-servants-20261207-1062",
+      "source": "News24",
+      "published": "2026-12-07T17:43:21.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": true
+    },
     {
       "title": "‘We are going to make life very difficult for criminals’: Mashaba vows to tackle hijacked buildings and corruption",
       "link": "https://iol.co.za/news/politics/2026-12-07-we-are-going-to-make-life-very-difficult-for-criminals-mashaba-vows-to-tackle-hijacked-buildings-and-corruption/",
@@ -719,16 +851,6 @@
       "accountability": false
     },
     {
-      "title": "ANC pays tribute to late KZN traditional leader's chairperson Inkosi Shinga",
-      "link": "https://iol.co.za/sunday-tribune/news/2026-12-02-anc-pays-tribute-to-late-kzn-traditional-leaders-chairperson-inkosi-shinga/",
-      "source": "IOL",
-      "published": "2026-12-02T16:00:00.000Z",
-      "parties": [
-        "anc"
-      ],
-      "accountability": false
-    },
-    {
       "title": "‘They butchered the branches’: ANC members turn on KZN leadership over MKP deal",
       "link": "https://www.news24.com/politics/they-butchered-the-branches-anc-members-turn-on-kzn-leadership-over-mkp-deal-20261202-0914",
       "source": "News24",
@@ -1155,16 +1277,6 @@
       "accountability": false
     },
     {
-      "title": "Mashaba moves to appoint Beaumont as Johannesburg chief of staff",
-      "link": "https://iol.co.za/the-star/city-watch/2026-11-29-mashaba-moves-to-appoint-beaumont-as-johannesburg-chief-of-staff/",
-      "source": "IOL",
-      "published": "2026-11-29T10:00:00.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "SPLINTERING PACT: GNU’s future in the balance as ANC-DA relations hit the rocks",
       "link": "https://www.dailymaverick.co.za/article/2026-11-29-gnus-future-in-the-balance-as-anc-da-relations-hit-the-rocks/",
       "source": "Daily Maverick",
@@ -1214,16 +1326,6 @@
       "parties": [
         "anc",
         "da"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Mashaba summons Joburg Water and City Power bosses in first act as Joburg mayor",
-      "link": "https://www.news24.com/politics/mashaba-summons-joburg-water-and-city-power-bosses-in-first-act-as-joburg-mayor-20261128-0817",
-      "source": "News24",
-      "published": "2026-11-28T13:38:37.000Z",
-      "parties": [
-        "actionsa"
       ],
       "accountability": false
     },
@@ -1797,17 +1899,6 @@
       "accountability": false
     },
     {
-      "title": "ANALYSIS: Julius Malema — feared no longer",
-      "link": "https://www.dailymaverick.co.za/article/2026-11-22-julius-malema-feared-no-longer/",
-      "source": "Daily Maverick",
-      "published": "2026-11-22T22:21:45.000Z",
-      "parties": [
-        "eff",
-        "mkp"
-      ],
-      "accountability": false
-    },
-    {
       "title": "DA and FF Plus enter coalitions in some hung councils in Western Cape",
       "link": "https://www.news24.com/politics/da-and-ff-plus-enter-coalitions-in-some-hung-councils-in-western-cape-20261122-1085",
       "source": "News24",
@@ -1815,16 +1906,6 @@
       "parties": [
         "da",
         "ffplus"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Zuma warns MK Party councillors against divisions and infighting",
-      "link": "https://iol.co.za/news/politics/2026-11-22-zuma-warns-mk-party-councillors-against-divisions-and-infighting/",
-      "source": "IOL",
-      "published": "2026-11-22T09:44:53.000Z",
-      "parties": [
-        "mkp"
       ],
       "accountability": false
     },
@@ -2159,26 +2240,6 @@
       "published": "2026-11-08T22:12:09.000Z",
       "parties": [
         "pa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "‘All of us were scared’: KZN averts elections bloodbath",
-      "link": "https://www.citizen.co.za/news/south-africa/elections/all-of-us-were-scared-kwazulu-natal-averts-elections-bloodbath/",
-      "source": "The Citizen",
-      "published": "2026-11-08T08:41:14.000Z",
-      "parties": [
-        "ifp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Hlabisa to convene special meeting with Cogta MECs after hung council results",
-      "link": "https://www.news24.com/politics/elections/hlabisa-to-convene-special-meeting-with-cogta-mecs-after-hung-council-results-20261107-0994",
-      "source": "News24",
-      "published": "2026-11-07T16:34:45.000Z",
-      "parties": [
-        "ifp"
       ],
       "accountability": false
     }
