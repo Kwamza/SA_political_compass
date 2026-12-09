@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:16:13.707Z",
+  "updated": "2026-12-09T17:43:16.484Z",
   "window_days": 30,
   "feeds": [
     {
@@ -7,7 +7,7 @@
       "homepage": "https://www.dailymaverick.co.za",
       "url": "https://www.dailymaverick.co.za/dmrss/",
       "ok": true,
-      "items": 50
+      "items": 51
     },
     {
       "source": "News24",
@@ -53,6 +53,97 @@
     }
   ],
   "items": [
+    {
+      "title": "Joburg workers to miss December bonuses as City faces cash crisis",
+      "link": "https://iol.co.za/news/politics/2026-12-09-joburg-workers-to-miss-december-bonuses-as-city-faces-cash-crisis/",
+      "source": "IOL",
+      "published": "2026-12-09T17:39:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "WATCH: DA councillor alleges assault while confronting illegal dumping in Durban",
+      "link": "https://iol.co.za/thepost/news/2026-12-09-watch-da-councillor-alleges-assault-while-confronting-illegal-dumping-in-durban/",
+      "source": "IOL",
+      "published": "2026-12-09T15:10:45.000Z",
+      "parties": [
+        "da"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "POLITICALLY AWEH: It’s Dezemba — Mashaba is mayor again, and the GBV plan is still unfunded",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-09-its-dezemba-mashaba-is-mayor-again-and-the-gbv-plan-is-still-unfunded/",
+      "source": "Daily Maverick",
+      "published": "2026-12-09T11:30:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "DA’s Geordin Hill-Lewis faces 2029 trap",
+      "link": "https://www.citizen.co.za/news/opinion/das-geordin-hill-lewis-faces-2029-trap/",
+      "source": "The Citizen",
+      "published": "2026-12-09T06:00:00.000Z",
+      "parties": [
+        "da"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "OP-ED: No normal sport — did SA trade Hassan Howa’s principle for reconciliation?",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-09-no-normal-sport-did-sa-trade-hassan-howas-principle-for-reconciliation/",
+      "source": "Daily Maverick",
+      "published": "2026-12-09T05:30:00.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mashaba’s Joburg job cuts are a start",
+      "link": "https://www.citizen.co.za/news/opinion/mashabas-joburg-job-cuts-are-a-start/",
+      "source": "The Citizen",
+      "published": "2026-12-09T04:00:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "CITY LIMITS: A R220bn hole — Mashaba’s 100-day action plan battle begins in broken Johannesburg",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-08-a-r220bn-hole-mashabas-100-day-action-plan-battle-begins-in-broken-johannesburg/",
+      "source": "Daily Maverick",
+      "published": "2026-12-08T23:42:34.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "In case you missed it: Mashaba to cut 40% of staff | Malema reprimands councillors | Miss SA receives her crown",
+      "link": "https://www.citizen.co.za/news/in-case-you-missed-it-8-december-2026/",
+      "source": "The Citizen",
+      "published": "2026-12-08T18:13:46.000Z",
+      "parties": [
+        "eff",
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "‘That’s why you’ll never govern’: Malema warns EFF councillors over party’s image",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/julius-malema-eff-councillors-induction/",
+      "source": "The Citizen",
+      "published": "2026-12-08T15:16:27.000Z",
+      "parties": [
+        "eff"
+      ],
+      "accountability": false
+    },
     {
       "title": "No social media, no job: Malema's warning to EFF councillors",
       "link": "https://iol.co.za/news/politics/2026-12-08-no-social-media-no-job-malemas-warning-to-eff-councillors/",
@@ -800,16 +891,6 @@
       "accountability": false
     },
     {
-      "title": "ANALYSIS: The ANC won’t publicly admit corruption, chaos caused its electoral decline",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-02-the-anc-wont-publicly-admit-corruption-chaos-caused-its-electoral-decline/",
-      "source": "Daily Maverick",
-      "published": "2026-12-02T21:21:05.000Z",
-      "parties": [
-        "anc"
-      ],
-      "accountability": true
-    },
-    {
       "title": "In case you missed it: Malema calls for re-elections | Alleged funeral parlour fraud | Coetzé shatters swimming world record",
       "link": "https://www.citizen.co.za/news/in-case-you-missed-it-2-december-2026/",
       "source": "The Citizen",
@@ -1181,26 +1262,6 @@
       "accountability": false
     },
     {
-      "title": "OVERSIGHT BLITZ: Mashaba targets water, power crises in first weekend back as mayor",
-      "link": "https://www.dailymaverick.co.za/article/2026-11-29-mashaba-targets-water-power-crises-in-first-weekend-back-as-mayor/",
-      "source": "Daily Maverick",
-      "published": "2026-11-29T21:50:38.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "UNREAD | Mashaba pips Zille in Joburg, Transnet graft ruling, and Butch James on France final",
-      "link": "https://www.news24.com/multimedia/unread-mashaba-pips-zille-in-joburg-transnet-graft-ruling-and-butch-james-on-france-final-20261128-0948",
-      "source": "News24",
-      "published": "2026-11-29T19:12:31.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "Inside the ANC–MKP deal that sidelined the DA in KwaZulu-Natal",
       "link": "https://www.news24.com/politics/inside-the-ancmkp-deal-that-sidelined-the-da-in-kwazulu-natal-20261128-1041",
       "source": "News24",
@@ -1211,16 +1272,6 @@
         "mkp"
       ],
       "accountability": false
-    },
-    {
-      "title": "Mashaba spends first Sunday as Joburg mayor touring water and electricity infrastructure",
-      "link": "https://www.news24.com/politics/mashaba-spends-first-sunday-as-joburg-mayor-touring-water-and-electricity-infrastructure-20261129-1075",
-      "source": "News24",
-      "published": "2026-11-29T17:56:18.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": true
     },
     {
       "title": "One donor gives millions to ActionSA, ACDP, BOSA, DA, IFP and PA in Q2",
@@ -1245,16 +1296,6 @@
         "da"
       ],
       "accountability": true
-    },
-    {
-      "title": "Mashaba blames poor infrastructure investment for dry taps during Brixton Reservoir visit",
-      "link": "https://www.citizen.co.za/news/mashaba-blames-poor-infrastructure-investment-for-dry-taps-during-brixton-reservoir-visit/",
-      "source": "The Citizen",
-      "published": "2026-11-29T14:24:07.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": false
     },
     {
       "title": "Hlabisa weighs options after eight municipalities fail to constitute councils",
@@ -1496,17 +1537,6 @@
       "parties": [
         "da",
         "eff"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Thabani Nyawose re-elected eThekwini council Speaker",
-      "link": "https://iol.co.za/sunday-tribune/news/2026-11-27-thabani-nyawose-re-elected-ethekwini-council-speaker/",
-      "source": "IOL",
-      "published": "2026-11-27T12:40:00.000Z",
-      "parties": [
-        "anc",
-        "da"
       ],
       "accountability": false
     },
@@ -1887,18 +1917,6 @@
       "accountability": false
     },
     {
-      "title": "LOCAL ELECTIONS 2026: ANC, MK set to join forces for Gauteng, KZN",
-      "link": "https://www.dailymaverick.co.za/article/2026-11-23-mashaba-set-for-joburg-mayoralty-as-anc-actionsa-mk-and-eff-seal-metro-pact/",
-      "source": "Daily Maverick",
-      "published": "2026-11-23T00:36:25.000Z",
-      "parties": [
-        "anc",
-        "eff",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "DA and FF Plus enter coalitions in some hung councils in Western Cape",
       "link": "https://www.news24.com/politics/da-and-ff-plus-enter-coalitions-in-some-hung-councils-in-western-cape-20261122-1085",
       "source": "News24",
@@ -2217,29 +2235,6 @@
       "published": "2026-11-10T11:00:00.000Z",
       "parties": [
         "risemzansi"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "LOCAL ELECTIONS 2026: KZN coalition dilemma: Will election losers find their way back to power?",
-      "link": "https://www.dailymaverick.co.za/article/2026-11-08-kzn-coalition-dilemma-will-election-losers-find-their-way-back-to-power/",
-      "source": "Daily Maverick",
-      "published": "2026-11-08T22:34:09.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "mkp",
-        "ifp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "LOCAL ELECTIONS 2026: SACP’s strong showing signals end of the Tripartite Alliance",
-      "link": "https://www.dailymaverick.co.za/article/2026-11-08-sacps-strong-showing-signals-end-of-the-tripartite-alliance/",
-      "source": "Daily Maverick",
-      "published": "2026-11-08T22:12:09.000Z",
-      "parties": [
-        "pa"
       ],
       "accountability": false
     }
