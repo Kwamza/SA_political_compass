@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T17:43:16.484Z",
+  "updated": "2026-12-10T19:21:41.076Z",
   "window_days": 30,
   "feeds": [
     {
@@ -27,8 +27,8 @@
       "source": "GroundUp",
       "homepage": "https://groundup.org.za",
       "url": "https://groundup.org.za/sitenews/rss/",
-      "ok": true,
-      "items": 15
+      "ok": false,
+      "error": "HTTP 403"
     },
     {
       "source": "The Citizen",
@@ -53,6 +53,76 @@
     }
   ],
   "items": [
+    {
+      "title": "Watch – Mashaba says Gauteng’s metros need 25 years to fix",
+      "link": "https://www.dailymaverick.co.za/video/2026-12-10-watch-mashaba-says-gautengs-metros-need-25-years-to-fix/",
+      "source": "Daily Maverick",
+      "published": "2026-12-10T19:35:10.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "‘Reject your own increase’: Mtolo takes aim at EFF over Ramaphosa pay hike",
+      "link": "https://iol.co.za/news/politics/2026-12-10-reject-your-own-increase-mtolo-takes-aim-at-eff-over-ramaphosa-pay-hike/",
+      "source": "IOL",
+      "published": "2026-12-10T16:52:00.000Z",
+      "parties": [
+        "eff"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Herman Mashaba disconnects water and electricity at Joburg properties as he targets millions in unpaid bills",
+      "link": "https://iol.co.za/news/crime-and-courts/2026-12-10-herman-mashaba-disconnects-water-and-electricity-at-joburg-properties-as-he-targets-millions-in-unpaid-bills/",
+      "source": "IOL",
+      "published": "2026-12-10T16:51:21.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Large defaulters targeted but Mashaba warned against ‘extracting’ from struggling ratepayers",
+      "link": "https://www.citizen.co.za/news/mashaba-extracting-struggling-ratepayers/",
+      "source": "The Citizen",
+      "published": "2026-12-10T09:08:06.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "The people have spoken and voters are demanding change",
+      "link": "https://www.citizen.co.za/news/opinion/the-people-have-spoken-and-voters-are-demanding-change/",
+      "source": "The Citizen",
+      "published": "2026-12-10T06:00:00.000Z",
+      "parties": [
+        "da"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "EFF blasts Ramaphosa pay hike: ‘Parliament not an ATM for failed President’",
+      "link": "https://www.citizen.co.za/news/eff-blasts-ramaphosa-pay-hike-parliament-not-atm-failed-president/",
+      "source": "The Citizen",
+      "published": "2026-12-10T02:46:30.000Z",
+      "parties": [
+        "eff"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "‘The answer to that question is no’: Ramaphosa says he will not resign as president",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/ramaphosa-says-he-will-resign-and-president/",
+      "source": "The Citizen",
+      "published": "2026-12-09T18:28:01.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
     {
       "title": "Joburg workers to miss December bonuses as City faces cash crisis",
       "link": "https://iol.co.za/news/politics/2026-12-09-joburg-workers-to-miss-december-bonuses-as-city-faces-cash-crisis/",
@@ -135,6 +205,26 @@
       "accountability": false
     },
     {
+      "title": "ANC under IEC probe over undisclosed R9.68m donation",
+      "link": "https://www.news24.com/politics/anc-under-iec-probe-over-undisclosed-r968m-donation-20261208-0980",
+      "source": "News24",
+      "published": "2026-12-08T16:21:52.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": true
+    },
+    {
+      "title": "PA takes stock of ‘worst’ Joburg performance by firing Kenny Kunene",
+      "link": "https://www.news24.com/politics/pa-takes-stock-of-worst-joburg-performance-by-firing-kenny-kunene-20261208-0775",
+      "source": "News24",
+      "published": "2026-12-08T16:14:46.000Z",
+      "parties": [
+        "pa"
+      ],
+      "accountability": false
+    },
+    {
       "title": "‘That’s why you’ll never govern’: Malema warns EFF councillors over party’s image",
       "link": "https://www.citizen.co.za/news/south-africa/politics/julius-malema-eff-councillors-induction/",
       "source": "The Citizen",
@@ -163,16 +253,6 @@
         "ifp"
       ],
       "accountability": true
-    },
-    {
-      "title": "PA takes stock of ‘worst’ Joburg performance by firing Kenny Kunene",
-      "link": "https://www.news24.com/politics/pa-takes-stock-of-worst-joburg-performance-by-firing-kenny-kunene-20261208-0775",
-      "source": "News24",
-      "published": "2026-12-08T12:58:04.000Z",
-      "parties": [
-        "pa"
-      ],
-      "accountability": false
     },
     {
       "title": "‘Poor performance must have consequences’: McKenzie fires Kenny Kunene after PA losses",
@@ -850,16 +930,6 @@
       "accountability": false
     },
     {
-      "title": "Citizenship row goes global as AfriForum takes ANC MP’s remarks to UN",
-      "link": "https://www.citizen.co.za/news/south-africa/politics/citizenship-row-goes-global-as-afriforum-takes-anc-mp-un/",
-      "source": "The Citizen",
-      "published": "2026-12-03T08:38:05.000Z",
-      "parties": [
-        "anc"
-      ],
-      "accountability": false
-    },
-    {
       "title": "Alliance against DA is ‘doomed’ as Joburg coalition fights erupt",
       "link": "https://www.citizen.co.za/news/south-africa/politics/alliance-against-da-is-doomed-as-joburg-coalition-fights-erupt/",
       "source": "The Citizen",
@@ -1202,42 +1272,12 @@
       "accountability": false
     },
     {
-      "title": "ActionSA has a narrow window to prove it can deliver, say analysts",
-      "link": "https://www.citizen.co.za/news/south-africa/politics/actionsa-has-a-narrow-window-to-prove-it-can-deliver-say-analysts/",
-      "source": "The Citizen",
-      "published": "2026-11-30T06:01:00.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "‘Too important to abandon’: DA unlikely to quit GNU despite coalition tensions",
       "link": "https://www.citizen.co.za/news/south-africa/politics/da-unlikely-to-quit-gnu-despite-coalition-tensions/",
       "source": "The Citizen",
       "published": "2026-11-30T05:30:00.000Z",
       "parties": [
         "da"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Mashaba warned not to stray from pledges to tackle Jozi’s woes",
-      "link": "https://www.citizen.co.za/news/mashaba-warned-not-to-stray-from-pledges-to-tackle-jozis-woes/",
-      "source": "The Citizen",
-      "published": "2026-11-30T05:00:00.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Do-or-die scenario for Mashaba",
-      "link": "https://www.citizen.co.za/news/opinion/do-or-die-scenario-for-mashaba/",
-      "source": "The Citizen",
-      "published": "2026-11-30T04:16:00.000Z",
-      "parties": [
-        "actionsa"
       ],
       "accountability": false
     },
@@ -1864,18 +1904,6 @@
       "accountability": false
     },
     {
-      "title": "‘We were controlling him’: Zille fights Malema’s gag bid with his own words",
-      "link": "https://www.news24.com/politics/we-were-controlling-him-zille-fights-malemas-gag-bid-with-his-own-words-20261123-1025",
-      "source": "News24",
-      "published": "2026-11-23T17:06:31.000Z",
-      "parties": [
-        "da",
-        "eff",
-        "actionsa"
-      ],
-      "accountability": true
-    },
-    {
       "title": "FIRST COUNCIL SITTING: LIVE: ANC Joburg rejects ActionSA PR seat",
       "link": "https://www.dailymaverick.co.za/article/2026-11-23-live-joburgs-new-council-sits-for-the-first-time/",
       "source": "Daily Maverick",
@@ -2205,36 +2233,6 @@
       "published": "2026-11-11T10:39:00.000Z",
       "parties": [
         "ifp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "RISE Mzansi and GOOD secure six Cape Town council seats",
-      "link": "https://iol.co.za/capeargus/news/2026-11-10-rise-mzansi-and-good-secure-six-cape-town-council-seats/",
-      "source": "IOL",
-      "published": "2026-11-10T12:00:00.000Z",
-      "parties": [
-        "risemzansi"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "SA Tourism CEO’s suspension costs state more than R6.1m",
-      "link": "https://iol.co.za/the-star/news/2026-11-10-sa-tourism-ceos-suspension-costs-state-more-than-r61m/",
-      "source": "IOL",
-      "published": "2026-11-10T11:38:24.000Z",
-      "parties": [
-        "good"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "RISE Mzansi-GOOD partnership wins 23 council seats across 12 municipalities",
-      "link": "https://iol.co.za/capetimes/2026-11-10-rise-mzansi-good-partnership-wins-23-council-seats-across-12-municipalities/",
-      "source": "IOL",
-      "published": "2026-11-10T11:00:00.000Z",
-      "parties": [
-        "risemzansi"
       ],
       "accountability": false
     }
