@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T19:21:41.076Z",
+  "updated": "2026-12-11T20:34:43.099Z",
   "window_days": 30,
   "feeds": [
     {
@@ -7,7 +7,7 @@
       "homepage": "https://www.dailymaverick.co.za",
       "url": "https://www.dailymaverick.co.za/dmrss/",
       "ok": true,
-      "items": 51
+      "items": 52
     },
     {
       "source": "News24",
@@ -27,8 +27,8 @@
       "source": "GroundUp",
       "homepage": "https://groundup.org.za",
       "url": "https://groundup.org.za/sitenews/rss/",
-      "ok": false,
-      "error": "HTTP 403"
+      "ok": true,
+      "items": 15
     },
     {
       "source": "The Citizen",
@@ -53,6 +53,47 @@
     }
   ],
   "items": [
+    {
+      "title": "Joburg councillors approve pay increases of up to 4% despite R14bn debt crisis",
+      "link": "https://iol.co.za/news/politics/2026-12-11-joburg-councillors-approve-pay-increases-of-up-to-4-despite-r14bn-debt-crisis/",
+      "source": "IOL",
+      "published": "2026-12-11T17:44:00.000Z",
+      "parties": [
+        "da"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mashaba’s harsh medicine to fix Joburg will be hard",
+      "link": "https://www.citizen.co.za/news/mashabas-harsh-medicine-to-fix-joburg-will-be-hard-experts-say/",
+      "source": "The Citizen",
+      "published": "2026-12-11T06:20:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "‘Liquidation not a Joburg option’, says mayor Mashaba",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/liquidation-not-a-joburg-option-says-mayor-mashaba/",
+      "source": "The Citizen",
+      "published": "2026-12-11T05:40:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mashaba running Jozi like DA would",
+      "link": "https://www.citizen.co.za/news/opinion/mashaba-running-jozi-like-da-would/",
+      "source": "The Citizen",
+      "published": "2026-12-11T05:00:00.000Z",
+      "parties": [
+        "da",
+        "actionsa"
+      ],
+      "accountability": false
+    },
     {
       "title": "Watch – Mashaba says Gauteng’s metros need 25 years to fix",
       "link": "https://www.dailymaverick.co.za/video/2026-12-10-watch-mashaba-says-gautengs-metros-need-25-years-to-fix/",
@@ -1252,26 +1293,6 @@
       "accountability": false
     },
     {
-      "title": "What Mashaba needs to get right to make his second crack at mayor a success",
-      "link": "https://www.citizen.co.za/news/south-africa/politics/what-mashaba-needs-to-get-right-to-make-his-second-crack-at-mayor-a-success/",
-      "source": "The Citizen",
-      "published": "2026-11-30T13:25:53.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Inside Herman Mashaba’s first weekend back as Joburg mayor",
-      "link": "https://www.citizen.co.za/news/south-africa/politics/mashaba-hits-the-ground-running-as-joburg-mayor/",
-      "source": "The Citizen",
-      "published": "2026-11-30T08:51:55.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "‘Too important to abandon’: DA unlikely to quit GNU despite coalition tensions",
       "link": "https://www.citizen.co.za/news/south-africa/politics/da-unlikely-to-quit-gnu-despite-coalition-tensions/",
       "source": "The Citizen",
@@ -1501,17 +1522,6 @@
       "accountability": false
     },
     {
-      "title": "ANC’s Mziyanda Mketsu vows to be ‘people’s mayor’ after Ekurhuleni election win",
-      "link": "https://www.citizen.co.za/news/south-africa/elections/ancs-mziyanda-mketsu-elected-executive-mayor-of-ekurhuleni/",
-      "source": "The Citizen",
-      "published": "2026-11-27T15:23:39.000Z",
-      "parties": [
-        "anc",
-        "da"
-      ],
-      "accountability": false
-    },
-    {
       "title": "End of ANC’s eThekwini reign as MK Party takes mayorship",
       "link": "https://www.news24.com/politics/end-of-ancs-ethekwini-reign-as-mk-party-takes-mayorship-20261127-0851",
       "source": "News24",
@@ -1519,17 +1529,6 @@
       "parties": [
         "anc",
         "mkp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Herman Mashaba returns as Joburg mayor, beating Helen Zille",
-      "link": "https://www.citizen.co.za/news/south-africa/elections/just-in-anc-secures-joburg-speaker-as-adolph-marema-wins-council-vote/",
-      "source": "The Citizen",
-      "published": "2026-11-27T13:44:21.000Z",
-      "parties": [
-        "da",
-        "actionsa"
       ],
       "accountability": false
     },
@@ -2213,26 +2212,6 @@
       "published": "2026-11-12T05:00:00.000Z",
       "parties": [
         "pa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Criticism for lack of financial support is ‘regrettable’, says sports minister Gayton McKenzie",
-      "link": "https://www.citizen.co.za/sport/criticism-lack-financial-support-gayton-mckenzie/",
-      "source": "The Citizen",
-      "published": "2026-11-11T14:10:23.000Z",
-      "parties": [
-        "pa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Hlabisa secures approval for new coalition guidelines as hung councils face deadline",
-      "link": "https://iol.co.za/news/politics/2026-11-11-hlabisa-secures-approval-for-new-coalition-guidelines-as-hung-councils-face-deadline/",
-      "source": "IOL",
-      "published": "2026-11-11T10:39:00.000Z",
-      "parties": [
-        "ifp"
       ],
       "accountability": false
     }
