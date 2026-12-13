@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T19:22:22.442Z",
+  "updated": "2026-12-13T18:54:24.908Z",
   "window_days": 30,
   "feeds": [
     {
@@ -2097,43 +2097,6 @@
       "published": "2026-11-14T11:00:00.000Z",
       "parties": [
         "da",
-        "ffplus"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "COGTA defends R300 million once-off payouts for ex-councillors",
-      "link": "https://www.sabcnews.com/sabcnews/cogta-defends-r300-million-once-off-payouts-for-ex-councillors/",
-      "source": "SABC News",
-      "published": "2026-11-13T10:48:57.000Z",
-      "parties": [
-        "ifp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "FF Plus threatens to dump DA nationwide if it joins ANC in Joburg",
-      "link": "https://iol.co.za/news/politics/2026-11-13-ff-plus-threatens-to-dump-da-nationwide-if-it-joins-anc-in-joburg/",
-      "source": "IOL",
-      "published": "2026-11-13T10:46:00.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "actionsa",
-        "ffplus"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "COALITION TALKS: MK, EFF, SACP form bloc to drive municipal agendas, with conditional support for ANC",
-      "link": "https://www.dailymaverick.co.za/article/2026-11-12-mk-eff-sacp-form-bloc-to-drive-municipal-agendas-with-conditional-support-for-anc/",
-      "source": "Daily Maverick",
-      "published": "2026-11-12T22:18:01.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "eff",
-        "mkp",
         "ffplus"
       ],
       "accountability": false
