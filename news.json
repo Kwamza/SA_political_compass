@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T18:54:24.908Z",
+  "updated": "2026-12-14T20:32:26.368Z",
   "window_days": 30,
   "feeds": [
     {
@@ -53,6 +53,69 @@
     }
   ],
   "items": [
+    {
+      "title": "In case you missed it: Stuart Scharnick nabbed again | DA hits back over Zille | Mashaba shuts down non-compliant property",
+      "link": "https://www.citizen.co.za/news/in-case-you-missed-it-14-december-2026/",
+      "source": "The Citizen",
+      "published": "2026-12-14T18:00:00.000Z",
+      "parties": [
+        "da",
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "‘Bring back the rule of law,’ urges Mashaba as he raids businesses in Joburg",
+      "link": "https://www.citizen.co.za/news/south-africa/crime/bring-back-the-rule-of-law-urges-mashaba-as-he-continues-enforcement-drive/",
+      "source": "The Citizen",
+      "published": "2026-12-14T13:15:11.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "‘Mr Andrek Hendrik Lesufi goes by the name Panyaza Lesufi’: DA hits back at ANC, ActionSA over Zille’s ID",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/mr-andrek-hendrik-lesufi-goes-by-the-name-panyaza-lesufi-da-hits-back-at-anc-actionsa-over-zilles-id/",
+      "source": "The Citizen",
+      "published": "2026-12-14T10:13:55.000Z",
+      "parties": [
+        "anc",
+        "da",
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Saving Joburg starts with a raise",
+      "link": "https://www.citizen.co.za/news/opinion/saving-joburg-starts-with-a-raise/",
+      "source": "The Citizen",
+      "published": "2026-12-14T04:00:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mashaba again bets on the basics",
+      "link": "https://www.citizen.co.za/news/mashaba-again-bets-on-the-basics/",
+      "source": "The Citizen",
+      "published": "2026-12-14T03:50:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "SACP quietly beavers away",
+      "link": "https://www.citizen.co.za/news/opinion/sacp-quietly-beavers-away/",
+      "source": "The Citizen",
+      "published": "2026-12-14T03:33:00.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
     {
       "title": "Here’s how parties in Johannesburg’s governing coalition justified their salary increases",
       "link": "https://www.citizen.co.za/news/south-africa/politics/how-parties-johannesburg-governing-coalition-salary-increases/",
@@ -1209,48 +1272,6 @@
       "accountability": false
     },
     {
-      "title": "Mashaba’s changes spark tension between Joburg coalition partners",
-      "link": "https://www.citizen.co.za/news/south-africa/politics/mashabas-changes-spark-tension-between-joburg-coalition-partners/",
-      "source": "The Citizen",
-      "published": "2026-12-01T06:16:51.000Z",
-      "parties": [
-        "anc",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Mashaba faces a bitter pill in the battle to fix Joburg",
-      "link": "https://www.citizen.co.za/news/opinion/mashaba-faces-a-bitter-pill-in-the-battle-to-fix-joburg/",
-      "source": "The Citizen",
-      "published": "2026-12-01T05:00:00.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Mashaba names 7 of 10 MMCs – but ANC still can’t decide who fills its 3 posts",
-      "link": "https://www.news24.com/southafrica/news/mashaba-names-7-of-10-mmcs-but-the-anc-still-cant-decide-who-fills-its-three-positions-20261130-1300",
-      "source": "News24",
-      "published": "2026-12-01T04:51:53.000Z",
-      "parties": [
-        "anc",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "In case you missed it: Mbeki vs Ramaphosa | Mashaba announces MMCs | ‘No foul play’ in viral JMPD cash exchange video",
-      "link": "https://www.citizen.co.za/news/in-case-you-missed-it-30-november-2026/",
-      "source": "The Citizen",
-      "published": "2026-11-30T18:00:00.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "MK Party–ANC deal elevates July riots suspect Jabulani Radebe to deputy mayor",
       "link": "https://www.news24.com/politics/mk-partyanc-deal-elevates-july-riots-suspect-jabulani-radebe-to-deputy-mayor-20261130-1072",
       "source": "News24",
@@ -1270,17 +1291,6 @@
         "mkp"
       ],
       "accountability": true
-    },
-    {
-      "title": "Here’s who Mashaba has appointed as MMCs to turn Joburg around",
-      "link": "https://www.citizen.co.za/news/south-africa/politics/joburg-mayor-mashaba-announces-new-mmcs-to-restore-law-and-order/",
-      "source": "The Citizen",
-      "published": "2026-11-30T16:05:05.000Z",
-      "parties": [
-        "anc",
-        "actionsa"
-      ],
-      "accountability": false
     },
     {
       "title": "DA-IFP pack block MK in six KZN municipalities, while MK-ANC deal shuts DA out in eThekwini",
@@ -2084,17 +2094,6 @@
       "link": "https://iol.co.za/capetimes/2026-11-15-sacp-rules-out-da-and-ff-coalitions-as-western-cape-parties-set-council-priorities/",
       "source": "IOL",
       "published": "2026-11-15T11:00:00.000Z",
-      "parties": [
-        "da",
-        "ffplus"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "SACP rules out DA, FF+ coalitions as Western Cape parties outline priorities",
-      "link": "https://iol.co.za/weekend-argus/news/2026-11-14-sacp-rules-out-da-ff-coalitions-as-western-cape-parties-outline-priorities/",
-      "source": "IOL",
-      "published": "2026-11-14T11:00:00.000Z",
       "parties": [
         "da",
         "ffplus"
