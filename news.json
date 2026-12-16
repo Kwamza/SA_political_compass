@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:32:26.368Z",
+  "updated": "2026-12-16T00:06:42.597Z",
   "window_days": 30,
   "feeds": [
     {
@@ -53,6 +53,116 @@
     }
   ],
   "items": [
+    {
+      "title": "Should SARS solve Mashaba’s municipal collection problem?",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-15-should-sars-solve-mashabas-municipal-collection-problem/",
+      "source": "Daily Maverick",
+      "published": "2026-12-15T13:42:10.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mashaba oversees demolition of non-compliant building during compliance drive [VIDEO]",
+      "link": "https://www.citizen.co.za/news/mashaba-oversees-demolition-of-non-compliant-building-during-compliance-drive-video/",
+      "source": "The Citizen",
+      "published": "2026-12-15T13:12:40.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "POLITICALLY AWEH: Why is Cape Town still so divided? Urbanist Edgar Pieterse explains the housing crisis",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-why-is-cape-town-still-so-divided-urbanist-edgar-pieterse-explains-the-housing-crisis/",
+      "source": "Daily Maverick",
+      "published": "2026-12-15T11:30:00.000Z",
+      "parties": [
+        "da"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "ANC veteran, poet and author Wally Serote dies at 82",
+      "link": "https://www.citizen.co.za/news/anc-veteran-poet-author-wally-serote-dies/",
+      "source": "The Citizen",
+      "published": "2026-12-15T09:57:40.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mashaba turns up the heat but mayor’s success will depend on delivery more than raids",
+      "link": "https://www.citizen.co.za/news/mashaba-sends-stern-warning-operation-buyamthetho/",
+      "source": "The Citizen",
+      "published": "2026-12-15T07:00:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "December never sleeps as new mayors hit ground running",
+      "link": "https://www.citizen.co.za/news/opinion/december-never-sleeps-as-new-mayors-hit-ground-running/",
+      "source": "The Citizen",
+      "published": "2026-12-15T06:00:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "LOCAL GOVERNMENT: Mashaba’s push to restore order raises difficult questions",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-15-mashabas-push-to-restore-order-raises-difficult-questions/",
+      "source": "Daily Maverick",
+      "published": "2026-12-15T05:30:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mashaba’s school admissions stance raises legal questions",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/mashabas-school-admissions-stance-raises-legal-questions/",
+      "source": "The Citizen",
+      "published": "2026-12-15T05:30:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "ANC must take stock after local election losses in SA",
+      "link": "https://www.citizen.co.za/news/opinion/anc-must-take-stock-after-local-election-losses-in-sa/",
+      "source": "The Citizen",
+      "published": "2026-12-15T03:30:00.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Joburg can’t afford petty politics amid bankruptcy crisis",
+      "link": "https://www.citizen.co.za/news/opinion/joburg-cant-afford-petty-politics-amid-bankruptcy-crisis/",
+      "source": "The Citizen",
+      "published": "2026-12-15T03:00:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Zuma to address supporters as MK party celebrates third anniversary",
+      "link": "https://www.citizen.co.za/news/zuma-set-key-address-mk-party-celebrates-third-anniversary/",
+      "source": "The Citizen",
+      "published": "2026-12-15T02:25:22.000Z",
+      "parties": [
+        "mkp"
+      ],
+      "accountability": false
+    },
     {
       "title": "In case you missed it: Stuart Scharnick nabbed again | DA hits back over Zille | Mashaba shuts down non-compliant property",
       "link": "https://www.citizen.co.za/news/in-case-you-missed-it-14-december-2026/",
@@ -1100,16 +1210,6 @@
       "accountability": true
     },
     {
-      "title": "ActionSA’s Mncwango wants lifestyle audits for himself and all eThekwini councillors",
-      "link": "https://www.news24.com/politics/actionsas-mncwango-wants-lifestyle-audits-for-himself-and-all-ethekwini-councillors-20261202-0970",
-      "source": "News24",
-      "published": "2026-12-02T16:10:58.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "MK hits back at DA criticism of eThekwini water restrictions",
       "link": "https://iol.co.za/mercury/news/2026-12-02-mk-hits-back-at-da-criticism-of-ethekwini-water-restrictions/",
       "source": "IOL",
@@ -1207,28 +1307,6 @@
       "accountability": false
     },
     {
-      "title": "‘A train that can’t stop’: Mashaba on why he refused to wait for the ANC",
-      "link": "https://www.news24.com/southafrica/news/this-train-cant-stop-mashaba-on-why-he-refused-to-wait-for-the-anc-20261201-1312",
-      "source": "News24",
-      "published": "2026-12-02T04:53:00.000Z",
-      "parties": [
-        "anc",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "ANC’s Joburg region ‘defies’ party bosses as Mashaba coalition cracks",
-      "link": "https://www.news24.com/politics/ancs-joburg-region-defies-its-own-bosses-as-mashaba-coalition-cracks-20261201-1297",
-      "source": "News24",
-      "published": "2026-12-02T04:37:54.000Z",
-      "parties": [
-        "anc",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "2029 ELECTIONS: Hill-Lewis sets his sights on the Union Buildings",
       "link": "https://www.dailymaverick.co.za/article/2026-12-01-hill-lewis-sets-his-sights-on-the-union-buildings/",
       "source": "Daily Maverick",
@@ -1236,28 +1314,6 @@
       "parties": [
         "anc",
         "da"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "LOCAL ELECTIONS 2026: ANC-ActionSA tensions surface with no signed coalition agreement in Joburg, Tshwane",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-01-anc-actionsa-tensions-surface-with-no-signed-coalition-agreement-in-joburg-tshwane/",
-      "source": "Daily Maverick",
-      "published": "2026-12-01T22:09:09.000Z",
-      "parties": [
-        "anc",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Mashaba fills Johannesburg’s final three MMC posts, swears in ANC councillors",
-      "link": "https://iol.co.za/news/politics/2026-12-01-mashaba-fills-johannesburgs-final-three-mmc-posts-swears-in-anc-councillors/",
-      "source": "IOL",
-      "published": "2026-12-01T18:34:00.000Z",
-      "parties": [
-        "anc",
-        "actionsa"
       ],
       "accountability": false
     },
@@ -1473,17 +1529,6 @@
       "published": "2026-11-27T23:07:11.000Z",
       "parties": [
         "anc",
-        "da",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "The mayoral chains: ActionSA wins big while DA shut out of power",
-      "link": "https://www.news24.com/politics/the-mayoral-chains-actionsa-wins-big-while-da-shut-out-of-power-20261127-1295",
-      "source": "News24",
-      "published": "2026-11-27T21:36:11.000Z",
-      "parties": [
         "da",
         "actionsa"
       ],
@@ -1917,20 +1962,6 @@
       "accountability": false
     },
     {
-      "title": "FIRST COUNCIL SITTING: LIVE: ANC Joburg rejects ActionSA PR seat",
-      "link": "https://www.dailymaverick.co.za/article/2026-11-23-live-joburgs-new-council-sits-for-the-first-time/",
-      "source": "Daily Maverick",
-      "published": "2026-11-23T13:01:39.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "eff",
-        "mkp",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "LOCAL ELECTIONS 2026: DA offers ANC 93 mayoralties in 137 councils, ActionSA rejects Gauteng proposal",
       "link": "https://www.dailymaverick.co.za/article/2026-11-23-da-offers-anc-93-mayoralties-in-137-councils-actionsa-rejects-gauteng-proposal/",
       "source": "Daily Maverick",
@@ -2086,17 +2117,6 @@
       "published": "2026-11-16T12:00:00.000Z",
       "parties": [
         "ifp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "SACP rules out DA and FF+ coalitions as Western Cape parties set council priorities",
-      "link": "https://iol.co.za/capetimes/2026-11-15-sacp-rules-out-da-and-ff-coalitions-as-western-cape-parties-set-council-priorities/",
-      "source": "IOL",
-      "published": "2026-11-15T11:00:00.000Z",
-      "parties": [
-        "da",
-        "ffplus"
       ],
       "accountability": false
     }
