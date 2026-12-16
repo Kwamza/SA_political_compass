@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T00:06:42.597Z",
+  "updated": "2026-12-16T15:10:15.051Z",
   "window_days": 30,
   "feeds": [
     {
@@ -53,6 +53,26 @@
     }
   ],
   "items": [
+    {
+      "title": "COLLECTION DRIVE: Joburg’s Eskom debt jumps from R5bn to R7.3bn as Mashaba scrambles to steady finances",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-16-joburgs-eskom-debt-jumps-from-r5bn-to-r73bn-as-mashaba-scrambles-to-steady-finances/",
+      "source": "Daily Maverick",
+      "published": "2026-12-16T14:58:31.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mashaba vs The Firs: City of Joburg reconnects property after proof of payment",
+      "link": "https://www.citizen.co.za/news/mashabas-mistake-city-of-joburg-to-reconnect-the-firs-after-receiving-proof-of-payment/",
+      "source": "The Citizen",
+      "published": "2026-12-16T11:04:01.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
     {
       "title": "Should SARS solve Mashaba’s municipal collection problem?",
       "link": "https://www.dailymaverick.co.za/opinionista/2026-12-15-should-sars-solve-mashabas-municipal-collection-problem/",
@@ -992,16 +1012,6 @@
       "published": "2026-12-04T14:08:35.000Z",
       "parties": [
         "good"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Mashaba’s offer to Home Affairs over undocumented foreigners",
-      "link": "https://www.citizen.co.za/news/mashaba-confirms-he-wants-facilities-for-home-affairs-to-deal-with-undocumented-foreigners/",
-      "source": "The Citizen",
-      "published": "2026-12-04T12:22:23.000Z",
-      "parties": [
-        "actionsa"
       ],
       "accountability": false
     },
@@ -2095,27 +2105,6 @@
       "published": "2026-11-17T05:29:23.000Z",
       "parties": [
         "da",
-        "ifp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "‘Dawid Kruiper or nothing’: McKenzie says ANC mayor demand ended coalition talks",
-      "link": "https://www.news24.com/politics/dawid-kruiper-or-nothing-mckenzie-says-anc-mayor-demand-ended-coalition-talks-20261116-0896",
-      "source": "News24",
-      "published": "2026-11-16T14:58:11.000Z",
-      "parties": [
-        "anc",
-        "pa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Minister says eThekwini must explain alleged threats linked to Phoenix water restrictions",
-      "link": "https://iol.co.za/thepost/news/2026-11-16-minister-says-ethekwini-must-explain-alleged-threats-linked-to-phoenix-water-restrictions/",
-      "source": "IOL",
-      "published": "2026-11-16T12:00:00.000Z",
-      "parties": [
         "ifp"
       ],
       "accountability": false
