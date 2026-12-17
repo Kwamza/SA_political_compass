@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:10:15.051Z",
+  "updated": "2026-12-17T10:50:34.122Z",
   "window_days": 30,
   "feeds": [
     {
@@ -7,7 +7,7 @@
       "homepage": "https://www.dailymaverick.co.za",
       "url": "https://www.dailymaverick.co.za/dmrss/",
       "ok": true,
-      "items": 52
+      "items": 53
     },
     {
       "source": "News24",
@@ -53,6 +53,57 @@
     }
   ],
   "items": [
+    {
+      "title": "Cape Town International Airport renaming: Krotoa proposal on the table",
+      "link": "https://iol.co.za/news/south-africa/2026-12-17-cape-town-international-airport-renaming-krotoa-proposal-on-the-table/",
+      "source": "IOL",
+      "published": "2026-12-17T09:30:32.000Z",
+      "parties": [
+        "pa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "As Mashaba pulls the plug on non-payers, what if the bill is wrong?",
+      "link": "https://www.citizen.co.za/business/as-mashaba-pulls-the-plug-on-non-payers-what-if-the-bill-is-wrong/",
+      "source": "The Citizen",
+      "published": "2026-12-17T09:17:53.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Who can rescue the ANC?",
+      "link": "https://www.citizen.co.za/news/who-can-rescue-the-anc/",
+      "source": "The Citizen",
+      "published": "2026-12-17T06:55:00.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "In case you missed it: Mashaba vs The Firs | MK Party celebrates third birthday | State ordered to pay woman R500k",
+      "link": "https://www.citizen.co.za/news/in-case-you-missed-it-16-december-2026/",
+      "source": "The Citizen",
+      "published": "2026-12-16T18:00:00.000Z",
+      "parties": [
+        "mkp",
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "‘They have had moments of madness’, says analyst as MK Party celebrates third birthday",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/they-have-had-moments-of-madness-mk-party-celebrates-3rd-birthday/",
+      "source": "The Citizen",
+      "published": "2026-12-16T15:19:36.000Z",
+      "parties": [
+        "mkp"
+      ],
+      "accountability": false
+    },
     {
       "title": "COLLECTION DRIVE: Joburg’s Eskom debt jumps from R5bn to R7.3bn as Mashaba scrambles to steady finances",
       "link": "https://www.dailymaverick.co.za/article/2026-12-16-joburgs-eskom-debt-jumps-from-r5bn-to-r73bn-as-mashaba-scrambles-to-steady-finances/",
@@ -970,16 +1021,6 @@
       "parties": [
         "anc",
         "eff"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "In case you missed it: Mashaba’s offer to Home Affairs | KZN winds | Pieter Coetzé breaks another world record",
-      "link": "https://www.citizen.co.za/news/in-case-you-missed-it-4-december-2026/",
-      "source": "The Citizen",
-      "published": "2026-12-04T18:00:00.000Z",
-      "parties": [
-        "actionsa"
       ],
       "accountability": false
     },
@@ -1908,16 +1949,6 @@
       "accountability": false
     },
     {
-      "title": "MK Party says eThekwini mayoral candidate has ‘unblemished record’",
-      "link": "https://iol.co.za/mercury/news/2026-11-24-mk-party-says-ethekwini-mayoral-candidate-has-unblemished-record/",
-      "source": "IOL",
-      "published": "2026-11-24T14:00:00.000Z",
-      "parties": [
-        "mkp"
-      ],
-      "accountability": false
-    },
-    {
       "title": "'Tail end of negotiations': IFP prepares to announce coalition outcomes this week",
       "link": "https://iol.co.za/news/politics/2026-11-24-tail-end-of-negotiations-ifp-prepares-to-announce-coalition-outcomes-this-week/",
       "source": "IOL",
@@ -1956,18 +1987,6 @@
       "published": "2026-11-23T21:17:18.000Z",
       "parties": [
         "pa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "UPDATE | Chaos as ANC, EFF, MKP councillors disrupt Emfuleni mayoral election sitting",
-      "link": "https://www.news24.com/politics/anc-eff-and-mkp-councillors-disrupt-emfuleni-mayoral-election-sitting-20261123-0731",
-      "source": "News24",
-      "published": "2026-11-23T18:12:00.000Z",
-      "parties": [
-        "anc",
-        "eff",
-        "mkp"
       ],
       "accountability": false
     },
@@ -2069,42 +2088,6 @@
       "published": "2026-11-17T17:18:57.000Z",
       "parties": [
         "mkp",
-        "ifp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "MK Party claims ‘done deal’ with ANC coalition in KZN, but sources say ‘it’s early days’",
-      "link": "https://www.news24.com/politics/mk-party-claims-done-deal-with-anc-coalition-in-kzn-but-sources-say-its-early-days-20261117-0576",
-      "source": "News24",
-      "published": "2026-11-17T09:36:19.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "mkp",
-        "ifp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Coalition Calculator | News24 readers want DA in charge, with ActionSA as its partner",
-      "link": "https://www.news24.com/politics/elections/coalition-calculator-news24-readers-want-da-in-charge-with-actionsa-as-its-partner-20261115-0914",
-      "source": "News24",
-      "published": "2026-11-17T06:43:21.000Z",
-      "parties": [
-        "da",
-        "actionsa",
-        "ffplus"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "DA urges Cogta minister to halt ‘hurried’ council meetings amid coalition talks",
-      "link": "https://www.news24.com/politics/da-urges-cogta-minister-to-halt-hurried-council-meetings-amid-coalition-talks-20261117-0328",
-      "source": "News24",
-      "published": "2026-11-17T05:29:23.000Z",
-      "parties": [
-        "da",
         "ifp"
       ],
       "accountability": false
