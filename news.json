@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T10:50:34.122Z",
+  "updated": "2026-12-18T10:24:23.025Z",
   "window_days": 30,
   "feeds": [
     {
@@ -7,7 +7,7 @@
       "homepage": "https://www.dailymaverick.co.za",
       "url": "https://www.dailymaverick.co.za/dmrss/",
       "ok": true,
-      "items": 53
+      "items": 49
     },
     {
       "source": "News24",
@@ -53,6 +53,67 @@
     }
   ],
   "items": [
+    {
+      "title": "Parliament's ethics process being used to muzzle me, says Andile Mngxitama",
+      "link": "https://iol.co.za/news/politics/2026-12-18-parliaments-ethics-process-being-used-to-muzzle-me-says-andile-mngxitama/",
+      "source": "IOL",
+      "published": "2026-12-18T10:13:51.000Z",
+      "parties": [
+        "mkp"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "MK Party launches review of eThekwini contracts and senior appointments",
+      "link": "https://iol.co.za/dailynews/news/2026-12-18-mk-party-launches-review-of-ethekwini-contracts-and-senior-appointments/",
+      "source": "IOL",
+      "published": "2026-12-18T10:00:00.000Z",
+      "parties": [
+        "mkp"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "MKP to probe eThekwini tenders and appointments made before elections",
+      "link": "https://iol.co.za/mercury/news/2026-12-18-mkp-to-probe-ethekwini-tenders-and-appointments-made-before-elections/",
+      "source": "IOL",
+      "published": "2026-12-18T10:00:00.000Z",
+      "parties": [
+        "anc",
+        "mkp"
+      ],
+      "accountability": true
+    },
+    {
+      "title": "Here’s why ConCourt allowed ANC candidates to contest elections",
+      "link": "https://www.citizen.co.za/news/south-africa/courts/ancs-missed-submit-click-back-concourt-explaination-election-ruling/",
+      "source": "The Citizen",
+      "published": "2026-12-18T09:21:37.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": true
+    },
+    {
+      "title": "Zandile Gumede’s political comeback: Former eThekwini mayor tipped for KZN Legislature",
+      "link": "https://iol.co.za/dailynews/news/2026-12-18-zandile-gumedes-political-comeback-former-ethekwini-mayor-tipped-for-kzn-legislature/",
+      "source": "IOL",
+      "published": "2026-12-18T09:00:00.000Z",
+      "parties": [
+        "mkp"
+      ],
+      "accountability": true
+    },
+    {
+      "title": "Rooi gevaar? Not in SA",
+      "link": "https://www.citizen.co.za/news/opinion/rooi-gevaar-not-in-sa/",
+      "source": "The Citizen",
+      "published": "2026-12-18T06:00:00.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
     {
       "title": "Cape Town International Airport renaming: Krotoa proposal on the table",
       "link": "https://iol.co.za/news/south-africa/2026-12-17-cape-town-international-airport-renaming-krotoa-proposal-on-the-table/",
@@ -1079,27 +1140,6 @@
       "accountability": false
     },
     {
-      "title": "Three men sentenced to 25 years each for murder of ANC councillor",
-      "link": "https://iol.co.za/news/crime-and-courts/2026-12-04-three-men-sentenced-to-25-years-each-for-murder-of-anc-councillor/",
-      "source": "IOL",
-      "published": "2026-12-04T04:26:14.000Z",
-      "parties": [
-        "anc"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "UNREAD | ActionSA, ANC clash in Jozi, bail for Julius Mkhwanazi, and petrol gets cheaper",
-      "link": "https://www.news24.com/multimedia/unread-actionsa-anc-clash-in-jozi-bail-for-julius-mkhwanazi-and-petrol-gets-cheaper-20261202-1146",
-      "source": "News24",
-      "published": "2026-12-04T03:56:40.000Z",
-      "parties": [
-        "anc",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "MK Party threatens to quit Gauteng coalitions and work with DA as talks fail",
       "link": "https://www.news24.com/politics/mk-party-threatens-to-quit-gauteng-coalitions-and-work-with-da-as-talks-fail-20261202-1195",
       "source": "News24",
@@ -1834,16 +1874,6 @@
       "accountability": false
     },
     {
-      "title": "Zuma-Sambudla and Ndhlela win court battle against MK party expulsions",
-      "link": "https://www.citizen.co.za/news/south-africa/courts/zuma-sambudla-ndhlela-mk-party-expulsion/",
-      "source": "The Citizen",
-      "published": "2026-11-26T09:05:20.000Z",
-      "parties": [
-        "mkp"
-      ],
-      "accountability": true
-    },
-    {
       "title": "ANC aligns with MK, EFF and ActionSA in Mpumalanga councils",
       "link": "https://www.citizen.co.za/news/south-africa/politics/anc-aligns-with-mk-eff-and-actionsa-in-mpumalanga-councils/",
       "source": "The Citizen",
@@ -1864,27 +1894,6 @@
         "anc",
         "da",
         "pa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "UPDATE | High Court nullifies Zuma-Sambudla, Ndhlela’s axing from MK Party",
-      "link": "https://www.news24.com/politics/court-nullifies-zuma-sambudla-ndhlelas-axing-from-zumas-mkp-20261125-0992",
-      "source": "News24",
-      "published": "2026-11-25T19:10:32.000Z",
-      "parties": [
-        "mkp"
-      ],
-      "accountability": true
-    },
-    {
-      "title": "‘They could not find one another’: ANC, MKP deadlocked in Msunduzi",
-      "link": "https://www.news24.com/politics/they-could-not-find-one-another-anc-mkp-deadlocked-in-msunduzi-20261125-0845",
-      "source": "News24",
-      "published": "2026-11-25T14:07:26.000Z",
-      "parties": [
-        "anc",
-        "mkp"
       ],
       "accountability": false
     },
@@ -1923,17 +1932,6 @@
         "atm"
       ],
       "accountability": false
-    },
-    {
-      "title": "From ANC to MKP: Khuzwayo makes council comeback despite R320m tender case",
-      "link": "https://www.news24.com/southafrica/crime-and-courts/from-anc-to-mkp-khuzwayo-makes-council-comeback-despite-r320m-tender-case-20261124-0811",
-      "source": "News24",
-      "published": "2026-11-24T16:28:04.000Z",
-      "parties": [
-        "anc",
-        "mkp"
-      ],
-      "accountability": true
     },
     {
       "title": "DA shut out: ANC joins other parties to take control of Theewaterskloof",
@@ -2068,27 +2066,6 @@
       "parties": [
         "anc",
         "pa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "TROUBLED WATERS: ‘Tatjana treated like an enemy of this country’ — McKenzie launches probe into SSA",
-      "link": "https://www.dailymaverick.co.za/article/2026-11-17-tatjana-treated-like-an-enemy-of-this-country-mckenzie-launches-probe-into-ssa/",
-      "source": "Daily Maverick",
-      "published": "2026-11-17T21:22:03.000Z",
-      "parties": [
-        "pa"
-      ],
-      "accountability": true
-    },
-    {
-      "title": "IFP tightens grip in Nongoma and Ulundi as MK Party replaces NFP as chief rival",
-      "link": "https://www.news24.com/politics/ifp-tightens-grip-in-nongoma-and-ulundi-as-mk-party-replaces-nfp-as-chief-rival-20261117-1038",
-      "source": "News24",
-      "published": "2026-11-17T17:18:57.000Z",
-      "parties": [
-        "mkp",
-        "ifp"
       ],
       "accountability": false
     }
