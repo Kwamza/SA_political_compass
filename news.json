@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T10:24:23.025Z",
+  "updated": "2026-12-19T09:54:38.503Z",
   "window_days": 30,
   "feeds": [
     {
@@ -7,7 +7,7 @@
       "homepage": "https://www.dailymaverick.co.za",
       "url": "https://www.dailymaverick.co.za/dmrss/",
       "ok": true,
-      "items": 49
+      "items": 50
     },
     {
       "source": "News24",
@@ -53,6 +53,36 @@
     }
   ],
   "items": [
+    {
+      "title": "Business demands R60m from MK party – warns non-payment will see its ‘demise’",
+      "link": "https://www.citizen.co.za/news/business-demands-r60m-from-mk-party-warns-non-payment-will-see-its-demise/",
+      "source": "The Citizen",
+      "published": "2026-12-19T09:28:48.000Z",
+      "parties": [
+        "mkp"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Tourism Minister urges South Africans to take a Sho’t Left amid tourism boom",
+      "link": "https://iol.co.za/mercury/news/2026-12-19-tourism-minister-urges-south-africans-to-take-a-shot-left-amid-tourism-boom/",
+      "source": "IOL",
+      "published": "2026-12-19T08:00:00.000Z",
+      "parties": [
+        "good"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "ConCourt explains why IEC could not disqualify 181 ANC candidates over an online button",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-18-concourt-explains-why-iec-could-not-disqualify-181-anc-candidates-over-an-online-button/",
+      "source": "Daily Maverick",
+      "published": "2026-12-18T19:25:45.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": true
+    },
     {
       "title": "Parliament's ethics process being used to muzzle me, says Andile Mngxitama",
       "link": "https://iol.co.za/news/politics/2026-12-18-parliaments-ethics-process-being-used-to-muzzle-me-says-andile-mngxitama/",
@@ -1863,17 +1893,6 @@
       "accountability": true
     },
     {
-      "title": "July 2021 riots ‘looter’ could become deputy mayor in KZN",
-      "link": "https://www.news24.com/politics/july-2021-riots-looter-could-become-deputy-mayor-in-kzn-20261126-0590",
-      "source": "News24",
-      "published": "2026-11-26T09:50:55.000Z",
-      "parties": [
-        "anc",
-        "mkp"
-      ],
-      "accountability": false
-    },
-    {
       "title": "ANC aligns with MK, EFF and ActionSA in Mpumalanga councils",
       "link": "https://www.citizen.co.za/news/south-africa/politics/anc-aligns-with-mk-eff-and-actionsa-in-mpumalanga-councils/",
       "source": "The Citizen",
@@ -2054,17 +2073,6 @@
       "source": "News24",
       "published": "2026-11-19T12:59:37.000Z",
       "parties": [
-        "pa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Knysna in limbo as PA and ANC emerge as kingmakers in Western Cape hung councils",
-      "link": "https://www.news24.com/politics/knysna-in-limbo-as-pa-and-anc-emerge-as-kingmakers-in-western-cape-hung-councils-20261118-1177",
-      "source": "News24",
-      "published": "2026-11-18T19:39:53.000Z",
-      "parties": [
-        "anc",
         "pa"
       ],
       "accountability": false
