@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:54:38.503Z",
+  "updated": "2026-12-20T09:58:25.181Z",
   "window_days": 30,
   "feeds": [
     {
@@ -7,7 +7,7 @@
       "homepage": "https://www.dailymaverick.co.za",
       "url": "https://www.dailymaverick.co.za/dmrss/",
       "ok": true,
-      "items": 50
+      "items": 49
     },
     {
       "source": "News24",
@@ -53,6 +53,36 @@
     }
   ],
   "items": [
+    {
+      "title": "‘Being a woman must never be a life sentence of fear’: Riona Gokool calls for action against GBV",
+      "link": "https://iol.co.za/thepost/opinion/2026-12-20-being-a-woman-must-never-be-a-life-sentence-of-fear-riona-gokool-calls-for-action-against-gbv/",
+      "source": "IOL",
+      "published": "2026-12-20T08:00:00.000Z",
+      "parties": [
+        "da"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "In case you missed it: Business demands R60m from MK Party | Emfuleni halts luxury cars tender | Three motorists cuffed for bribery",
+      "link": "https://www.citizen.co.za/news/in-case-you-missed-it-19-december-2026/",
+      "source": "The Citizen",
+      "published": "2026-12-19T18:00:00.000Z",
+      "parties": [
+        "mkp"
+      ],
+      "accountability": true
+    },
+    {
+      "title": "Three men sentenced for murder of KZN IFP ward secretary",
+      "link": "https://www.citizen.co.za/news/south-africa/courts/three-men-sentenced-for-murder-of-kzn-ifp-ward-secretary/",
+      "source": "The Citizen",
+      "published": "2026-12-19T14:13:24.000Z",
+      "parties": [
+        "ifp"
+      ],
+      "accountability": false
+    },
     {
       "title": "Business demands R60m from MK party – warns non-payment will see its ‘demise’",
       "link": "https://www.citizen.co.za/news/business-demands-r60m-from-mk-party-warns-non-payment-will-see-its-demise/",
@@ -1644,18 +1674,6 @@
       "accountability": true
     },
     {
-      "title": "LOCAL ELECTIONS 2026: Mashaba’s manoeuvres win the day as ANC-ActionSA claim Gauteng, leaving DA in the cold",
-      "link": "https://www.dailymaverick.co.za/article/2026-11-27-mashabas-manoeuvres-win-the-day-as-anc-actionsa-claim-gauteng-leaving-da-in-the-cold/",
-      "source": "Daily Maverick",
-      "published": "2026-11-27T23:07:11.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "Thuthukile Zuma joins MK party as acting deputy secretary-general",
       "link": "https://www.citizen.co.za/news/south-africa/politics/thuthukile-zuma-joins-mk-party-as-acting-deputy-secretary-general/",
       "source": "The Citizen",
@@ -2051,29 +2069,6 @@
         "da",
         "mkp",
         "ifp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "LOCAL ELECTIONS 2026: FF Plus fails to broker DA-ActionSA coalition after deadlocked Gauteng talks",
-      "link": "https://www.dailymaverick.co.za/article/2026-11-20-ff-plus-fails-to-broker-da-actionsa-coalition-as-gauteng-talks-stall/",
-      "source": "Daily Maverick",
-      "published": "2026-11-20T00:35:22.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "actionsa",
-        "ffplus"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Kingmaker PA takes second Western Cape mayorship – this time in troubled Kannaland",
-      "link": "https://www.news24.com/politics/kingmaker-pa-takes-second-western-cape-mayorship-this-time-in-troubled-kannaland-20261119-0778",
-      "source": "News24",
-      "published": "2026-11-19T12:59:37.000Z",
-      "parties": [
-        "pa"
       ],
       "accountability": false
     }
