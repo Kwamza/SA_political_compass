@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T09:58:25.181Z",
+  "updated": "2026-12-21T11:37:01.275Z",
   "window_days": 30,
   "feeds": [
     {
@@ -7,7 +7,7 @@
       "homepage": "https://www.dailymaverick.co.za",
       "url": "https://www.dailymaverick.co.za/dmrss/",
       "ok": true,
-      "items": 49
+      "items": 50
     },
     {
       "source": "News24",
@@ -53,6 +53,16 @@
     }
   ],
   "items": [
+    {
+      "title": "DA's Gauteng leadership race: Pogiso Mthimunye tipped to succeed Solly Msimanga",
+      "link": "https://iol.co.za/news/politics/2026-12-21-das-gauteng-leadership-race-pogiso-mthimunye-tipped-to-succeed-solly-msimanga/",
+      "source": "IOL",
+      "published": "2026-12-21T10:40:50.000Z",
+      "parties": [
+        "da"
+      ],
+      "accountability": false
+    },
     {
       "title": "‘Being a woman must never be a life sentence of fear’: Riona Gokool calls for action against GBV",
       "link": "https://iol.co.za/thepost/opinion/2026-12-20-being-a-woman-must-never-be-a-life-sentence-of-fear-riona-gokool-calls-for-action-against-gbv/",
@@ -1642,17 +1652,6 @@
       "accountability": true
     },
     {
-      "title": "Businesspeople tried to persuade DA to hand over Gauteng mayoralties to ANC",
-      "link": "https://www.news24.com/southafrica/news/businesspeople-tried-to-persuade-da-to-hand-over-gauteng-mayoralties-to-anc-20261128-1000",
-      "source": "News24",
-      "published": "2026-11-28T16:57:06.000Z",
-      "parties": [
-        "anc",
-        "da"
-      ],
-      "accountability": false
-    },
-    {
       "title": "Thuthukile Zuma joins MK Party leadership 17 days after ANC committee exit",
       "link": "https://www.news24.com/politics/thuthukile-zuma-joins-mk-party-leadership-17-days-after-anc-committee-exit-20261128-0630",
       "source": "News24",
@@ -2056,19 +2055,6 @@
       "published": "2026-11-21T14:48:47.000Z",
       "parties": [
         "pa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Inside the ANC’s KZN revolt against the MK Party deal",
-      "link": "https://www.news24.com/politics/inside-the-ancs-kzn-revolt-against-the-mk-party-deal-20261120-1140",
-      "source": "News24",
-      "published": "2026-11-20T19:02:15.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "mkp",
-        "ifp"
       ],
       "accountability": false
     }
