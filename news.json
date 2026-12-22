@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T11:37:01.275Z",
+  "updated": "2026-12-22T11:09:07.430Z",
   "window_days": 30,
   "feeds": [
     {
@@ -7,7 +7,7 @@
       "homepage": "https://www.dailymaverick.co.za",
       "url": "https://www.dailymaverick.co.za/dmrss/",
       "ok": true,
-      "items": 50
+      "items": 51
     },
     {
       "source": "News24",
@@ -53,6 +53,57 @@
     }
   ],
   "items": [
+    {
+      "title": "Mbalula and Dlamini-Zuma: The ANC vote-buying battle that ended up in court",
+      "link": "https://iol.co.za/news/politics/2026-12-22-mbalula-and-dlamini-zuma-the-anc-vote-buying-battle-that-ended-up-in-court/",
+      "source": "IOL",
+      "published": "2026-12-22T10:00:00.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": true
+    },
+    {
+      "title": "EFF demands justice after former eThekwini councillor Thabane Miya shot dead",
+      "link": "https://www.citizen.co.za/news/eff-demands-justice-former-ethekwini-councillor-thabane-miya-shot-dead/",
+      "source": "The Citizen",
+      "published": "2026-12-22T09:28:50.000Z",
+      "parties": [
+        "eff"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "NSFAS funding crisis: ANC rejects first-year funding cuts as ATM and EFF raise concerns",
+      "link": "https://iol.co.za/news/politics/2026-12-22-nsfas-funding-crisis-anc-rejects-first-year-funding-cuts-as-atm-and-eff-raise-concerns/",
+      "source": "IOL",
+      "published": "2026-12-22T09:07:26.000Z",
+      "parties": [
+        "anc",
+        "eff"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "The challenge facing Mashaba’s municipal debt crackdown",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/mashabas-joburg-revenue-crackdown-backfire-analyst-warns-public-backlash/",
+      "source": "The Citizen",
+      "published": "2026-12-22T06:46:12.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Is ActionSA overplaying its kingmaker role? Analyst weighs in",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/mashabas-grip-power-under-threat-analyst-warns-actionsa-overplaying-kingmaker-role/",
+      "source": "The Citizen",
+      "published": "2026-12-22T01:50:35.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
     {
       "title": "DA's Gauteng leadership race: Pogiso Mthimunye tipped to succeed Solly Msimanga",
       "link": "https://iol.co.za/news/politics/2026-12-21-das-gauteng-leadership-race-pogiso-mthimunye-tipped-to-succeed-solly-msimanga/",
@@ -1042,16 +1093,6 @@
       "accountability": false
     },
     {
-      "title": "‘They are killing us’: Mashaba furious after JMPD officer’s murder",
-      "link": "https://www.citizen.co.za/news/they-are-killing-us-mashaba-furious-after-jmpd-officers-murder/",
-      "source": "The Citizen",
-      "published": "2026-12-05T15:45:06.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "‘He’s back’: Zuma commanding MKP from secret base camp",
       "link": "https://www.news24.com/politics/hes-back-zuma-commanding-mkp-from-secret-base-camp-20261205-0898",
       "source": "News24",
@@ -1993,16 +2034,6 @@
       "accountability": false
     },
     {
-      "title": "Malema accuses Zille of relying on hearsay in defamation dispute",
-      "link": "https://www.citizen.co.za/news/south-africa/courts/malema-interdict-zille-hearsay-defamation-case/",
-      "source": "The Citizen",
-      "published": "2026-11-24T12:50:41.000Z",
-      "parties": [
-        "eff"
-      ],
-      "accountability": false
-    },
-    {
       "title": "DA to form Nelson Mandela Bay govt with FF Plus, UDM, ActionSA and PAC",
       "link": "https://www.news24.com/politics/da-to-form-nelson-mandela-bay-govt-with-ff-plus-udm-actionsa-and-pac-20261124-0508",
       "source": "News24",
@@ -2045,16 +2076,6 @@
       "parties": [
         "da",
         "ffplus"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Rassie Erasmus ban: Gayton McKenzie accuses World Rugby of ‘punishing’ first",
-      "link": "https://www.citizen.co.za/sport/rugby/rassie-erasmus-ban-gayton-mckenzie-accuses-world-rugby-punishing-first/",
-      "source": "The Citizen",
-      "published": "2026-11-21T14:48:47.000Z",
-      "parties": [
-        "pa"
       ],
       "accountability": false
     }
