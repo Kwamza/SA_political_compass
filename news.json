@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T11:09:07.430Z",
+  "updated": "2026-12-23T11:15:25.614Z",
   "window_days": 30,
   "feeds": [
     {
@@ -7,7 +7,7 @@
       "homepage": "https://www.dailymaverick.co.za",
       "url": "https://www.dailymaverick.co.za/dmrss/",
       "ok": true,
-      "items": 51
+      "items": 52
     },
     {
       "source": "News24",
@@ -53,6 +53,56 @@
     }
   ],
   "items": [
+    {
+      "title": "WATCH: Mashaba defiant over xenophobia accusations as he tackles Nigerian Consulate debt",
+      "link": "https://www.citizen.co.za/news/south-africa/if-this-is-xenophobia-encourage-it-mashaba-defiant-over-nigerian-consulate-debt/",
+      "source": "The Citizen",
+      "published": "2026-12-23T09:10:11.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mashaba risks a backlash over Joburg debt crackdown",
+      "link": "https://www.citizen.co.za/news/opinion/mashaba-risks-a-backlash-over-joburg-debt-crackdown/",
+      "source": "The Citizen",
+      "published": "2026-12-23T06:00:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Nigeria snubs Mashaba after consulate utilities cut off over R8m debt [VIDEO]",
+      "link": "https://www.citizen.co.za/news/south-africa/nigeria-snubs-mashaba-after-consulate-utilities-cut-off/",
+      "source": "The Citizen",
+      "published": "2026-12-23T01:22:51.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "LOOKING AHEAD: SA in 2027 — a dying ANC, coalition wars, xenophobes and a boring Sona",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-22-sa-in-2027-a-dying-anc-coalition-wars-xenophobes-and-a-boring-sona/",
+      "source": "Daily Maverick",
+      "published": "2026-12-22T20:51:49.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mashaba disconnects water, electricity at Nigerian Consulate over R8.1m municipal debt",
+      "link": "https://www.citizen.co.za/news/south-africa/joburg-mayor-disconnects-water-electricity-at-nigerian-consulate-over-r8-1m-municipal-debt/",
+      "source": "The Citizen",
+      "published": "2026-12-22T18:54:31.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
     {
       "title": "Mbalula and Dlamini-Zuma: The ANC vote-buying battle that ended up in court",
       "link": "https://iol.co.za/news/politics/2026-12-22-mbalula-and-dlamini-zuma-the-anc-vote-buying-battle-that-ended-up-in-court/",
@@ -1052,16 +1102,6 @@
       "accountability": false
     },
     {
-      "title": "Is the City of Cape Town walling up Langa? Prasa clears the air",
-      "link": "https://www.citizen.co.za/news/prasa-clears-the-air-over-city-of-cape-town-walling-up-langa/",
-      "source": "The Citizen",
-      "published": "2026-12-06T05:06:29.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "ANC to introspect on election rout as leaders fail to win their own wards",
       "link": "https://www.news24.com/politics/anc-to-introspect-on-election-rout-as-leaders-fail-to-win-their-own-wards-20261205-1054",
       "source": "News24",
@@ -1079,16 +1119,6 @@
       "parties": [
         "eff",
         "ffplus"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "In case you missed it: Mashaba fumes over JMPD’s death | R650m disability delays in Tvets| Ramaphosa wants Union buildings name change",
-      "link": "https://www.citizen.co.za/news/in-case-you-missed-it-mashaba-fumes-over-jmpds-death-r650m-disability-delays-in-tvets-ramaphosa-wants-union-buildings-name-change/",
-      "source": "The Citizen",
-      "published": "2026-12-05T18:00:15.000Z",
-      "parties": [
-        "actionsa"
       ],
       "accountability": false
     },
@@ -1162,16 +1192,6 @@
       "published": "2026-12-05T05:37:57.000Z",
       "parties": [
         "eff"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "ANC’s 2027 succession fight simmers beneath Tshwane coalition stand-off",
-      "link": "https://www.news24.com/politics/ancs-2027-succession-fight-simmers-beneath-tshwane-coalition-stand-off-20261203-1260",
-      "source": "News24",
-      "published": "2026-12-05T04:06:19.000Z",
-      "parties": [
-        "anc"
       ],
       "accountability": false
     },
@@ -2052,30 +2072,6 @@
       "published": "2026-11-23T21:17:18.000Z",
       "parties": [
         "pa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "LOCAL ELECTIONS 2026: DA offers ANC 93 mayoralties in 137 councils, ActionSA rejects Gauteng proposal",
-      "link": "https://www.dailymaverick.co.za/article/2026-11-23-da-offers-anc-93-mayoralties-in-137-councils-actionsa-rejects-gauteng-proposal/",
-      "source": "Daily Maverick",
-      "published": "2026-11-23T00:50:09.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "actionsa",
-        "ifp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "DA and FF Plus enter coalitions in some hung councils in Western Cape",
-      "link": "https://www.news24.com/politics/da-and-ff-plus-enter-coalitions-in-some-hung-councils-in-western-cape-20261122-1085",
-      "source": "News24",
-      "published": "2026-11-22T18:05:55.000Z",
-      "parties": [
-        "da",
-        "ffplus"
       ],
       "accountability": false
     }
