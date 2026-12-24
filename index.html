@@ -1670,8 +1670,10 @@ let ALL_PARTIES = {};
 let TRUST = { entries: [], scoring: null, labels: {}, governance: { parties: {} }, rules: [] };
 let NEWS = { items: [] };
 // A party needs a published position on at least this many of the user's
-// weighted issues before we show an alignment percentage for it.
-const MIN_SCORED_ISSUES = 4;
+// weighted issues before we rank it. Local is stricter because several parties
+// have few known local positions, and a party scored only on questions nearly
+// everyone agrees with would come out on top for most people.
+const MIN_SCORED_ISSUES = { national: 4, local: 7 };
 const MODE_LABELS = { national: 'National & Provincial', local: 'Local Government 2026' };
 let current = 0;
 let answers = {};
@@ -2169,6 +2171,10 @@ function computeResults() {
   const coverage = {};
   const contrib = {};
   const weighted = ISSUES.filter(issue => answers[issue.id] && answers[issue.id].importance > 0);
+  // If the user weighted so few issues that no party reaches the minimum, fall
+  // back to the best coverage any party has, so there is always a result.
+  const bestCovered = Math.max(...PARTIES.map(p => weighted.filter(issue => hasPosition(p, issue.id)).length));
+  const minScored = Math.min(MIN_SCORED_ISSUES[MODE], bestCovered);
 
   PARTIES.forEach(p => {
     let score = 0;
@@ -2187,12 +2193,12 @@ function computeResults() {
     contrib[p.id] = {};
     Object.keys(perIssue).forEach(id => { contrib[p.id][id] = (perIssue[id] / (maxPossible * 2)) * 100; });
     if (weighted.length === 0) exact[p.id] = 50;
-    else exact[p.id] = covered >= Math.min(MIN_SCORED_ISSUES, weighted.length) && maxPossible > 0
+    else exact[p.id] = covered >= minScored && maxPossible > 0
       ? ((score + maxPossible) / (maxPossible * 2)) * 100
       : null;
     pct[p.id] = exact[p.id] === null ? null : Math.round(exact[p.id]);
   });
-  return { pct, exact, coverage, contrib };
+  return { pct, exact, coverage, contrib, minScored };
 }
 
 // ══════════════════════════════════════
@@ -2362,7 +2368,7 @@ function toggleAnswersGlance() {
 }
 
 function showResults() {
-  const { pct, exact, coverage, contrib } = computeResults();
+  const { pct, exact, coverage, contrib, minScored } = computeResults();
   const scoredParties = PARTIES.filter(p => pct[p.id] !== null);
   const unscoredParties = PARTIES.filter(p => pct[p.id] === null);
   const sorted = [...scoredParties].sort((a, b) => compareParties(a, b, exact, contrib));
@@ -2568,9 +2574,9 @@ function showResults() {
     : '';
   const unscoredEl = document.getElementById('unscored-parties');
   unscoredEl.innerHTML = unscoredParties.length
-    ? `<strong style="color:var(--ink); font-weight:500;">Not enough published positions to score:</strong> ` +
+    ? `<strong style="color:var(--ink); font-weight:500;">Not enough information to rank:</strong> ` +
       unscoredParties.map(p => `<a href="#" style="color:var(--green)" onclick="openPartyAbout('${esc(p.id)}'); return false;">${esc(p.abbreviation)}</a> (${coverage[p.id].covered}/${coverage[p.id].total})`).join(', ') +
-      `. We only score a party once it has a known position on at least ${MIN_SCORED_ISSUES} of your weighted issues.`
+      `. We only rank a party once we know its position on at least ${minScored} of the questions that matter to you.`
     : '';
 
   const grid = document.getElementById('breakdown-grid');
