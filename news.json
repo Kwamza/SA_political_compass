@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T11:15:25.614Z",
+  "updated": "2026-12-24T11:14:24.708Z",
   "window_days": 30,
   "feeds": [
     {
@@ -7,7 +7,7 @@
       "homepage": "https://www.dailymaverick.co.za",
       "url": "https://www.dailymaverick.co.za/dmrss/",
       "ok": true,
-      "items": 52
+      "items": 53
     },
     {
       "source": "News24",
@@ -53,6 +53,36 @@
     }
   ],
   "items": [
+    {
+      "title": "PODCAST | Joburg and Pretoria under ActionSA Mayors: Chief of Staff Michael Beaumont tackles the tough questions",
+      "link": "https://iol.co.za/pretoria-news/news/2026-12-24-podcast-joburg-and-pretoria-under-actionsa-maayors-chief-of-staff-michael-beaumont-tackles-the-tough-questions/",
+      "source": "IOL",
+      "published": "2026-12-24T10:33:51.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Ruffling feathers to fix City of Joburg is worth it",
+      "link": "https://www.citizen.co.za/news/opinion/ruffling-feathers-to-fix-city-of-joburg-is-worth-it/",
+      "source": "The Citizen",
+      "published": "2026-12-24T05:00:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "LOCAL GOVERNMENT: Shot after exposing corruption, Kingsol Chabalala returns to clean up Emfuleni",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-23-shot-after-exposing-corruption-kingsol-chabalala-returns-to-clean-up-emfuleni/",
+      "source": "Daily Maverick",
+      "published": "2026-12-23T19:45:56.000Z",
+      "parties": [
+        "da"
+      ],
+      "accountability": true
+    },
     {
       "title": "WATCH: Mashaba defiant over xenophobia accusations as he tackles Nigerian Consulate debt",
       "link": "https://www.citizen.co.za/news/south-africa/if-this-is-xenophobia-encourage-it-mashaba-defiant-over-nigerian-consulate-debt/",
@@ -932,16 +962,6 @@
       "accountability": false
     },
     {
-      "title": "Joburg is R14bn in debt with eight days’ funds in the bank – Here’s Mashaba’s rescue plan",
-      "link": "https://www.citizen.co.za/news/south-africa/politics/johannesburg-r14-billion-eight-days-funds-bank-mashaba-rescue-plan/",
-      "source": "The Citizen",
-      "published": "2026-12-07T12:24:09.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "Ramokgopa backtracks on early ANC conference call: ‘I was taken out of context’",
       "link": "https://www.news24.com/politics/ramokgopa-backtracks-on-early-anc-conference-call-i-was-taken-out-of-context-20261207-0662",
       "source": "News24",
@@ -1682,16 +1702,6 @@
       "accountability": false
     },
     {
-      "title": "Zille backs Limberg in bid to unseat Londt as DA Western Cape power struggle heats up",
-      "link": "https://www.news24.com/southafrica/news/zille-backs-limberg-in-bid-to-unseat-londt-as-da-western-cape-power-struggle-heats-up-20261127-1121",
-      "source": "News24",
-      "published": "2026-11-29T04:57:07.000Z",
-      "parties": [
-        "da"
-      ],
-      "accountability": false
-    },
-    {
       "title": "Malema defamation case: Mashaba had reason not to appoint Sibiya, Zille argues",
       "link": "https://www.news24.com/southafrica/news/malema-defamation-case-mashaba-appointed-sibiya-despite-poor-assessment-says-zille-20261128-1022",
       "source": "News24",
@@ -2050,28 +2060,6 @@
       "published": "2026-11-24T13:57:00.000Z",
       "parties": [
         "ifp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "DA to form Nelson Mandela Bay govt with FF Plus, UDM, ActionSA and PAC",
-      "link": "https://www.news24.com/politics/da-to-form-nelson-mandela-bay-govt-with-ff-plus-udm-actionsa-and-pac-20261124-0508",
-      "source": "News24",
-      "published": "2026-11-24T08:29:04.000Z",
-      "parties": [
-        "da",
-        "actionsa",
-        "ffplus"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "PATRONAGE SCHEME?: Inside the Patriotic Alliance’s ‘cadre deployment’ network",
-      "link": "https://www.dailymaverick.co.za/article/2026-11-23-inside-the-patriotic-alliances-cadre-deployment-network/",
-      "source": "Daily Maverick",
-      "published": "2026-11-23T21:17:18.000Z",
-      "parties": [
-        "pa"
       ],
       "accountability": false
     }
