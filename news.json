@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T11:14:24.708Z",
+  "updated": "2026-12-25T11:23:47.462Z",
   "window_days": 30,
   "feeds": [
     {
@@ -53,6 +53,37 @@
     }
   ],
   "items": [
+    {
+      "title": "Herman Mashaba vows financial crackdown as unpaid bills threaten Joburg projects",
+      "link": "https://iol.co.za/news/south-africa/2026-12-25-johannesburg-mayor-herman-mashaba-vows-financial-crackdown-as-unpaid-bills-threaten-city-projects/",
+      "source": "IOL",
+      "published": "2026-12-25T11:11:26.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Political instability, coalition uncertainty set to shape South Africa's 2027",
+      "link": "https://iol.co.za/mercury/opinion/2026-12-25-political-instability-coalition-uncertainty-set-to-shape-south-africas-2027/",
+      "source": "IOL",
+      "published": "2026-12-25T10:00:00.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": true
+    },
+    {
+      "title": "ANC hits back at ‘fabricated’ Luthuli House power cut claims amid Mashaba crackdown",
+      "link": "https://www.citizen.co.za/news/anc-hits-back-fabricated-luthuli-house-power-cut-claims-amid-mashaba-crackdown/",
+      "source": "The Citizen",
+      "published": "2026-12-25T01:19:13.000Z",
+      "parties": [
+        "anc",
+        "actionsa"
+      ],
+      "accountability": false
+    },
     {
       "title": "PODCAST | Joburg and Pretoria under ActionSA Mayors: Chief of Staff Michael Beaumont tackles the tough questions",
       "link": "https://iol.co.za/pretoria-news/news/2026-12-24-podcast-joburg-and-pretoria-under-actionsa-maayors-chief-of-staff-michael-beaumont-tackles-the-tough-questions/",
@@ -899,32 +930,12 @@
       "accountability": false
     },
     {
-      "title": "LOCAL ELECTIONS 2026: Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan/",
-      "source": "Daily Maverick",
-      "published": "2026-12-07T21:47:25.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "Pemmy Majodina went to ANC study groups despite PSC’s warnings for civil servants",
       "link": "https://www.news24.com/politics/pemmy-majodina-went-to-anc-study-groups-despite-pscs-warnings-for-civil-servants-20261207-1062",
       "source": "News24",
       "published": "2026-12-07T17:43:21.000Z",
       "parties": [
         "anc"
-      ],
-      "accountability": true
-    },
-    {
-      "title": "‘We are going to make life very difficult for criminals’: Mashaba vows to tackle hijacked buildings and corruption",
-      "link": "https://iol.co.za/news/politics/2026-12-07-we-are-going-to-make-life-very-difficult-for-criminals-mashaba-vows-to-tackle-hijacked-buildings-and-corruption/",
-      "source": "IOL",
-      "published": "2026-12-07T13:30:00.000Z",
-      "parties": [
-        "actionsa"
       ],
       "accountability": true
     },
@@ -1171,16 +1182,6 @@
       "published": "2026-12-05T13:09:37.000Z",
       "parties": [
         "good"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Three hitmen jailed for murders of two ANC leaders in KZN",
-      "link": "https://iol.co.za/news/crime-and-courts/2026-12-05-three-hitmen-jailed-for-murders-of-two-anc-leaders-in-kzn/",
-      "source": "IOL",
-      "published": "2026-12-05T11:37:00.000Z",
-      "parties": [
-        "anc"
       ],
       "accountability": false
     },
@@ -2027,39 +2028,6 @@
         "da",
         "eff",
         "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "‘The courts are with Ramaphosa,’ says Zungula on Phala Phala ruling, hints at appeal",
-      "link": "https://www.citizen.co.za/news/ramaphosa-phala-phala-report-zungula-appeal/",
-      "source": "The Citizen",
-      "published": "2026-11-25T10:50:34.000Z",
-      "parties": [
-        "atm"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "DA shut out: ANC joins other parties to take control of Theewaterskloof",
-      "link": "https://www.news24.com/southafrica/news/da-shut-out-anc-joins-other-parties-to-take-control-of-theewaterskloof-20261124-0868",
-      "source": "News24",
-      "published": "2026-11-24T14:30:48.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "eff",
-        "pa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "'Tail end of negotiations': IFP prepares to announce coalition outcomes this week",
-      "link": "https://iol.co.za/news/politics/2026-11-24-tail-end-of-negotiations-ifp-prepares-to-announce-coalition-outcomes-this-week/",
-      "source": "IOL",
-      "published": "2026-11-24T13:57:00.000Z",
-      "parties": [
-        "ifp"
       ],
       "accountability": false
     }
