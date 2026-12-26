@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T11:23:47.462Z",
+  "updated": "2026-12-26T10:51:33.569Z",
   "window_days": 30,
   "feeds": [
     {
@@ -53,6 +53,57 @@
     }
   ],
   "items": [
+    {
+      "title": "Gayton McKenzie mourns death of SA Sprint star Clarence Munyai",
+      "link": "https://iol.co.za/the-star/news/2026-12-26-gayton-mckenzie-mourns-death-of-sa-sprint-star-clarence-munyai/",
+      "source": "IOL",
+      "published": "2026-12-26T08:45:00.000Z",
+      "parties": [
+        "pa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "South Africa’s biggest cringe moments of 2026",
+      "link": "https://www.citizen.co.za/news/south-africas-biggest-cringe-moments-of-2026/",
+      "source": "The Citizen",
+      "published": "2026-12-26T08:01:00.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "NSFAS crisis: ANC accused of claiming success while avoiding blame",
+      "link": "https://iol.co.za/mercury/news/2026-12-26-nsfas-crisis-anc-accused-of-claiming-success-while-avoiding-blame/",
+      "source": "IOL",
+      "published": "2026-12-26T08:00:00.000Z",
+      "parties": [
+        "anc",
+        "atm"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Jacob Zuma’s MK party reshuffles: A year of suspensions and exits",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/jacob-zumas-mk-party-reshuffles-suspensions-and-exits/",
+      "source": "The Citizen",
+      "published": "2026-12-26T07:01:00.000Z",
+      "parties": [
+        "mkp"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Gayton McKenzie mourns tragic death of SA sprint star Clarence Munyai",
+      "link": "https://www.citizen.co.za/sport/gayton-mckenzie-mourns-tragic-death-sa-sprint-star-clarence-munyai/",
+      "source": "The Citizen",
+      "published": "2026-12-26T01:26:32.000Z",
+      "parties": [
+        "pa"
+      ],
+      "accountability": false
+    },
     {
       "title": "Herman Mashaba vows financial crackdown as unpaid bills threaten Joburg projects",
       "link": "https://iol.co.za/news/south-africa/2026-12-25-johannesburg-mayor-herman-mashaba-vows-financial-crackdown-as-unpaid-bills-threaten-city-projects/",
@@ -1133,16 +1184,6 @@
       "accountability": false
     },
     {
-      "title": "ANC to introspect on election rout as leaders fail to win their own wards",
-      "link": "https://www.news24.com/politics/anc-to-introspect-on-election-rout-as-leaders-fail-to-win-their-own-wards-20261205-1054",
-      "source": "News24",
-      "published": "2026-12-06T04:22:12.000Z",
-      "parties": [
-        "anc"
-      ],
-      "accountability": false
-    },
-    {
       "title": "Fraying Tshwane coalition eyes FF Plus after EFF exit, Mulder says no way",
       "link": "https://www.news24.com/politics/fraying-tshwane-coalition-eyes-ff-plus-after-eff-exit-mulder-says-no-way-20261205-1108",
       "source": "News24",
@@ -1896,16 +1937,6 @@
       "accountability": false
     },
     {
-      "title": "Tshwane sends the signal: MKP out as coalition deal falls into place in Gauteng metros",
-      "link": "https://www.news24.com/politics/tshwane-sends-the-signal-mkp-out-as-coalition-deal-falls-into-place-in-gauteng-metros-20261127-0300",
-      "source": "News24",
-      "published": "2026-11-27T05:01:49.000Z",
-      "parties": [
-        "mkp"
-      ],
-      "accountability": false
-    },
-    {
       "title": "REAL POLITIKI | Who really won South Africa’s 2026 local elections?",
       "link": "https://www.news24.com/multimedia/real-politiki-who-really-won-south-africas-2026-local-elections-20261125-0941",
       "source": "News24",
@@ -1980,56 +2011,6 @@
         "eff"
       ],
       "accountability": true
-    },
-    {
-      "title": "ANC aligns with MK, EFF and ActionSA in Mpumalanga councils",
-      "link": "https://www.citizen.co.za/news/south-africa/politics/anc-aligns-with-mk-eff-and-actionsa-in-mpumalanga-councils/",
-      "source": "The Citizen",
-      "published": "2026-11-26T04:20:00.000Z",
-      "parties": [
-        "anc",
-        "eff",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "DA, ANC join forces across Northern Cape, leaving PA in the cold",
-      "link": "https://www.news24.com/politics/da-anc-join-forces-across-northern-cape-leaving-pa-in-the-cold-20261125-1213",
-      "source": "News24",
-      "published": "2026-11-25T20:15:25.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "pa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "DA holds out hope for Ekurhuleni coalition as ANC-ActionSA deal takes shape",
-      "link": "https://iol.co.za/news/politics/2026-11-25-da-holds-out-hope-for-ekurhuleni-coalition-as-anc-actionsa-deal-takes-shape/",
-      "source": "IOL",
-      "published": "2026-11-25T13:39:00.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "eff",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Ekurhuleni postpones mayoral election as ANC closes in on coalition deal",
-      "link": "https://iol.co.za/lge2026/2026-11-25-ekurhuleni-postpones-mayoral-election-as-anc-closes-in-on-coalition-deal/",
-      "source": "IOL",
-      "published": "2026-11-25T12:36:24.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "eff",
-        "actionsa"
-      ],
-      "accountability": false
     }
   ]
 }
