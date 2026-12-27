@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T10:51:33.569Z",
+  "updated": "2026-12-27T10:59:43.657Z",
   "window_days": 30,
   "feeds": [
     {
@@ -53,6 +53,46 @@
     }
   ],
   "items": [
+    {
+      "title": "Hlabisa: 235 former councillors receive gratuities as others await payment",
+      "link": "https://iol.co.za/news/south-africa/2026-12-27-hlabisa-235-former-councillors-receive-gratuities-as-others-await-payment/",
+      "source": "IOL",
+      "published": "2026-12-27T10:45:53.000Z",
+      "parties": [
+        "ifp"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Mandela’s name will not be enough to save the ANC in 2027 and beyond",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/mandelas-name-will-not-be-enough-to-save-the-anc-in-2027-and-beyond-says-expert/",
+      "source": "The Citizen",
+      "published": "2026-12-27T10:00:00.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Sell less, charge more: Cape Town's electricity tariff strategy laid bare",
+      "link": "https://iol.co.za/capeargus/opinion/2026-12-27-sell-less-charge-more-cape-towns-electricity-tariff-strategy-laid-bare/",
+      "source": "IOL",
+      "published": "2026-12-27T10:00:00.000Z",
+      "parties": [
+        "good"
+      ],
+      "accountability": true
+    },
+    {
+      "title": "ANC mourns award-winning veteran journalist Russel Molefe",
+      "link": "https://www.citizen.co.za/news/anc-mourns-award-winning-veteran-journalist-russel-molefe/",
+      "source": "The Citizen",
+      "published": "2026-12-27T06:19:51.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
     {
       "title": "Gayton McKenzie mourns death of SA Sprint star Clarence Munyai",
       "link": "https://iol.co.za/the-star/news/2026-12-26-gayton-mckenzie-mourns-death-of-sa-sprint-star-clarence-munyai/",
@@ -1910,107 +1950,6 @@
         "mkp"
       ],
       "accountability": false
-    },
-    {
-      "title": "ActionSA–ANC victorious in Tshwane as Moya is re-elected",
-      "link": "https://www.news24.com/politics/actionsaanc-victorious-in-tshwane-as-moya-is-re-elected-20261126-1141",
-      "source": "News24",
-      "published": "2026-11-27T08:23:27.000Z",
-      "parties": [
-        "anc",
-        "eff",
-        "mkp",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "TONGUE-LASHINGS: Kunene vs Malema: ‘Mazzotti’ and ‘cocaine’ defamation claims go to trial",
-      "link": "https://www.dailymaverick.co.za/article/2026-11-27-kunene-vs-malema-mazzotti-and-cocaine-defamation-claims-go-to-trial/",
-      "source": "Daily Maverick",
-      "published": "2026-11-27T05:30:00.000Z",
-      "parties": [
-        "da",
-        "eff",
-        "pa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "REAL POLITIKI | Who really won South Africa’s 2026 local elections?",
-      "link": "https://www.news24.com/multimedia/real-politiki-who-really-won-south-africas-2026-local-elections-20261125-0941",
-      "source": "News24",
-      "published": "2026-11-27T03:58:35.000Z",
-      "parties": [
-        "anc",
-        "eff",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Malema and Zille are two peas in a pod, holding their parties back",
-      "link": "https://www.citizen.co.za/news/opinion/malema-and-zille-are-two-peas-in-a-pod-holding-their-parties-back/",
-      "source": "The Citizen",
-      "published": "2026-11-27T03:00:00.000Z",
-      "parties": [
-        "eff"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "KZN govt ordered to intervene after months of paralysis at Endumeni",
-      "link": "https://www.news24.com/politics/kzn-govt-ordered-to-intervene-after-months-of-paralysis-at-endumeni-20261126-0941",
-      "source": "News24",
-      "published": "2026-11-26T15:42:04.000Z",
-      "parties": [
-        "ifp"
-      ],
-      "accountability": true
-    },
-    {
-      "title": "MK Party’s Mthembu elected uMhlathuze mayor as ANC-MK pact sidelines IFP and DA",
-      "link": "https://www.news24.com/politics/mk-partys-mthembu-elected-umhlathuze-mayor-as-anc-mk-pact-sidelines-ifp-and-da-20261126-0926",
-      "source": "News24",
-      "published": "2026-11-26T15:27:21.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "mkp",
-        "ifp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Nasiphi Moya returns as Tshwane mayor while EFF’s Maotwe elected as deputy mayor",
-      "link": "https://www.citizen.co.za/news/south-africa/politics/anc-city-of-tshwane-council-speaker-position/",
-      "source": "The Citizen",
-      "published": "2026-11-26T14:04:50.000Z",
-      "parties": [
-        "eff"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Three-party coalition agreement puts DA in line to govern Knysna",
-      "link": "https://iol.co.za/news/politics/2026-11-26-three-party-coalition-agreement-puts-da-in-line-to-govern-knysna/",
-      "source": "IOL",
-      "published": "2026-11-26T12:24:00.000Z",
-      "parties": [
-        "da",
-        "ffplus"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Malema’s defamation case against Kunene referred to trial by High Court",
-      "link": "https://www.citizen.co.za/news/malemas-defamation-case-against-kunene-referred-to-trial-by-johannesburg-high-court/",
-      "source": "The Citizen",
-      "published": "2026-11-26T11:07:51.000Z",
-      "parties": [
-        "eff"
-      ],
-      "accountability": true
     }
   ]
 }
