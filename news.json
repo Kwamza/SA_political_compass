@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T10:59:43.657Z",
+  "updated": "2026-12-28T12:53:00.849Z",
   "window_days": 30,
   "feeds": [
     {
@@ -7,7 +7,7 @@
       "homepage": "https://www.dailymaverick.co.za",
       "url": "https://www.dailymaverick.co.za/dmrss/",
       "ok": true,
-      "items": 53
+      "items": 52
     },
     {
       "source": "News24",
@@ -53,6 +53,26 @@
     }
   ],
   "items": [
+    {
+      "title": "Mr Mayor, these are the Joburg entities that need to be fixed in 2027",
+      "link": "https://www.citizen.co.za/news/these-johannesburgs-municipal-entities-were-among-2026s-best-and-worst-performers/",
+      "source": "The Citizen",
+      "published": "2026-12-28T06:00:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "In case you missed it: Mandela name won’t save ANC | New Year petrol price squeeze | Graeme Smith under fire",
+      "link": "https://www.citizen.co.za/news/in-case-you-missed-it-27-december-2026/",
+      "source": "The Citizen",
+      "published": "2026-12-27T18:00:00.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
     {
       "title": "Hlabisa: 235 former councillors receive gratuities as others await payment",
       "link": "https://iol.co.za/news/south-africa/2026-12-27-hlabisa-235-former-councillors-receive-gratuities-as-others-await-payment/",
@@ -979,16 +999,6 @@
       "accountability": false
     },
     {
-      "title": "Mashaba must bite the R78bn bullet to save collapsing Joburg",
-      "link": "https://www.citizen.co.za/news/opinion/mashaba-must-bite-the-r78bn-bullet-to-save-collapsing-joburg/",
-      "source": "The Citizen",
-      "published": "2026-12-08T05:00:00.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "Gauteng metro coalition talks drag on as Lesufi fights ANC region over exec appointments",
       "link": "https://www.news24.com/politics/gauteng-metro-coalition-talks-drag-on-as-lesufi-fights-anc-region-over-exec-appointments-20261207-1259",
       "source": "News24",
@@ -1184,16 +1194,6 @@
       "link": "https://www.news24.com/politics/ramokgopas-call-for-early-anc-conference-is-a-red-herring-her-colleagues-say-20261206-0944",
       "source": "News24",
       "published": "2026-12-06T15:45:27.000Z",
-      "parties": [
-        "anc"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Could we have a new ANC president as early as April 2027?",
-      "link": "https://www.citizen.co.za/news/could-we-have-a-new-anc-president-as-early-as-april/",
-      "source": "The Citizen",
-      "published": "2026-12-06T07:40:19.000Z",
       "parties": [
         "anc"
       ],
@@ -1803,153 +1803,6 @@
         "eff"
       ],
       "accountability": true
-    },
-    {
-      "title": "Thuthukile Zuma joins MK Party leadership 17 days after ANC committee exit",
-      "link": "https://www.news24.com/politics/thuthukile-zuma-joins-mk-party-leadership-17-days-after-anc-committee-exit-20261128-0630",
-      "source": "News24",
-      "published": "2026-11-28T10:31:45.000Z",
-      "parties": [
-        "anc",
-        "mkp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "‘Never trust a lawyer who says, ‘We’ll see them in court’: Malema mocks Zille after interdict win",
-      "link": "https://www.citizen.co.za/news/south-africa/courts/malema-zille-interim-interdict-defamation/",
-      "source": "The Citizen",
-      "published": "2026-11-28T08:02:26.000Z",
-      "parties": [
-        "eff"
-      ],
-      "accountability": true
-    },
-    {
-      "title": "Thuthukile Zuma joins MK party as acting deputy secretary-general",
-      "link": "https://www.citizen.co.za/news/south-africa/politics/thuthukile-zuma-joins-mk-party-as-acting-deputy-secretary-general/",
-      "source": "The Citizen",
-      "published": "2026-11-27T20:00:52.000Z",
-      "parties": [
-        "mkp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "LOCAL ELECTIONS 2026: ANC deal gets MK mayor elected in eThekwini, realigning KZN politics",
-      "link": "https://www.dailymaverick.co.za/article/2026-11-27-anc-deal-gets-mk-mayor-elected-in-ethekwini-realigning-kzn-politics/",
-      "source": "Daily Maverick",
-      "published": "2026-11-27T19:30:18.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "mkp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "UPDATE | Malema wins: Zille gagged from repeating ‘captured City Power’ claims",
-      "link": "https://www.news24.com/politics/zille-gagged-from-saying-malema-controlled-mashaba-20261127-0836",
-      "source": "News24",
-      "published": "2026-11-27T17:51:04.000Z",
-      "parties": [
-        "da",
-        "eff",
-        "actionsa"
-      ],
-      "accountability": true
-    },
-    {
-      "title": "LOCAL ELECTIONS 2026: DA’s Retief Odendaal seizes mayoral crown in multiparty coalition deal",
-      "link": "https://www.dailymaverick.co.za/article/2026-11-27-das-retief-odendaal-seizes-mayoral-crown-in-multiparty-coalition-deal/",
-      "source": "Daily Maverick",
-      "published": "2026-11-27T17:47:43.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "eff"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "End of ANC’s eThekwini reign as MK Party takes mayorship",
-      "link": "https://www.news24.com/politics/end-of-ancs-ethekwini-reign-as-mk-party-takes-mayorship-20261127-0851",
-      "source": "News24",
-      "published": "2026-11-27T14:12:36.000Z",
-      "parties": [
-        "anc",
-        "mkp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "MK Party backs ANC mayoral candidate in Ekurhuleni after Tshwane fallout",
-      "link": "https://iol.co.za/news/politics/2026-11-27-mk-party-backs-anc-mayoral-candidate-in-ekurhuleni-after-tshwane-fallout/",
-      "source": "IOL",
-      "published": "2026-11-27T13:13:00.000Z",
-      "parties": [
-        "anc",
-        "eff",
-        "mkp",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "MK Party's Mxolisi Phakathi elected eThekwini mayor",
-      "link": "https://iol.co.za/dailynews/news/2026-11-27-mk-partys-mxolisi-phakathi-elected-ethekwini-mayor/",
-      "source": "IOL",
-      "published": "2026-11-27T13:12:00.000Z",
-      "parties": [
-        "da",
-        "mkp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "MK's Apostle Mxolisi Phakathi elected mayor of eThekwini",
-      "link": "https://iol.co.za/sunday-tribune/news/2026-11-27-mks-apostle-mxolisi-phakathi-elected-mayor-of-ethekwini/",
-      "source": "IOL",
-      "published": "2026-11-27T13:09:00.000Z",
-      "parties": [
-        "anc",
-        "mkp",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "EFF’s Nthabiseng Tshivhenga re-elected Ekurhuleni council speaker with 142 votes",
-      "link": "https://iol.co.za/sundayindependent/news/2026-11-27-effs-nthabiseng-tshivhenga-re-elected-ekurhuleni-council-speaker-with-142-votes/",
-      "source": "IOL",
-      "published": "2026-11-27T12:47:29.000Z",
-      "parties": [
-        "da",
-        "eff"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "‘No time for petty politics’: MK Party’s Mxolisi Phakathi elected mayor of eThekwini metro",
-      "link": "https://www.citizen.co.za/news/south-africa/elections/just-in-mk-partys-mxolisi-phakathi-elected-mayor-of-ethekwini-metro/",
-      "source": "The Citizen",
-      "published": "2026-11-27T12:39:47.000Z",
-      "parties": [
-        "da",
-        "mkp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "MK Party’s Mxolisi Phakathi elected eThekwini mayor",
-      "link": "https://iol.co.za/news/south-africa/2026-11-27-breaking-mk-partys-mxolisi-phakathi-elected-ethekwini-mayor/",
-      "source": "IOL",
-      "published": "2026-11-27T12:32:00.000Z",
-      "parties": [
-        "da",
-        "mkp"
-      ],
-      "accountability": false
     }
   ]
 }
