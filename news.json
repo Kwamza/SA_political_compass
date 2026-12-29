@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T12:53:00.849Z",
+  "updated": "2026-12-29T12:06:44.983Z",
   "window_days": 30,
   "feeds": [
     {
@@ -7,7 +7,7 @@
       "homepage": "https://www.dailymaverick.co.za",
       "url": "https://www.dailymaverick.co.za/dmrss/",
       "ok": true,
-      "items": 52
+      "items": 53
     },
     {
       "source": "News24",
@@ -53,6 +53,36 @@
     }
   ],
   "items": [
+    {
+      "title": "EFF demands answers on false high-blood pressure medicine",
+      "link": "https://www.citizen.co.za/news/eff-demands-answers-on-false-high-blood-pressure-medicine/",
+      "source": "The Citizen",
+      "published": "2026-12-29T10:42:44.000Z",
+      "parties": [
+        "eff"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "The Makana mistake — Black and poor under the ANC? Bad luck",
+      "link": "https://www.dailymaverick.co.za/opinionista/2026-12-28-the-makana-mistake-black-and-poor-under-the-anc-bad-luck/",
+      "source": "Daily Maverick",
+      "published": "2026-12-28T19:30:35.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "In case you missed it: ‘ChatGPT ended our relationship’ | 87 thousand GBVF cases unresolved | EFF condemns Trump",
+      "link": "https://www.citizen.co.za/news/in-case-you-missed-it-28-december-2026/",
+      "source": "The Citizen",
+      "published": "2026-12-28T18:11:55.000Z",
+      "parties": [
+        "eff"
+      ],
+      "accountability": false
+    },
     {
       "title": "Mr Mayor, these are the Joburg entities that need to be fixed in 2027",
       "link": "https://www.citizen.co.za/news/these-johannesburgs-municipal-entities-were-among-2026s-best-and-worst-performers/",
@@ -1190,16 +1220,6 @@
       "accountability": false
     },
     {
-      "title": "Ramokgopa’s call for early ANC conference is a red herring, her colleagues say",
-      "link": "https://www.news24.com/politics/ramokgopas-call-for-early-anc-conference-is-a-red-herring-her-colleagues-say-20261206-0944",
-      "source": "News24",
-      "published": "2026-12-06T15:45:27.000Z",
-      "parties": [
-        "anc"
-      ],
-      "accountability": false
-    },
-    {
       "title": "SACP accuses ANC of giving up after it formed coalition with DA in Polokwane",
       "link": "https://www.citizen.co.za/news/south-africa/elections/sacp-accuses-anc-of-giving-up-after-it-formed-coalition-with-da-in-polokwane/",
       "source": "The Citizen",
@@ -1761,48 +1781,6 @@
         "ifp"
       ],
       "accountability": false
-    },
-    {
-      "title": "Provincial chairperson Londt sees off Zille-backed Limberg at DA Western Cape conference",
-      "link": "https://www.news24.com/politics/provincial-chairperson-londt-sees-off-zille-backed-limberg-at-da-western-cape-conference-20261129-0639",
-      "source": "News24",
-      "published": "2026-11-29T10:40:24.000Z",
-      "parties": [
-        "da"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "SPLINTERING PACT: GNU’s future in the balance as ANC-DA relations hit the rocks",
-      "link": "https://www.dailymaverick.co.za/article/2026-11-29-gnus-future-in-the-balance-as-anc-da-relations-hit-the-rocks/",
-      "source": "Daily Maverick",
-      "published": "2026-11-29T07:56:59.000Z",
-      "parties": [
-        "anc",
-        "da"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Malema defamation case: Mashaba had reason not to appoint Sibiya, Zille argues",
-      "link": "https://www.news24.com/southafrica/news/malema-defamation-case-mashaba-appointed-sibiya-despite-poor-assessment-says-zille-20261128-1022",
-      "source": "News24",
-      "published": "2026-11-28T19:51:28.000Z",
-      "parties": [
-        "eff",
-        "actionsa"
-      ],
-      "accountability": true
-    },
-    {
-      "title": "In case you missed it: Malema mocks Zille | SIU on 558 650 TRNs | Ramaphosa hits back at Mbeki",
-      "link": "https://www.citizen.co.za/news/in-case-you-missed-it-malema-mocks-zille-siu-on-558-650-trns-albertinia-wildfire/",
-      "source": "The Citizen",
-      "published": "2026-11-28T18:00:00.000Z",
-      "parties": [
-        "eff"
-      ],
-      "accountability": true
     }
   ]
 }
