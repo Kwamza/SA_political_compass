@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T12:06:44.983Z",
+  "updated": "2026-12-30T11:38:27.094Z",
   "window_days": 30,
   "feeds": [
     {
@@ -53,6 +53,36 @@
     }
   ],
   "items": [
+    {
+      "title": "Why isn’t Mashaba going after Soweto in latest blitz? Mayor responds",
+      "link": "https://www.citizen.co.za/news/why-isnt-mashaba-going-after-soweto-in-latest-blitz-mayor-responds/",
+      "source": "The Citizen",
+      "published": "2026-12-30T11:33:19.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "'What must I apologise for?' Herman Mashaba hits back at Ghana",
+      "link": "https://iol.co.za/news/2026-12-30-what-must-i-apologise-for-herman-mashaba-hits-back-at-ghana/",
+      "source": "IOL",
+      "published": "2026-12-30T09:34:04.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": true
+    },
+    {
+      "title": "PEOPLE OF THE YEAR 2026: Moegoe of the Year winner: Fikile Mbalula",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-29-moegoe-of-the-year-winner-fikile-mbalula/",
+      "source": "Daily Maverick",
+      "published": "2026-12-29T19:23:29.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
     {
       "title": "EFF demands answers on false high-blood pressure medicine",
       "link": "https://www.citizen.co.za/news/eff-demands-answers-on-false-high-blood-pressure-medicine/",
@@ -1009,16 +1039,6 @@
       "accountability": false
     },
     {
-      "title": "Mashaba to cut more than 50 positions in mayor’s and MMCs’ offices",
-      "link": "https://www.citizen.co.za/news/south-africa/politics/mashaba-to-cut-more-than-50-positions-in-mayors-and-mmcs-offices/",
-      "source": "The Citizen",
-      "published": "2026-12-08T08:32:35.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "Predecessors’ fate for Ramaphosa? ANC history suggests early exit",
       "link": "https://www.citizen.co.za/news/opinion/predecessors-fate-for-ramaphosa-anc-history-suggests-early-exit/",
       "source": "The Citizen",
@@ -1702,82 +1722,6 @@
         "da",
         "mkp",
         "actionsa",
-        "ifp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "‘Too important to abandon’: DA unlikely to quit GNU despite coalition tensions",
-      "link": "https://www.citizen.co.za/news/south-africa/politics/da-unlikely-to-quit-gnu-despite-coalition-tensions/",
-      "source": "The Citizen",
-      "published": "2026-11-30T05:30:00.000Z",
-      "parties": [
-        "da"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Ignore voters at your peril",
-      "link": "https://www.citizen.co.za/news/opinion/ignore-voters-at-your-peril/",
-      "source": "The Citizen",
-      "published": "2026-11-30T03:16:00.000Z",
-      "parties": [
-        "da"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "WESTERN CAPE CONGRESS: When coalitions crumble, the DA will be ready to step in, says Hill-Lewis",
-      "link": "https://www.dailymaverick.co.za/article/2026-11-29-when-coalitions-crumble-the-da-will-be-ready-to-step-in-says-hill-lewis/",
-      "source": "Daily Maverick",
-      "published": "2026-11-29T22:43:39.000Z",
-      "parties": [
-        "da"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Inside the ANC–MKP deal that sidelined the DA in KwaZulu-Natal",
-      "link": "https://www.news24.com/politics/inside-the-ancmkp-deal-that-sidelined-the-da-in-kwazulu-natal-20261128-1041",
-      "source": "News24",
-      "published": "2026-11-29T19:12:06.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "mkp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "One donor gives millions to ActionSA, ACDP, BOSA, DA, IFP and PA in Q2",
-      "link": "https://www.citizen.co.za/news/south-africa/politics/one-donor-gives-millions-to-actionsa-acdp-bosa-da-ifp-and-pa-in-q2/",
-      "source": "The Citizen",
-      "published": "2026-11-29T15:49:14.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "actionsa",
-        "bosa",
-        "ifp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Hill-Lewis says DA was ‘maliciously locked out’ of Gauteng metros",
-      "link": "https://www.news24.com/politics/hill-lewis-says-da-was-maliciously-locked-out-of-gauteng-metros-20261129-0894",
-      "source": "News24",
-      "published": "2026-11-29T14:55:06.000Z",
-      "parties": [
-        "da"
-      ],
-      "accountability": true
-    },
-    {
-      "title": "Hlabisa weighs options after eight municipalities fail to constitute councils",
-      "link": "https://www.citizen.co.za/news/hlabisa-council-dissolution-municipalities-deadline/",
-      "source": "The Citizen",
-      "published": "2026-11-29T13:37:46.000Z",
-      "parties": [
         "ifp"
       ],
       "accountability": false
