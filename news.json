@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T11:38:27.094Z",
+  "updated": "2026-12-31T11:59:23.752Z",
   "window_days": 30,
   "feeds": [
     {
@@ -53,6 +53,26 @@
     }
   ],
   "items": [
+    {
+      "title": "Jacinta Ngobese-Zuma fires back after Daily Maverick names her ‘Villain of the Year’",
+      "link": "https://iol.co.za/dailynews/news/2026-12-31-jacinta-ngobese-zuma-fires-back-after-daily-maverick-names-her-villain-of-the-year/",
+      "source": "IOL",
+      "published": "2026-12-31T10:00:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "In case you missed it: Sbahle Mpisane laid to rest | Mashaba on Soweto debt | Will Africa unite behind Cuba?",
+      "link": "https://www.citizen.co.za/news/in-case-you-missed-it-30-december-2026/",
+      "source": "The Citizen",
+      "published": "2026-12-30T18:00:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
     {
       "title": "Why isn’t Mashaba going after Soweto in latest blitz? Mayor responds",
       "link": "https://www.citizen.co.za/news/why-isnt-mashaba-going-after-soweto-in-latest-blitz-mayor-responds/",
@@ -938,26 +958,6 @@
       "accountability": false
     },
     {
-      "title": "Mashaba’s Joburg job cuts are a start",
-      "link": "https://www.citizen.co.za/news/opinion/mashabas-joburg-job-cuts-are-a-start/",
-      "source": "The Citizen",
-      "published": "2026-12-09T04:00:00.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "CITY LIMITS: A R220bn hole — Mashaba’s 100-day action plan battle begins in broken Johannesburg",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-08-a-r220bn-hole-mashabas-100-day-action-plan-battle-begins-in-broken-johannesburg/",
-      "source": "Daily Maverick",
-      "published": "2026-12-08T23:42:34.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "In case you missed it: Mashaba to cut 40% of staff | Malema reprimands councillors | Miss SA receives her crown",
       "link": "https://www.citizen.co.za/news/in-case-you-missed-it-8-december-2026/",
       "source": "The Citizen",
@@ -1678,51 +1678,6 @@
       "parties": [
         "anc",
         "da"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Traditional affairs minister calls for safe practices ahead of customary initiation season",
-      "link": "https://www.citizen.co.za/news/traditional-affairs-minister-calls-for-safe-practices-ahead-of-customary-initiation-season/",
-      "source": "The Citizen",
-      "published": "2026-12-01T09:25:06.000Z",
-      "parties": [
-        "ifp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "MK Party–ANC deal elevates July riots suspect Jabulani Radebe to deputy mayor",
-      "link": "https://www.news24.com/politics/mk-partyanc-deal-elevates-july-riots-suspect-jabulani-radebe-to-deputy-mayor-20261130-1072",
-      "source": "News24",
-      "published": "2026-11-30T17:53:36.000Z",
-      "parties": [
-        "anc",
-        "mkp"
-      ],
-      "accountability": true
-    },
-    {
-      "title": "MK Party councillor takes KZN Cogta to Labour Court over ultimatum to resign",
-      "link": "https://www.news24.com/southafrica/news/mk-party-councillor-takes-kzn-cogta-to-labour-court-over-ultimatum-to-resign-20261130-0983",
-      "source": "News24",
-      "published": "2026-11-30T16:23:25.000Z",
-      "parties": [
-        "mkp"
-      ],
-      "accountability": true
-    },
-    {
-      "title": "DA-IFP pack block MK in six KZN municipalities, while MK-ANC deal shuts DA out in eThekwini",
-      "link": "https://iol.co.za/news/politics/2026-11-30-da-ifp-pack-block-mk-in-six-kzn-municipalities-while-mk-anc-deal-shuts-da-out-in-ethekwini/",
-      "source": "IOL",
-      "published": "2026-11-30T13:49:34.000Z",
-      "parties": [
-        "anc",
-        "da",
-        "mkp",
-        "actionsa",
-        "ifp"
       ],
       "accountability": false
     }
