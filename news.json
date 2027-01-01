@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:59:23.752Z",
+  "updated": "2027-01-01T12:19:00.172Z",
   "window_days": 30,
   "feeds": [
     {
@@ -53,6 +53,26 @@
     }
   ],
   "items": [
+    {
+      "title": "How 2026 changed Geordin Hill-Lewis's political career",
+      "link": "https://iol.co.za/capetimes/news/2027-01-01-how-2026-changed-geordin-hill-lewiss-political-career/",
+      "source": "IOL",
+      "published": "2027-01-01T12:00:00.000Z",
+      "parties": [
+        "da"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "Johannesburg in 2027: What Mashaba’s administration will need to get right",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/johannesburg-2027-what-mashaba-administration-get-right-next-year/",
+      "source": "The Citizen",
+      "published": "2027-01-01T06:00:00.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
     {
       "title": "Jacinta Ngobese-Zuma fires back after Daily Maverick names her ‘Villain of the Year’",
       "link": "https://iol.co.za/dailynews/news/2026-12-31-jacinta-ngobese-zuma-fires-back-after-daily-maverick-names-her-villain-of-the-year/",
@@ -928,16 +948,6 @@
       "accountability": false
     },
     {
-      "title": "POLITICALLY AWEH: It’s Dezemba — Mashaba is mayor again, and the GBV plan is still unfunded",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-09-its-dezemba-mashaba-is-mayor-again-and-the-gbv-plan-is-still-unfunded/",
-      "source": "Daily Maverick",
-      "published": "2026-12-09T11:30:00.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "DA’s Geordin Hill-Lewis faces 2029 trap",
       "link": "https://www.citizen.co.za/news/opinion/das-geordin-hill-lewis-faces-2029-trap/",
       "source": "The Citizen",
@@ -1623,60 +1633,6 @@
       "source": "News24",
       "published": "2026-12-02T12:22:34.000Z",
       "parties": [
-        "da"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "MK party cracks down on rogue voices, centralises media control",
-      "link": "https://www.citizen.co.za/news/south-africa/politics/mk-party-cracks-down-rogue-voices-centralises-media-control/",
-      "source": "The Citizen",
-      "published": "2026-12-02T10:57:04.000Z",
-      "parties": [
-        "mkp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "ActionSA-ANC-EFF coalition: Why Tshwane is still waiting for new MMCs",
-      "link": "https://www.citizen.co.za/news/south-africa/politics/fight-over-positions-stalls-tshwane-mmc-announcement/",
-      "source": "The Citizen",
-      "published": "2026-12-02T09:38:48.000Z",
-      "parties": [
-        "anc",
-        "eff",
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Malema a sore loser? EFF leader calls for re-elections",
-      "link": "https://www.citizen.co.za/news/south-africa/politics/malema-a-sore-loser-eff-leader-calls-for-re-elections/",
-      "source": "The Citizen",
-      "published": "2026-12-02T08:09:45.000Z",
-      "parties": [
-        "eff"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "ANC’s Moses Mabhida region in KZN turns on its task team, revolting over MKP coalition",
-      "link": "https://www.news24.com/politics/ancs-moses-mabhida-region-in-kzn-turns-on-its-task-team-revolting-over-mkp-coalition-20261201-1210",
-      "source": "News24",
-      "published": "2026-12-02T05:15:42.000Z",
-      "parties": [
-        "anc",
-        "mkp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "2029 ELECTIONS: Hill-Lewis sets his sights on the Union Buildings",
-      "link": "https://www.dailymaverick.co.za/article/2026-12-01-hill-lewis-sets-his-sights-on-the-union-buildings/",
-      "source": "Daily Maverick",
-      "published": "2026-12-01T22:22:04.000Z",
-      "parties": [
-        "anc",
         "da"
       ],
       "accountability": false
