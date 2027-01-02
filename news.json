@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T12:19:00.172Z",
+  "updated": "2027-01-02T11:11:52.707Z",
   "window_days": 30,
   "feeds": [
     {
@@ -53,6 +53,26 @@
     }
   ],
   "items": [
+    {
+      "title": "‘They are the biggest thieves’: Mashaba says the rich must pay for services",
+      "link": "https://www.citizen.co.za/news/they-are-the-biggest-thieves-mashaba-says-the-rich-must-pay-for-services/",
+      "source": "The Citizen",
+      "published": "2027-01-02T10:41:43.000Z",
+      "parties": [
+        "actionsa"
+      ],
+      "accountability": false
+    },
+    {
+      "title": "ANC in 2027: Ramaphosa’s successor must lead the party out of electoral decline, says expert",
+      "link": "https://www.citizen.co.za/news/south-africa/politics/anc-in-2027-ramaphosas-successor-must-lead-the-party-out-of-electoral-decline-says-expert/",
+      "source": "The Citizen",
+      "published": "2027-01-02T09:59:00.000Z",
+      "parties": [
+        "anc"
+      ],
+      "accountability": false
+    },
     {
       "title": "How 2026 changed Geordin Hill-Lewis's political career",
       "link": "https://iol.co.za/capetimes/news/2027-01-01-how-2026-changed-geordin-hill-lewiss-political-career/",
@@ -928,16 +948,6 @@
       "accountability": false
     },
     {
-      "title": "Joburg workers to miss December bonuses as City faces cash crisis",
-      "link": "https://iol.co.za/news/politics/2026-12-09-joburg-workers-to-miss-december-bonuses-as-city-faces-cash-crisis/",
-      "source": "IOL",
-      "published": "2026-12-09T17:39:00.000Z",
-      "parties": [
-        "actionsa"
-      ],
-      "accountability": false
-    },
-    {
       "title": "WATCH: DA councillor alleges assault while confronting illegal dumping in Durban",
       "link": "https://iol.co.za/thepost/news/2026-12-09-watch-da-councillor-alleges-assault-while-confronting-illegal-dumping-in-durban/",
       "source": "IOL",
@@ -1227,16 +1237,6 @@
       "accountability": true
     },
     {
-      "title": "In case you missed it: ANC leadership shake-up | 122 bodies found | Prasa clears the air over Langa wall",
-      "link": "https://www.citizen.co.za/news/in-case-you-missed-it-anc-leadership-shake-up-122-bodies-found-prasa-clears-the-air-over-langa-wall/",
-      "source": "The Citizen",
-      "published": "2026-12-06T18:00:00.000Z",
-      "parties": [
-        "anc"
-      ],
-      "accountability": false
-    },
-    {
       "title": "After Tshwane, Ekurhuleni coalition also splits: EFF, MKP left out of executive, for now",
       "link": "https://www.news24.com/politics/after-tshwane-ekurhuleni-coalition-also-splits-eff-mkp-left-out-of-executive-for-now-20261206-1063",
       "source": "News24",
@@ -1518,122 +1518,6 @@
         "anc",
         "da",
         "mkp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "‘We are not going to sit there like lame ducks’: Ramaphosa on DA’s threat to leave GNU",
-      "link": "https://www.news24.com/politics/we-are-not-going-to-sit-there-like-lame-ducks-ramaphosa-on-das-threat-to-leave-gnu-20261203-0644",
-      "source": "News24",
-      "published": "2026-12-03T10:46:16.000Z",
-      "parties": [
-        "anc",
-        "da"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Alliance against DA is ‘doomed’ as Joburg coalition fights erupt",
-      "link": "https://www.citizen.co.za/news/south-africa/politics/alliance-against-da-is-doomed-as-joburg-coalition-fights-erupt/",
-      "source": "The Citizen",
-      "published": "2026-12-03T06:20:00.000Z",
-      "parties": [
-        "da"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "‘Blame Manie brigade’: Gayton McKenzie rallies behind Libbok after Springboks loss",
-      "link": "https://www.citizen.co.za/sport/rugby/blame-manie-brigade-gayton-mckenzie-rallies-behind-libbok-after-springboks-loss/",
-      "source": "The Citizen",
-      "published": "2026-12-03T05:48:22.000Z",
-      "parties": [
-        "pa"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "‘Nobody will take us seriously’: MKP fears backlash over coalition with ANC in Emfuleni",
-      "link": "https://www.news24.com/southafrica/news/nobody-will-take-us-seriously-mkp-fears-backlash-over-coalition-with-anc-in-emfuleni-20261202-1236",
-      "source": "News24",
-      "published": "2026-12-03T04:40:20.000Z",
-      "parties": [
-        "anc",
-        "mkp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "In case you missed it: Malema calls for re-elections | Alleged funeral parlour fraud | Coetzé shatters swimming world record",
-      "link": "https://www.citizen.co.za/news/in-case-you-missed-it-2-december-2026/",
-      "source": "The Citizen",
-      "published": "2026-12-02T18:00:00.000Z",
-      "parties": [
-        "eff"
-      ],
-      "accountability": true
-    },
-    {
-      "title": "NSPCA asked to investigate Cape Town baboon troop’s permanent captivity",
-      "link": "https://iol.co.za/capeargus/news/2026-12-02-nspca-asked-to-investigate-cape-town-baboon-troops-permanent-captivity/",
-      "source": "IOL",
-      "published": "2026-12-02T17:00:00.000Z",
-      "parties": [
-        "good"
-      ],
-      "accountability": true
-    },
-    {
-      "title": "MK hits back at DA criticism of eThekwini water restrictions",
-      "link": "https://iol.co.za/mercury/news/2026-12-02-mk-hits-back-at-da-criticism-of-ethekwini-water-restrictions/",
-      "source": "IOL",
-      "published": "2026-12-02T16:00:00.000Z",
-      "parties": [
-        "da",
-        "mkp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "‘They butchered the branches’: ANC members turn on KZN leadership over MKP deal",
-      "link": "https://www.news24.com/politics/they-butchered-the-branches-anc-members-turn-on-kzn-leadership-over-mkp-deal-20261202-0914",
-      "source": "News24",
-      "published": "2026-12-02T15:33:53.000Z",
-      "parties": [
-        "anc",
-        "mkp"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Ace Magashule elected Ngwathe speaker in ANC-EFF-SACP-ACT coalition",
-      "link": "https://www.news24.com/politics/ace-magashule-elected-ngwathe-speaker-in-anc-eff-sacp-act-coalition-20261202-0794",
-      "source": "News24",
-      "published": "2026-12-02T15:16:27.000Z",
-      "parties": [
-        "anc",
-        "eff"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "Hill-Lewis signals presidential ambitions as DA warns ANC over GNU",
-      "link": "https://iol.co.za/capetimes/news/2026-12-02-hill-lewis-signals-presidential-ambitions-as-da-warns-anc-over-gnu/",
-      "source": "IOL",
-      "published": "2026-12-02T15:00:00.000Z",
-      "parties": [
-        "anc",
-        "da"
-      ],
-      "accountability": false
-    },
-    {
-      "title": "DA threatens legal action if Emfuleni council sitting fails to proceed again",
-      "link": "https://www.news24.com/southafrica/news/da-threatens-legal-action-if-emfuleni-council-sitting-fails-to-proceed-again-20261202-0742",
-      "source": "News24",
-      "published": "2026-12-02T12:22:34.000Z",
-      "parties": [
-        "da"
       ],
       "accountability": false
     }
